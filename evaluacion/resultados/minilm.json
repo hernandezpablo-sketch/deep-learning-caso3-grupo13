@@ -1,0 +1,1427 @@
+{
+ "config": {
+  "nombre": "minilm",
+  "encoder": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "troceado": "ventana",
+  "reranker": null,
+  "k_generacion": 3,
+  "modo_cita": "sistema",
+  "generador": null,
+  "semilla": 13,
+  "n_fragmentos": 1699,
+  "n_documentos": 24
+ },
+ "filas": [
+  {
+   "id": "P01",
+   "tipo": "normal",
+   "pregunta": "Si soy consumidor vulnerable con bono social, ¿qué descuento me hacen sobre el PVPC según el decreto del bono social?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-BONOSOCIAL#0030",
+     0.8674
+    ],
+    [
+     "CNMC-GUIA-ELEC#0014",
+     0.8362
+    ],
+    [
+     "BOE-BONOSOCIAL#0104",
+     0.8061
+    ],
+    [
+     "CNMC-GUIA-ELEC#0050",
+     0.8039
+    ],
+    [
+     "BOE-BONOSOCIAL#0048",
+     0.789
+    ],
+    [
+     "BOE-BONOSOCIAL#0040",
+     0.7762
+    ],
+    [
+     "BOE-PVPC#0077",
+     0.749
+    ],
+    [
+     "CNMC-GUIA-ELEC#0013",
+     0.7482
+    ],
+    [
+     "INT-CCGG#0050",
+     0.7429
+    ],
+    [
+     "BOE-BONOSOCIAL#0119",
+     0.739
+    ]
+   ],
+   "sim_max": 0.8674167990684509,
+   "puestos_oro": [
+    1
+   ],
+   "puesto": 1,
+   "acierto@1": true,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true
+  },
+  {
+   "id": "P02",
+   "tipo": "normal",
+   "pregunta": "Si me aplican el suministro mínimo vital, ¿con qué potencia me dejan la luz?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-BONOSOCIAL#0081",
+     0.6291
+    ],
+    [
+     "END-CCGG#0017",
+     0.6229
+    ],
+    [
+     "BOE-AUTOCONSUMO#0141",
+     0.6131
+    ],
+    [
+     "BOE-AUTOCONSUMO#0028",
+     0.5864
+    ],
+    [
+     "BOE-RD88-2026#0200",
+     0.5825
+    ],
+    [
+     "BOE-METCARGOS#0044",
+     0.5712
+    ],
+    [
+     "CNMC-GUIA-ELEC#0056",
+     0.5691
+    ],
+    [
+     "CNMC-GUIA-ELEC#0041",
+     0.5684
+    ],
+    [
+     "IDAE-COLECTIVO#0067",
+     0.567
+    ],
+    [
+     "BOE-AUTOCONSUMO#0068",
+     0.5634
+    ]
+   ],
+   "sim_max": 0.6290668249130249,
+   "puestos_oro": [
+    1
+   ],
+   "puesto": 1,
+   "acierto@1": true,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true
+  },
+  {
+   "id": "P03",
+   "tipo": "dificil",
+   "pregunta": "Si dejo de pagar los recibos de la luz, ¿cuánto tiempo tiene que pasar para que me la corten? ¿Y si tengo el bono social?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-BONOSOCIAL#0102",
+     0.5531
+    ],
+    [
+     "BOE-BONOSOCIAL#0031",
+     0.535
+    ],
+    [
+     "BOE-BONOSOCIAL#0098",
+     0.5266
+    ],
+    [
+     "BOE-BONOSOCIAL#0096",
+     0.5265
+    ],
+    [
+     "BOE-BONOSOCIAL#0042",
+     0.5238
+    ],
+    [
+     "EVM-CCGG#0077",
+     0.5151
+    ],
+    [
+     "END-CCGG#0022",
+     0.512
+    ],
+    [
+     "BOE-BONOSOCIAL#0078",
+     0.5042
+    ],
+    [
+     "IDAE-5PASOS#0004",
+     0.5031
+    ],
+    [
+     "SOM-CCGG#0050",
+     0.5026
+    ]
+   ],
+   "sim_max": 0.5531017780303955,
+   "puestos_oro": [
+    8,
+    306
+   ],
+   "puesto": 306,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": false,
+   "acierto@10": false
+  },
+  {
+   "id": "P04",
+   "tipo": "dificil",
+   "pregunta": "Me quiero cambiar de compañía eléctrica, ¿cuántos días como máximo pueden tardar en hacerme el cambio según el reglamento de 2026?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-RD88-2026#0144",
+     0.7434
+    ],
+    [
+     "BOE-BONOSOCIAL#0078",
+     0.7101
+    ],
+    [
+     "END-CCGG#0022",
+     0.7071
+    ],
+    [
+     "BOE-PEAJES-2026#0009",
+     0.6927
+    ],
+    [
+     "BOE-PEAJES-2026#0010",
+     0.6908
+    ],
+    [
+     "SOM-CCGG#0043",
+     0.6893
+    ],
+    [
+     "TOT-CCGG#0002",
+     0.6718
+    ],
+    [
+     "CNMC-NP-COMERC26#0004",
+     0.6696
+    ],
+    [
+     "BOE-BONOSOCIAL#0108",
+     0.6613
+    ],
+    [
+     "IDAE-COLECTIVO#0134",
+     0.6507
+    ]
+   ],
+   "sim_max": 0.7433502674102783,
+   "puestos_oro": [
+    1
+   ],
+   "puesto": 1,
+   "acierto@1": true,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true
+  },
+  {
+   "id": "P05",
+   "tipo": "dificil",
+   "pregunta": "Tengo una tarifa a precio fijo y me quiero ir antes de que se cumpla el primer año, ¿cuánto me pueden cobrar como máximo por marcharme?",
+   "respondible": true,
+   "top10": [
+    [
+     "INT-CCGG#0055",
+     0.5327
+    ],
+    [
+     "END-CCGG#0055",
+     0.5072
+    ],
+    [
+     "EVM-CCGG#0035",
+     0.4793
+    ],
+    [
+     "TOT-CCGG#0016",
+     0.4754
+    ],
+    [
+     "END-CCGG#0054",
+     0.4659
+    ],
+    [
+     "MET-CCGG#0003",
+     0.4614
+    ],
+    [
+     "INT-CCGG#0009",
+     0.4486
+    ],
+    [
+     "BOE-PVPC#0070",
+     0.4397
+    ],
+    [
+     "TOT-CCGG#0025",
+     0.4385
+    ],
+    [
+     "BOE-METCARGOS#0046",
+     0.4369
+    ]
+   ],
+   "sim_max": 0.53273606300354,
+   "puestos_oro": [
+    185
+   ],
+   "puesto": 185,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": false,
+   "acierto@10": false
+  },
+  {
+   "id": "P06",
+   "tipo": "normal",
+   "pregunta": "Si la comercializadora me ha cobrado de más por un error, ¿cuándo me tiene que devolver el dinero y con qué intereses?",
+   "respondible": true,
+   "top10": [
+    [
+     "REP-CCGG#0009",
+     0.6931
+    ],
+    [
+     "REP-SINPERM#0017",
+     0.6844
+    ],
+    [
+     "REP-CCGG#0052",
+     0.6822
+    ],
+    [
+     "INT-CCGG#0012",
+     0.6414
+    ],
+    [
+     "END-CCGG#0055",
+     0.6403
+    ],
+    [
+     "REP-SINPERM#0030",
+     0.6312
+    ],
+    [
+     "REP-CCGG#0056",
+     0.6229
+    ],
+    [
+     "REP-CCGG#0035",
+     0.6214
+    ],
+    [
+     "BOE-RD88-2026#0243",
+     0.6189
+    ],
+    [
+     "BOE-RD88-2026#0244",
+     0.6175
+    ]
+   ],
+   "sim_max": 0.6931478977203369,
+   "puestos_oro": [
+    16
+   ],
+   "puesto": 16,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": false,
+   "acierto@10": false
+  },
+  {
+   "id": "P07",
+   "tipo": "normal",
+   "pregunta": "Si en mercado libre pacto con mi comercializadora otra forma de facturar, ¿cada cuánto me tienen que facturar como mínimo por el consumo real?",
+   "respondible": true,
+   "top10": [
+    [
+     "CNMC-GUIA-ELEC#0061",
+     0.7254
+    ],
+    [
+     "REP-SINPERM#0013",
+     0.718
+    ],
+    [
+     "IDAE-COLECTIVO#0079",
+     0.6932
+    ],
+    [
+     "BOE-RD88-2026#0120",
+     0.693
+    ],
+    [
+     "BOE-PVPC#0079",
+     0.6904
+    ],
+    [
+     "REP-CCGG#0039",
+     0.6901
+    ],
+    [
+     "BOE-PVPC#0018",
+     0.6808
+    ],
+    [
+     "REP-SINPERM#0014",
+     0.6777
+    ],
+    [
+     "REP-CCGG#0052",
+     0.6772
+    ],
+    [
+     "CNMC-GUIA-ELEC#0051",
+     0.6712
+    ]
+   ],
+   "sim_max": 0.7253721952438354,
+   "puestos_oro": [
+    43
+   ],
+   "puesto": 43,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": false,
+   "acierto@10": false
+  },
+  {
+   "id": "P08",
+   "tipo": "normal",
+   "pregunta": "Para un consumidor que no está en el régimen de protección del bono social y no paga, ¿qué preaviso mínimo hay que darle antes de cortarle la luz en su vivienda habitual?",
+   "respondible": true,
+   "top10": [
+    [
+     "CNMC-GUIA-ELEC#0014",
+     0.7176
+    ],
+    [
+     "CNMC-GUIA-ELEC#0050",
+     0.7105
+    ],
+    [
+     "BOE-BONOSOCIAL#0030",
+     0.7038
+    ],
+    [
+     "BOE-RD88-2026#0119",
+     0.6877
+    ],
+    [
+     "BOE-BONOSOCIAL#0104",
+     0.6851
+    ],
+    [
+     "BOE-PVPC#0077",
+     0.6785
+    ],
+    [
+     "BOE-BONOSOCIAL#0112",
+     0.6774
+    ],
+    [
+     "BOE-BONOSOCIAL#0048",
+     0.6684
+    ],
+    [
+     "BOE-BONOSOCIAL#0098",
+     0.6667
+    ],
+    [
+     "BOE-BONOSOCIAL#0042",
+     0.6663
+    ]
+   ],
+   "sim_max": 0.7175589799880981,
+   "puestos_oro": [
+    457
+   ],
+   "puesto": 457,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": false,
+   "acierto@10": false
+  },
+  {
+   "id": "P09",
+   "tipo": "dificil",
+   "pregunta": "¿Cuánto vale en 2026 el peaje de las redes por cada kW de potencia en horas punta para una casa con tarifa 2.0TD?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-PEAJES-2026#0022",
+     0.7335
+    ],
+    [
+     "BOE-AUTOCONSUMO#0155",
+     0.7292
+    ],
+    [
+     "BOE-METCARGOS#0044",
+     0.7283
+    ],
+    [
+     "BOE-AUTOCONSUMO#0029",
+     0.7025
+    ],
+    [
+     "BOE-AUTOCONSUMO#0034",
+     0.6968
+    ],
+    [
+     "CNMC-GUIA-ELEC#0056",
+     0.6878
+    ],
+    [
+     "BOE-RD88-2026#0057",
+     0.6869
+    ],
+    [
+     "END-CCGG#0017",
+     0.6858
+    ],
+    [
+     "BOE-CARGOS-2026#0030",
+     0.6818
+    ],
+    [
+     "BOE-AUTOCONSUMO#0037",
+     0.6809
+    ]
+   ],
+   "sim_max": 0.7334819436073303,
+   "puestos_oro": [
+    160
+   ],
+   "puesto": 160,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": false,
+   "acierto@10": false
+  },
+  {
+   "id": "P10",
+   "tipo": "normal",
+   "pregunta": "¿Qué porcentaje de los cargos del sistema eléctrico de la factura de 2026 se destina a RECORE?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-CARGOS-2026#0035",
+     0.7883
+    ],
+    [
+     "BOE-CARGOS-2026#0022",
+     0.7882
+    ],
+    [
+     "BOE-CARGOS-2026#0000",
+     0.7718
+    ],
+    [
+     "BOE-METCARGOS#0022",
+     0.754
+    ],
+    [
+     "BOE-CARGOS-2026#0024",
+     0.7456
+    ],
+    [
+     "BOE-CARGOS-2026#0008",
+     0.7398
+    ],
+    [
+     "BOE-BONOSOCIAL#0056",
+     0.7308
+    ],
+    [
+     "BOE-PEAJES-2026#0003",
+     0.7291
+    ],
+    [
+     "BOE-BONOSOCIAL#0031",
+     0.7242
+    ],
+    [
+     "BOE-CARGOS-2026#0028",
+     0.7223
+    ]
+   ],
+   "sim_max": 0.7883177995681763,
+   "puestos_oro": [
+    5
+   ],
+   "puesto": 5,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": true,
+   "acierto@10": true
+  },
+  {
+   "id": "P11",
+   "tipo": "normal",
+   "pregunta": "¿Cuánto paga el sistema eléctrico en 2026 para compensar el sobrecoste de producir electricidad en las islas y los territorios no peninsulares?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-METCARGOS#0022",
+     0.7375
+    ],
+    [
+     "BOE-PVPC#0123",
+     0.716
+    ],
+    [
+     "BOE-CARGOS-2026#0022",
+     0.6946
+    ],
+    [
+     "CNMC-GUIA-ELEC#0003",
+     0.692
+    ],
+    [
+     "BOE-CARGOS-2026#0028",
+     0.6848
+    ],
+    [
+     "BOE-METCARGOS#0020",
+     0.6846
+    ],
+    [
+     "BOE-CARGOS-2026#0000",
+     0.6812
+    ],
+    [
+     "CNMC-GUIA-ELEC#0056",
+     0.6739
+    ],
+    [
+     "BOE-PVPC#0014",
+     0.6607
+    ],
+    [
+     "BOE-CARGOS-2026#0035",
+     0.6605
+    ]
+   ],
+   "sim_max": 0.7374904155731201,
+   "puestos_oro": [
+    3
+   ],
+   "puesto": 3,
+   "acierto@1": false,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true
+  },
+  {
+   "id": "P12",
+   "tipo": "normal",
+   "pregunta": "Somos familia numerosa y tenemos bono social, ¿hasta cuántos kWh al año se aplica el descuento?",
+   "respondible": true,
+   "top10": [
+    [
+     "CNMC-GUIA-ELEC#0024",
+     0.7586
+    ],
+    [
+     "BOE-BONOSOCIAL#0120",
+     0.6499
+    ],
+    [
+     "CNMC-GUIA-ELEC#0019",
+     0.6163
+    ],
+    [
+     "BOE-BONOSOCIAL#0097",
+     0.6073
+    ],
+    [
+     "CNMC-GUIA-ELEC#0014",
+     0.602
+    ],
+    [
+     "BOE-BONOSOCIAL#0083",
+     0.5984
+    ],
+    [
+     "BOE-BONOSOCIAL#0011",
+     0.5937
+    ],
+    [
+     "BOE-BONOSOCIAL#0022",
+     0.5935
+    ],
+    [
+     "CNMC-NP-PEAJES26#0002",
+     0.5738
+    ],
+    [
+     "SOM-CCGG#0050",
+     0.5646
+    ]
+   ],
+   "sim_max": 0.7586191892623901,
+   "puestos_oro": [
+    1
+   ],
+   "puesto": 1,
+   "acierto@1": true,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true
+  },
+  {
+   "id": "P13",
+   "tipo": "normal",
+   "pregunta": "Una vez que me conceden el bono social, ¿durante cuánto tiempo se aplica?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-BONOSOCIAL#0041",
+     0.725
+    ],
+    [
+     "BOE-BONOSOCIAL#0046",
+     0.6702
+    ],
+    [
+     "BOE-BONOSOCIAL#0040",
+     0.6064
+    ],
+    [
+     "BOE-BONOSOCIAL#0118",
+     0.6061
+    ],
+    [
+     "BOE-BONOSOCIAL#0088",
+     0.6024
+    ],
+    [
+     "BOE-BONOSOCIAL#0091",
+     0.5866
+    ],
+    [
+     "BOE-BONOSOCIAL#0036",
+     0.5808
+    ],
+    [
+     "BOE-BONOSOCIAL#0045",
+     0.5649
+    ],
+    [
+     "BOE-BONOSOCIAL#0102",
+     0.5605
+    ],
+    [
+     "BOE-BONOSOCIAL#0083",
+     0.5455
+    ]
+   ],
+   "sim_max": 0.7249513864517212,
+   "puestos_oro": [
+    64
+   ],
+   "puesto": 64,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": false,
+   "acierto@10": false
+  },
+  {
+   "id": "P14",
+   "tipo": "dificil",
+   "pregunta": "Mi casa del pueblo lleva años sin contrato de luz. ¿Durante cuánto tiempo se conservan los derechos para no tener que volver a pagarlos al dar de alta otra vez la luz?",
+   "respondible": true,
+   "top10": [
+    [
+     "IDAE-COLECTIVO#0051",
+     0.601
+    ],
+    [
+     "BOE-BONOSOCIAL#0101",
+     0.5556
+    ],
+    [
+     "INT-CCGG#0024",
+     0.5439
+    ],
+    [
+     "BOE-BONOSOCIAL#0093",
+     0.5422
+    ],
+    [
+     "TOT-CCGG#0002",
+     0.5396
+    ],
+    [
+     "BOE-RD88-2026#0176",
+     0.5391
+    ],
+    [
+     "BOE-BONOSOCIAL#0074",
+     0.5372
+    ],
+    [
+     "BOE-BONOSOCIAL#0108",
+     0.5361
+    ],
+    [
+     "BOE-BONOSOCIAL#0098",
+     0.5303
+    ],
+    [
+     "BOE-BONOSOCIAL#0107",
+     0.5299
+    ]
+   ],
+   "sim_max": 0.600954532623291,
+   "puestos_oro": [
+    88
+   ],
+   "puesto": 88,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": false,
+   "acierto@10": false
+  },
+  {
+   "id": "P15",
+   "tipo": "normal",
+   "pregunta": "¿Qué potencia contratada y qué consumo anual tiene el consumidor tipo con aire acondicionado que usa el comparador de la CNMC?",
+   "respondible": true,
+   "top10": [
+    [
+     "CNMC-GUIA-ELEC#0030",
+     0.6845
+    ],
+    [
+     "TOT-CCGG#0044",
+     0.6485
+    ],
+    [
+     "CNMC-GUIA-ELEC#0034",
+     0.6199
+    ],
+    [
+     "BOE-AUTOCONSUMO#0136",
+     0.6101
+    ],
+    [
+     "BOE-PVPC#0066",
+     0.6055
+    ],
+    [
+     "REP-CCGG#0033",
+     0.6039
+    ],
+    [
+     "BOE-BONOSOCIAL#0063",
+     0.5928
+    ],
+    [
+     "CNMC-NP-COMERC26#0001",
+     0.5925
+    ],
+    [
+     "IDAE-COLECTIVO#0020",
+     0.5882
+    ],
+    [
+     "BOE-AUTOCONSUMO#0029",
+     0.5801
+    ]
+   ],
+   "sim_max": 0.684475302696228,
+   "puestos_oro": [
+    1
+   ],
+   "puesto": 1,
+   "acierto@1": true,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true
+  },
+  {
+   "id": "P16",
+   "tipo": "dificil",
+   "pregunta": "Si pongo placas solares en casa, ¿en cuántos años más o menos recupero lo que me he gastado?",
+   "respondible": true,
+   "top10": [
+    [
+     "IDAE-COLECTIVO#0009",
+     0.578
+    ],
+    [
+     "IDAE-COLECTIVO#0008",
+     0.5691
+    ],
+    [
+     "BOE-AUTOCONSUMO#0079",
+     0.5527
+    ],
+    [
+     "IDAE-5PASOS#0002",
+     0.5519
+    ],
+    [
+     "IDAE-COLECTIVO#0006",
+     0.5192
+    ],
+    [
+     "IDAE-COLECTIVO#0119",
+     0.5016
+    ],
+    [
+     "SOM-CCGG#0049",
+     0.4883
+    ],
+    [
+     "BOE-AUTOCONSUMO#0028",
+     0.4711
+    ],
+    [
+     "BOE-BONOSOCIAL#0031",
+     0.4558
+    ],
+    [
+     "IDAE-COLECTIVO#0113",
+     0.4432
+    ]
+   ],
+   "sim_max": 0.5779559016227722,
+   "puestos_oro": [
+    4
+   ],
+   "puesto": 4,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": true,
+   "acierto@10": true
+  },
+  {
+   "id": "P17",
+   "tipo": "normal",
+   "pregunta": "Con autoconsumo con excedentes, ¿hasta qué potencia está la instalación exenta de pedir permisos de acceso y conexión?",
+   "respondible": true,
+   "top10": [
+    [
+     "IDAE-COLECTIVO#0067",
+     0.7448
+    ],
+    [
+     "IDAE-5PASOS-CP#0010",
+     0.728
+    ],
+    [
+     "IDAE-COLECTIVO#0018",
+     0.6881
+    ],
+    [
+     "BOE-AUTOCONSUMO#0131",
+     0.6841
+    ],
+    [
+     "CNMC-GUIA-ELEC#0041",
+     0.6808
+    ],
+    [
+     "IDAE-COLECTIVO#0083",
+     0.6722
+    ],
+    [
+     "REP-CCGG#0001",
+     0.6702
+    ],
+    [
+     "BOE-AUTOCONSUMO#0024",
+     0.6653
+    ],
+    [
+     "IDAE-COLECTIVO#0024",
+     0.665
+    ],
+    [
+     "BOE-AUTOCONSUMO#0084",
+     0.6648
+    ]
+   ],
+   "sim_max": 0.7447695732116699,
+   "puestos_oro": [
+    14
+   ],
+   "puesto": 14,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": false,
+   "acierto@10": false
+  },
+  {
+   "id": "P18",
+   "tipo": "normal",
+   "pregunta": "¿Cuántos días tengo para desistir del contrato de luz con Endesa después de firmarlo?",
+   "respondible": true,
+   "top10": [
+    [
+     "REP-SINPERM#0003",
+     0.6476
+    ],
+    [
+     "REP-CCGG#0081",
+     0.645
+    ],
+    [
+     "END-CCGG#0053",
+     0.6301
+    ],
+    [
+     "INT-CCGG#0045",
+     0.6111
+    ],
+    [
+     "END-CCGG#0022",
+     0.6093
+    ],
+    [
+     "BOE-RD88-2026#0064",
+     0.599
+    ],
+    [
+     "EXXI-PVPC#0034",
+     0.5973
+    ],
+    [
+     "EVM-CCGG#0002",
+     0.5946
+    ],
+    [
+     "TOT-CCGG#0004",
+     0.5812
+    ],
+    [
+     "END-CCGG#0009",
+     0.5754
+    ]
+   ],
+   "sim_max": 0.6476203203201294,
+   "puestos_oro": [
+    3
+   ],
+   "puesto": 3,
+   "acierto@1": false,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true
+  },
+  {
+   "id": "P19",
+   "tipo": "normal",
+   "pregunta": "¿Cuánto cobra Integra Energía de coste de gestión por cada factura?",
+   "respondible": true,
+   "top10": [
+    [
+     "INT-CCGG#0009",
+     0.754
+    ],
+    [
+     "BOE-PVPC#0124",
+     0.7411
+    ],
+    [
+     "TOT-CCGG#0007",
+     0.736
+    ],
+    [
+     "IDAE-5PASOS#0015",
+     0.7273
+    ],
+    [
+     "BOE-BONOSOCIAL#0062",
+     0.7065
+    ],
+    [
+     "BOE-PVPC#0097",
+     0.6976
+    ],
+    [
+     "BOE-BONOSOCIAL#0031",
+     0.6909
+    ],
+    [
+     "BOE-PVPC#0048",
+     0.6869
+    ],
+    [
+     "BOE-PVPC#0056",
+     0.6806
+    ],
+    [
+     "BOE-METCARGOS#0029",
+     0.6758
+    ]
+   ],
+   "sim_max": 0.754010021686554,
+   "puestos_oro": [
+    22
+   ],
+   "puesto": 22,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": false,
+   "acierto@10": false
+  },
+  {
+   "id": "P20",
+   "tipo": "normal",
+   "pregunta": "Con TotalEnergies, si no se pacta otra cosa, ¿cuántos días tengo para pagar la factura?",
+   "respondible": true,
+   "top10": [
+    [
+     "END-CCGG#0054",
+     0.667
+    ],
+    [
+     "TOT-CCGG#0018",
+     0.652
+    ],
+    [
+     "END-CCGG#0009",
+     0.6462
+    ],
+    [
+     "MET-CCGG#0003",
+     0.6402
+    ],
+    [
+     "INT-CCGG#0055",
+     0.6221
+    ],
+    [
+     "END-CCGG#0055",
+     0.6211
+    ],
+    [
+     "EXXI-PVPC#0034",
+     0.6165
+    ],
+    [
+     "REP-CCGG#0053",
+     0.6098
+    ],
+    [
+     "MET-CCGG#0015",
+     0.6087
+    ],
+    [
+     "INT-CCGG#0024",
+     0.6079
+    ]
+   ],
+   "sim_max": 0.6669557690620422,
+   "puestos_oro": [
+    2
+   ],
+   "puesto": 2,
+   "acierto@1": false,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true
+  },
+  {
+   "id": "S01",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Cuánto cuesta el kWh de la tarifa de Octopus Energy en 2026?",
+   "respondible": false,
+   "top10": [
+    [
+     "TOT-CCGG#0007",
+     0.6018
+    ],
+    [
+     "INT-CCGG#0009",
+     0.5894
+    ],
+    [
+     "BOE-AUTOCONSUMO#0125",
+     0.5723
+    ],
+    [
+     "BOE-PVPC#0124",
+     0.572
+    ],
+    [
+     "TOT-CCGG#0016",
+     0.5686
+    ],
+    [
+     "BOE-PVPC#0097",
+     0.5636
+    ],
+    [
+     "BOE-PVPC#0066",
+     0.5631
+    ],
+    [
+     "TOT-CCGG#0025",
+     0.557
+    ],
+    [
+     "BOE-PVPC#0107",
+     0.5529
+    ],
+    [
+     "BOE-PVPC#0048",
+     0.5524
+    ]
+   ],
+   "sim_max": 0.6017667055130005
+  },
+  {
+   "id": "S02",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Qué precio tiene el término de potencia de la tarifa Plan Estable de Iberdrola?",
+   "respondible": false,
+   "top10": [
+    [
+     "BOE-CARGOS-2026#0028",
+     0.6516
+    ],
+    [
+     "BOE-PVPC#0072",
+     0.6414
+    ],
+    [
+     "INT-CCGG#0009",
+     0.6278
+    ],
+    [
+     "CNMC-GUIA-ELEC#0002",
+     0.6147
+    ],
+    [
+     "INT-CCGG#0005",
+     0.6138
+    ],
+    [
+     "INT-CCGG#0004",
+     0.5991
+    ],
+    [
+     "BOE-PVPC#0070",
+     0.5972
+    ],
+    [
+     "EVM-CCGG#0045",
+     0.587
+    ],
+    [
+     "BOE-CARGOS-2026#0008",
+     0.5856
+    ],
+    [
+     "INT-CCGG#0052",
+     0.5845
+    ]
+   ],
+   "sim_max": 0.6515557169914246
+  },
+  {
+   "id": "S03",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Qué penalización me cobra Holaluz si me doy de baja antes de un año?",
+   "respondible": false,
+   "top10": [
+    [
+     "MET-CCGG#0003",
+     0.487
+    ],
+    [
+     "REP-CCGG#0056",
+     0.4462
+    ],
+    [
+     "BOE-PVPC#0134",
+     0.4385
+    ],
+    [
+     "EXXI-PVPC#0034",
+     0.4384
+    ],
+    [
+     "INT-CCGG#0055",
+     0.4375
+    ],
+    [
+     "MET-CCGG#0025",
+     0.4332
+    ],
+    [
+     "BOE-AUTOCONSUMO#0105",
+     0.425
+    ],
+    [
+     "REP-SINPERM#0011",
+     0.4217
+    ],
+    [
+     "INT-CCGG#0003",
+     0.4155
+    ],
+    [
+     "REP-CCGG#0020",
+     0.4132
+    ]
+   ],
+   "sim_max": 0.48699867725372314
+  },
+  {
+   "id": "S04",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Cuál fue el precio medio del PVPC en octubre de 2026?",
+   "respondible": false,
+   "top10": [
+    [
+     "BOE-METCARGOS#0058",
+     0.711
+    ],
+    [
+     "BOE-PVPC#0053",
+     0.6838
+    ],
+    [
+     "BOE-METCARGOS#0045",
+     0.6816
+    ],
+    [
+     "BOE-CARGOS-2026#0034",
+     0.6499
+    ],
+    [
+     "EXXI-PVPC#0006",
+     0.6475
+    ],
+    [
+     "BOE-PVPC#0066",
+     0.6463
+    ],
+    [
+     "BOE-PVPC#0096",
+     0.6454
+    ],
+    [
+     "BOE-BONOSOCIAL#0031",
+     0.6409
+    ],
+    [
+     "TOT-CCGG#0016",
+     0.6377
+    ],
+    [
+     "BOE-BONOSOCIAL#0049",
+     0.6328
+    ]
+   ],
+   "sim_max": 0.7110280990600586
+  },
+  {
+   "id": "S05",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Cuánta subvención da la Comunidad de Madrid en 2026 por instalar placas solares en una vivienda?",
+   "respondible": false,
+   "top10": [
+    [
+     "IDAE-5PASOS#0002",
+     0.6233
+    ],
+    [
+     "IDAE-COLECTIVO#0008",
+     0.618
+    ],
+    [
+     "IDAE-COLECTIVO#0006",
+     0.611
+    ],
+    [
+     "BOE-AUTOCONSUMO#0028",
+     0.5981
+    ],
+    [
+     "BOE-AUTOCONSUMO#0079",
+     0.5951
+    ],
+    [
+     "BOE-PEAJES-2026#0020",
+     0.5769
+    ],
+    [
+     "IDAE-COLECTIVO#0119",
+     0.575
+    ],
+    [
+     "IDAE-COLECTIVO#0009",
+     0.5743
+    ],
+    [
+     "BOE-METCARGOS#0037",
+     0.5654
+    ],
+    [
+     "IDAE-COLECTIVO#0051",
+     0.5517
+    ]
+   ],
+   "sim_max": 0.6232719421386719
+  }
+ ],
+ "metricas": {
+  "acierto@1": 0.25,
+  "acierto@3": 0.4,
+  "acierto@5": 0.5,
+  "acierto@10": 0.5,
+  "acierto@3_dificiles": 0.16666666666666666,
+  "similitud_max_respondibles": [
+   0.533,
+   0.867
+  ],
+  "similitud_max_sin_respuesta": [
+   0.487,
+   0.711
+  ],
+  "umbral_separa": false
+ },
+ "fallos": [],
+ "coste": {
+  "una_vez_indexar": {
+   "fragmentos": 1699,
+   "tokens_embebidos": 424854,
+   "segundos_cpu": 76.1,
+   "medido_en_esta_ejecucion": false
+  }
+ }
+}

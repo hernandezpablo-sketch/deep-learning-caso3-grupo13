@@ -1,0 +1,668 @@
+[[PAGINA 1]]
+CG Contrato electricidad HOGAR (1/4)
+| PRIMERA: OBJETO DEL CONTRATO.- El presente contrato tiene por objeto la adquisición
+de energía eléctrica por parte del Cliente a la Comercializadora para su consumo en el punto
+de suministro identiﬁcado en las Condiciones Particulares. La energía adquirida se destinará
+exclusivamente al uso residencial en el punto de suministro indicado, no pudiendo el Cliente
+cederla ni venderla a terceros. Salvo que el Cliente maniﬁeste lo contrario, la
+Comercializadora actuará como su mandataria para la suscripción y gestión del contrato de
+acceso a terceros a la red (ATR) con la Distribuidora. El CLIENTE es el único responsable de
+mantener su instalación receptora y aparatos en perfectas condiciones de funcionamiento,
+seguridad y conservación, debiendo cumplir con los requisitos técnicos exigidos por la
+normativa vigente. INTEGRA ENERGÍA no es la propietaria de las redes y, según lo dispuesto
+en los Artículos 105.7 y 109 del Real Decreto 1955/2000, la responsabilidad por el
+cumplimiento de los índices de calidad y los daños derivados de incidencias en la red
+corresponde exclusivamente a la empresa distribuidora, contra las que el cliente tiene acción
+directa. | SEGUNDA: ENTRADA EN VIGOR Y DURACIÓN DEL CONTRATO Y
+RENOVACIÓN.- El presente Contrato se perfecciona y obliga a las partes desde la fecha de
+su ﬁrma. No obstante, la eﬁcacia de las obligaciones relativas a la adquisición de energía y el
+acceso a las redes queda supeditada a la activación efectiva del contrato de acceso a las
+redes (ATR) por parte de la Empresa Distribuidora. INTEGRA ENERGÍA realizará los trámites
+necesarios en nombre del CLIENTE para dicha activación. El Contrato tendrá una duración
+inicial de DOCE (12) MESES a contar desde la fecha de inicio de la adquisición de energía.
+Finalizado este plazo, a falta de suscripción de un nuevo contrato expreso o de notiﬁcación
+fehaciente de baja deﬁnitiva con una antelación mínima de quince (15) días, INTEGRA
+ENERGÍA continuará con el suministro de energía eléctrica. En este supuesto, y para el caso
+de contratos a precio ﬁjo, el contrato se entenderá prorrogado tácitamente por periodos
+anuales, si bien las condiciones económicas pasarán a regirse automáticamente por la
+Cláusula VIGESIMOCUARTA (“Fórmula Pool”), aplicando el precio de mercado indexado sin
+descuentos, con umbral 0 y sin compromiso de permanencia para el Cliente. Las nuevas
+condiciones serán debidamente informadas al CLIENTE por escrito y de forma separada a la
+factura, con un mes de antelación a su aplicación, o, conforme indique la normativa vigente,
+pudiendo ser mediante SMS certiﬁcado. En caso de nuevo contrato deberá ser expreso, ya
+sea por escrito o por medios telefónicos telemáticos. El CLIENTE podrá rescindir el contrato en
+cualquier momento. Si se trata de un consumidor persona física acogido al segmento
+tarifario 2.0TD, no procederá cargo alguno en concepto de penalización por rescisión, salvo
+que se trate de un contrato a precio ﬁjo y la rescisión se produzca antes de la primera
+prórroga anual. En tal caso, la penalización no podrá exceder el 5% de la energía estimada
+pendiente de suministro. A la ﬁnalización del contrato, por cualquier causa, el CLIENTE vendrá
+obligado al pago de la energía adquirida y los conceptos regulados devengados hasta el
+momento en que la Distribuidora haga efectiva la baja o el cambio de comercializador. Para
+tarifas diferentes a la 2.0TD (3.0TD y superiores): Dada la complejidad técnica y los
+compromisos de adquisición de energía en mercados de futuros asociados a estos
+suministros, si el CLIENTE rescinde el contrato antes del vencimiento del plazo pactado,
+vendrá obligado a abonar a INTEGRA ENERGÍA una penalización por resolución anticipada
+equivalente al 5 % del importe de la energía estimada pendiente de suministro hasta la
+fecha de finalización del contrato. | TERCERA: CONDICIONES ECONÓMICAS.- El precio de
+la energía que el Cliente abonará se determinará según la modalidad tarifaria elegida. Si ha
+optado por un Precio Fijo, su tarifa será estable durante el periodo acordado y no se le
+aplicarán ajustes por la variación del mercado diario. Si ha elegido la Fórmula Pool (Precio
+Indexado), el precio variará mensualmente según la cotización del mercado mayorista,
+aplicándose los ajustes regulados en la Cláusula Vigesimocuarta. En caso de haber suscrito
+la Tarifa Híbrida (indexada), el precio variará mensualmente según el mercado mayorista, si
+bien disfrutará de un periodo inicial sin ajustes de mercado, conforme a lo establecido en la
+Cláusula Vigesimoquinta. El Cliente se obliga al pago de la contraprestación económica por
+la energía adquirida, la cual se desglosa en los siguientes conceptos, cuyos valores
+especíﬁcos se detallan en el ANEXO CUPS y en el Resumen de Oferta que forman parte
+integrante de este contrato: Término de Potencia (€/kW y día): Importe ﬁjo en función de la
+potencia contratada por el Cliente para cada periodo tarifario. Término de Energía (€/kWh):
+Importe variable en función del consumo efectivo realizado por el Cliente en cada periodo de
+facturación. En la modalidad de Precio Fijo, este precio incluye la totalidad de los costes de
+adquisición en el mercado mayorista y los Servicios de Ajuste del Sistema (SAS). Cargos:
+destinados a sufragar costes del sistema eléctrico. El precio podrá ser revisado, sin que ello
+suponga una modiﬁcación del contrato, por la variación en el coste de alguno de los
+componentes regulados que hubieran sido tenidos en cuenta para establecer el mismo, así
+como por la modiﬁcación o creación de cualquier coste que grave la actividad de
+comercialización de energía. Asimismo, si por cualquier disposición se modiﬁcara la
+estructura tarifaria y/o la denominación de las tarifas y/o sus periodos, estas serán ajustadas
+conforme a la misma. En el supuesto de que ello conlleve la aparición de nuevos periodos
+tarifarios, salvo que la normativa establezca como realizar la adaptación, a los mismos se les
+aplicará el precio del periodo P1, sin que ello suponga modiﬁcación del contrato. Además de
+lo anterior el cliente se obliga al pago de: (i) Alquiler de equipos de medida y control. Los
+excesos de energía reactiva y potencia de acuerdo a la normativa vigente. (ii) El depósito de
+garantía que solicite la distribuidora. (iii) Los gastos que repercuta la distribuidora en concepto
+de enganche, extensión, reconexión o reapertura, veriﬁcación etc.… y todos aquellos
+necesarios para la creación del nuevo CUPS o para la ampliación del existente. (iv) Las
+refacturaciones complementarias realizadas por la distribuidora. (v) Los consumos
+comunicados por la distribuidora no facturados previamente, sea cual fuere el motivo, si bien
+en caso de que el mismo sea un expediente de fraude, dicho consumo será facturado al
+precio base establecido en el Plan de Precios. En estos casos de fraude. para aquellos
+contratos que se encuentren bajo la modalidad 'Fórmula Pool', se aplicará al consumo el
+precio base del término variable (energía) establecido en el Plan de Precios o Anexo
+correspondiente, sin la aplicación de ningún tipo de descuento, y a efectos del cálculo de los
+Ajustes de Mercado (A.M.), el intervalo de precios (mínimo y máximo) o umbral pactado
+pasará a establecerse en 0 €/MWh para todo el periodo que determine la distribuidora
+correspondiente al expediente de fraude. (vi) Otros conceptos regulados: Tales como el coste
+del Bono Social, aportaciones al Fondo de Eﬁciencia Energética o cualquier otro que sea
+legalmente exigible. (vii) Impuestos: Se aplicará el Impuesto Especial sobre la Electricidad y el
+IVA (o IGIC/IPSI según corresponda) conforme a los tipos impositivos vigentes en el momento
+del devengo. (viii) El coste de gestión, en concepto de mantenimiento del área privada y
+gestión de datos del contrato y coste ﬁnanciero, que la obligación legal de prestar garantías
+ante el Operador del Sistema (REE) y del Mercado (OMIE), así como el desfase ﬁnanciero de
+pagos, son pagaderos conforme al siguiente desglose: Coste de gestión: 1,50 €/factura; Coste
+ﬁnanciero, en caso de tarifas fórmula pool (indexadas) variará en función del coste de la
+energía en el periodo a facturar, deﬁnido conforme a la cláusula general VIGESIMOCUARTA,
+de tal modo que si el coste de la energía es inferior a 51€/MW el coste ﬁnanciero a aplicar
+será de 1,00 €/factura, si el coste de la energía resulta entre 51 €/MW y 80 €/MW, el coste
+ﬁnanciero será de 1,50 €/factura y si el coste de la energía es superior a 80 €/MW, el coste
+ﬁnanciero a facturar será de 2,00 €/factura. En caso de tarifas a precio ﬁjo se establece en
+2,00 €/factura. (ix) Los intereses y gastos de devolución ocasionados por el impago. (x)
+Cualquier otro servicio que el CLIENTE contrate a INTEGRA ENERGÍA. (xi) Cualquier otra
+obligación derivada de la normativa, de las presentes Condiciones Generales o de las
+acordadas en los Anexos. Salvo en los contratos a precio ﬁjo, a los precios base aplicados en
+cada momento, se les aplicará la actualización que corresponda, según las variaciones del
+IPC, a fecha 1 de enero de cada año, limitándose su posible disminución o incremento hasta
+un máximo del 2%, de lo que será debidamente informado. Si el cliente pertenece a alguna
+asociación/grupo con el que INTEGRA ENERGÍA tenga un acuerdo en virtud del cual sus
+asociados accedan a un precio boniﬁcado, el cliente se podrá acoger a dicho precio previa
+petición expresa. En el caso de que el acuerdo con la asociación ﬁnalice y el cliente tenga
+contrato vigente con INTEGRA ENERGÍA está aplicará, desde esa fecha el precio pactado con
+el cliente en su momento, sin que ello suponga en ningún caso una modiﬁcación del
+contrato. | CUARTA: FACTURACIÓN.- Las Partes acuerdan expresamente que la
+facturación de la energía adquirida se realizará con periodicidad mensual. Ambas partes
+asumen esta periodicidad como una circunstancia esencial del presente contrato, necesaria
+para garantizar la transparencia en el gasto, el control del consumo por parte del CLIENTE y la
+estabilidad en la gestión de cobros de INTEGRA ENERGÍA. Con carácter general, la facturación
+se emitirá en base a las lecturas reales facilitadas por la Empresa Distribuidora o extraídas
+del contador telegestionado al que el cliente debe dar acceso a INTEGRA ENERGÍA. No
+obstante, si en el momento de la emisión de la factura no se dispusiera de la lectura real o
+de acceso a la telegestión, se podrá emitir una factura basada en un consumo calculado
+según los históricos de consumo del punto de suministro, factura que se regularizará, si fuera
+necesario y se hubiera recibido la lectura real, en la/s factura/s posterior/es, considerando
+las partes este procedimiento como correcto. Otros conceptos que se incluyen en tu factura: (i)
+cargos del sistema, (ii) cánones y cualquier otro valor regulado aprobado por la
+Administración. (iii) Derechos de acometida, enganche, veriﬁcación, inspecciones periódicas
+y gastos por desconexión/reconexión que la Empresa Distribuidora facture a la
+Comercializadora por cuenta del Cliente. (iv) Aquellos servicios de valor añadido (como
+monitorización de consumo o mantenimiento) que hayan sido contratados expresamente
+por el Cliente. (v) El coste del alquiler del equipo de medida y control. (vi) Impuesto Especial
+sobre la Electricidad e IVA (o IGIC/IPSI) según la normativa vigente. Si por error administrativo,
+de lectura o mal funcionamiento del equipo no imputable al Cliente, se hubieran cobrado
+cantidades superiores a las debidas, INTEGRA ENERGÍA devolverá el total de lo cobrado
+indebidamente en la primera facturación siguiente, aplicando el interés legal del dinero
+incrementado en 1,5%. Si se hubieran facturado cantidades inferiores, la diferencia podrá ser
+prorrateada en tantas facturas mensuales como meses transcurrieron en el error. En cuanto
+al término ﬁjo, la facturación se basará en la potencia contratada. No obstante, si la Empresa
+Distribuidora comunica que la potencia máxima técnicamente admisible de la instalación es
+inferior a la contratada, se ajustará automáticamente la facturación a dicho límite técnico
+hasta que el Cliente regularice su instalación. El Cliente será responsable de los costes
+derivados de los excesos de potencia que se produzcan sobre dicho límite técnico, conforme
+a los parámetros de la Distribuidora. | QUINTA: FORMA Y PLAZOS DE PAGO.- El CLIENTE
+tiene derecho a elegir el medio de pago para el abono de las facturas derivadas de este
+contrato. Se establecen como medios principales: a) Domiciliación bancaria: En la entidad y
+número de cuenta (IBAN) facilitado por el CLIENTE. b) Pago Recurrente con Tarjeta
+(Suscripción): Mediante cargo automático mensual en la tarjeta de crédito o débito que el
+CLIENTE designe a través de la pasarela de pago segura de INTEGRA ENERGÍA. La elección de
+un medio de pago distinto a la domiciliación bancaria podrá conllevar la repercusión de los
+costes directos que su gestión genere, siempre que estos sean transparentes, objetivos y no
+discriminatorios. El cargo de la factura se hará el mismo día de su emisión o hábil posterior.
+El impago de cualquier factura en la fecha de vencimiento facultará a INTEGRA ENERGÍA para:
+Reclamar el interés legal del dinero incrementado en tres (3) puntos porcentuales,
+devengados desde el día siguiente al vencimiento sin necesidad de requerimiento previo.
+Repercutir al CLIENTE los costes directos y debidamente acreditados que la entidad ﬁnanciera
+cargue a la comercializadora por la devolución del recibo, con el límite máximo de los costes
+reales de gestión. Iniciar el procedimiento de suspensión del suministro por impago. Para
+consumidores personas físicas en su vivienda habitual con potencia contratada igual o
+inferior a 10 kW, INTEGRA ENERGÍA cumplirá estrictamente con el procedimiento y los plazos
+de dos (2) meses establecidos en la normativa vigente. El hecho de que una factura no sea
+girada o recibida en el plazo previsto no exime al Cliente de su obligación de pago. INTEGRA
+ENERGÍA mantiene el derecho a reclamar dichas cantidades en un momento posterior,
+respetando la normativa vigente. | SEXTA: EQUIPOS DE MEDIDA Y CONTROL.- El
+CLIENTE deberá disponer de equipos de medida y control de potencia adecuados y
+conformes al Real Decreto 1110/2007, de 24 de agosto, o normativa que lo sustituya. Los
+equipos podrán ser propiedad del CLIENTE o ser alquilados a la Empresa Distribuidora. En el
+caso de consumidores de baja tensión (segmento 2.0TD), la Empresa Distribuidora está
+obligada a poner a disposición del CLIENTE los equipos necesarios en régimen de alquiler,
+cuyos precios están regulados administrativamente. El CLIENTE es responsable de la custodia
+de los equipos y de garantizar que la instalación cumpla las condiciones técnicas y de
+seguridad. El mantenimiento de los equipos corresponde a su propietario (el CLIENTE o la
+Empresa Distribuidora). El CLIENTE, como responsable del punto de medida, facilitará el
+acceso al mismo al personal acreditado de la Empresa Distribuidora o del Operador del
+Sistema para tareas de lectura, instalación, veriﬁcación o mantenimiento. Asimismo,
+permitirá el acceso a representantes de INTEGRA ENERGÍA, al Encargado de la Lectura, al
+Operador del Sistema, a la CNMC y a las Administraciones competentes conforme a la
+normativa vigente. En suministros con contadores integrados en sistemas de telegestión, el
+CLIENTE faculta a INTEGRA ENERGÍA para acceder a los datos de medida y curvas de carga
+necesarios para la facturación y optimización del consumo. El CLIENTE tendrá acceso a sus
+datos de consumo. Tanto el CLIENTE como INTEGRA ENERGÍA tienen derecho a solicitar ante la
+Administración competente la veriﬁcación de los equipos de medida. Si la veriﬁcación es a
+instancia del CLIENTE y el equipo funciona correctamente, los costes de la prueba serán a
+cargo del CLIENTE. Si se acredita un funcionamiento incorrecto o error administrativo, se
+procederá a una refacturación complementaria conforme al Artículo 45.2 del Real Decreto
+88/2026. En caso de que se hayan facturado cantidades superiores a las debidas, INTEGRA
+ENERGÍA devolverá el exceso en la primera facturación siguiente, incluyendo el interés legal
+del dinero incrementado en 1,5%. La solicitud de veriﬁcación no exime al CLIENTE de su
+obligación de pago de las facturas emitidas, sin perjuicio de la posterior regularización.
+FIRMADO - Fecha:
+(Firma CLIENTE)
+Integración Europea de Energía S.A.U. · Datos del registro · Tomo 4016 · Libro 0 · Folio 107 · HOJA: AS-44879 · INSCRIP 1 · ASTURIAS · CIF. A74340464
+
+[[PAGINA 2]]
+CG Contrato electricidad HOGAR (2/4)
+| SÉPTIMA: CALIDAD DEL SUMINISTRO Y RESPONSABILIDADES.- La energía objeto del
+presente Contrato será entregada por parte de la empresa distribuidora al CLIENTE con los
+niveles de calidad, seguridad y regularidad establecidos en la normativa vigente. Conforme a
+la Ley 24/2013, del Sector Eléctrico, las funciones de adquisición de energía y de gestión de
+redes están legalmente separadas: INTEGRA ENERGÍA, como empresa comercializadora,
+adquiere la energía para su venta al CLIENTE y gestiona la relación contractual y comercial. La
+Empresa Distribuidora de la zona es la titular de las redes y la única responsable técnica de
+la calidad del servicio, de la medida y de la energía efectivamente entregada en el punto de
+suministro, de conformidad con el artículo 105.1 del Real Decreto 1955/2000 y el artículo 109
+del mismo texto legal. Conforme a la normativa vigente, INTEGRA ENERGÍA, actuando como
+mandataria del CLIENTE en el contrato de acceso a la red, asumirá la tramitación y
+canalización de las reclamaciones que el CLIENTE desee formular frente a la Empresa
+Distribuidora por incidencias en la calidad del suministro (cortes, sobretensiones o
+alteraciones). El CLIENTE deberá comunicar la incidencia a INTEGRA ENERGÍA a la mayor
+brevedad posible para facilitar su gestión técnica. Sin perjuicio de la gestión realizada por
+INTEGRA ENERGÍA, el CLIENTE dispone de acción directa frente a la Empresa Distribuidora
+para reclamar las indemnizaciones por daños y perjuicios que pudieran corresponderle
+conforme al artículo 105.7 del Real Decreto 1955/2000. INTEGRA ENERGÍA trasladará al
+CLIENTE íntegramente todos los descuentos, boniﬁcaciones o compensaciones que la
+Empresa Distribuidora aplique en la facturación por interrupciones del servicio o falta de
+calidad, de acuerdo con el régimen previsto en el artículo 105.2 del citado Real Decreto.
+INTEGRA ENERGÍA garantiza el cumplimiento de sus obligaciones de atención al cliente,
+proporcionando asesoramiento sobre la calidad del servicio y el estado de sus
+reclamaciones. | OCTAVA: CONEXIÓN INICIAL Y DEPÓSITO DE GARANTÍA.- La
+conexión inicial del suministro y, en su caso, la extensión de las redes, son responsabilidad
+técnica de la Empresa Distribuidora de la zona. Los plazos máximos para la ejecución de la
+conexión inicial son los establecidos en la normativa de calidad del suministro vigente
+(actualmente, con carácter general, 5 días hábiles para suministros en baja tensión que no
+requieran instalaciones de extensión, contados desde la formalización del contrato de
+acceso). En caso de que la Empresa Distribuidora incumpla los plazos máximos de conexión
+inicial por causas que le sean imputables, el Cliente tendrá derecho a percibir las
+compensaciones y reembolsos previstos legalmente. INTEGRA ENERGÍA, en su condición de
+comercializadora, gestionará ante la Distribuidora la aplicación de dichas compensaciones
+en favor del Cliente, trasladando íntegramente los importes o descuentos que correspondan
+en la facturación inmediata posterior a la resolución de la incidencia. La Empresa
+Distribuidora podrá exigir la constitución de un depósito de garantía. INTEGRA ENERGÍA,
+actuando en nombre del Cliente, tramitará dicho depósito ante la Distribuidora. El importe
+exacto exigido por la Distribuidora será repercutido al Cliente en la primera factura emitida
+tras la activación del suministro. Al ﬁnalizar la relación contractual, la Empresa Distribuidora
+procederá a la devolución del depósito directamente al Cliente en los términos y plazos
+legales. | NOVENA: SUSPENSIÓN DEL SUMINISTRO Y RESOLUCIÓN POR IMPAGO.-
+INTEGRA ENERGÍA podrá solicitar a la Empresa Distribuidora la suspensión del suministro de
+energía eléctrica en los siguientes supuestos: a) El impago, total o parcial, de las cantidades
+debidas por la adquisición de energía o conceptos regulados. b) La falta de constitución o
+actualización de la garantía de pago cuando sea legalmente exigible. c) El incumplimiento de
+las condiciones técnicas y de seguridad de las instalaciones del CLIENTE que supongan un
+riesgo para personas o bienes. d) Por terminación o resolución del presente Contrato por
+cualquier causa legal o contractualmente prevista. Para consumidores personas físicas en su
+vivienda habitual con potencia contratada igual o inferior a 10 kW, la suspensión se regirá por
+el procedimiento reglado previsto en el Artículo 19 del Real Decreto 897/2017. INTEGRA
+ENERGÍA requerirá fehacientemente el pago al CLIENTE, otorgando un plazo de dos meses
+desde la notiﬁcación antes de proceder a la solicitud de suspensión. Para el resto de
+consumidores el plazo de preaviso será de un mes. En ningún caso podrá señalarse como
+día para la suspensión un día festivo, ni en aquellos en que no exista servicio de atención al
+cliente (comercial y técnico), ni las vísperas de dichos días. No se suspenderá el suministro a
+aquellas instalaciones cuyos servicios hayan sido declarados esenciales. Asimismo, la
+Empresa Distribuidora no procederá a la suspensión del suministro en aquellas instalaciones
+que hayan sido declaradas como suministros esenciales, como pueden ser: Aquellos
+suministros de ámbito doméstico en los que se acredite documentalmente que el suministro
+es imprescindible para la alimentación de un equipo médico indispensable para mantener
+con vida a una persona. Aquellos consumidores que, cumpliendo los requisitos para ser
+beneﬁciarios del Bono Social, acrediten formar parte de una unidad de convivencia en la que
+haya, al menos, un menor de dieciséis años, o en la que el titular o alguno de sus miembros
+se encuentre en situación de dependencia reconocida de grado II o III, o tenga una
+discapacidad reconocida igual o superior al 33%. Es responsabilidad exclusiva del Cliente
+facilitar la documentación administrativa o médica que acredite el cumplimiento de estas
+condiciones ante la Empresa Distribuidora para su debida constancia en el Sistema de
+Información de Puntos de Suministro (SIPS). El Cliente podrá autorizar a INTEGRA ENERGÍA
+para que actúe como su mandatario en la remisión de dicha documentación a la
+Distribuidora, sin que ello traslade a la comercializadora la responsabilidad sobre la validez,
+vigencia o suﬁciencia de los documentos aportados. INTEGRA ENERGÍA no instará la
+suspensión del suministro cuando le conste fehacientemente la condición de esencialidad o
+vulnerabilidad protegida del punto de suministro. Efectuada la desconexión, INTEGRA
+ENERGÍA solicitará a la Distribuidora la reconexión en el plazo máximo de doce horas desde
+que se tenga constancia del pago íntegro de la deuda, los intereses devengados y la
+cantidad autorizada en concepto de gastos de reconexión. La Distribuidora procederá a la
+reconexión, como máximo, al día siguiente del abono. En caso de impago reiterado,
+INTEGRA ENERGÍA podrá condicionar el mantenimiento o restablecimiento del contrato a la
+constitución de un depósito de garantía o aval bancario. Dicho importe se ajustará a los
+límites previstos en el Artículo 36 del Real Decreto 88/2026 y será devuelto al CLIENTE tras la
+terminación del contrato, una vez liquidadas todas las obligaciones pendientes. El CLIENTE
+reconoce la facultad de la Empresa Distribuidora para suspender temporalmente el
+suministro por razones de seguridad, mantenimiento, reparación o fuerza mayor, de
+acuerdo con la normativa vigente. INTEGRA ENERGÍA no será responsable de los daños
+derivados de estas interrupciones técnicas ajenas a su control. | DÉCIMA: RÉGIMEN EN
+CASO DE CONCURSO DE ACREEDORES.- Ambas partes reconocen expresamente que
+el presente contrato es de tracto sucesivo y con obligaciones recíprocas, dada la continuidad
+necesaria en la adquisición y entrega de energía eléctrica. En caso de que cualquiera de las
+partes sea declarada en situación de concurso de acreedores, la vigencia, resolución y los
+efectos del contrato se regirán estrictamente por lo dispuesto en el Texto Refundido de la Ley
+Concursal o normativa que lo sustituya. La declaración de concurso no afectará a la facultad
+de INTEGRA ENERGÍA de instar la resolución del contrato por incumplimientos del Cliente,
+siguiendo el procedimiento de incidente concursal previsto legalmente. Lo dispuesto en esta
+cláusula se entenderá sin perjuicio de las limitaciones a la suspensión del suministro
+establecidas para consumidores vulnerables o instalaciones declaradas esenciales. |
+UNDÉCIMA: TERMINACIÓN Y RESCISIÓN DEL CONTRATO.- El presente contrato de
+adquisición de energía se extinguirá por las siguientes causas: (i) Por el vencimiento del
+periodo de duración inicial o de sus prórrogas, siempre que medie la notiﬁcación de no
+renovación prevista en la Cláusula Segunda. (ii) En cualquier momento, mediante documento
+escrito ﬁrmado por ambas partes. (iii) Por la formalización de un nuevo contrato de
+adquisición de energía con otro comercializador. La resolución del anterior contrato será
+automática una vez se active el cambio por la empresa distribuidora. (iv) Por el
+incumplimiento grave de las obligaciones derivadas del contrato por cualquiera de las
+partes, previa comunicación fehaciente con una antelación mínima de quince (15) días, salvo
+en los casos de impago, que se regirán por el procedimiento especial de suspensión y
+resolución previsto en la Cláusula Novena. (v) A solicitud del Cliente cuando este cese en el
+uso efectivo del punto de suministro (por traslado, venta o ﬁn de arrendamiento). (vi) Cuando
+las instalaciones del Cliente no cumplan con la normativa técnica o de seguridad vigente, y el
+Cliente no proceda a su subsanación tras el requerimiento de la Empresa Distribuidora o de
+la Administración. En caso de cliente persona física acogido al segmento tarifario 2.0TD: (i)
+Podrá rescindir el contrato en cualquier momento. (ii)Únicamente en el caso de que el Cliente
+haya suscrito una modalidad de Tarifa a Precio Fijo, y la rescisión se produzca antes de la
+ﬁnalización de la primera anualidad del contrato, INTEGRA ENERGÍA podrá aplicar una
+penalización por rescisión temprana, en caso de que la misma le produzca un perjuicio.
+Dicha penalización no podrá exceder el 5% del precio del contrato por la energía estimada
+pendiente de suministro. (iii) En ningún caso procederá el cobro de penalización alguna
+cuando la rescisión tenga por objeto el cambio de modalidad de contratación a Precio
+Voluntario para el Pequeño Consumidor (PVPC) por acreditar el Cliente los requisitos para ser
+considerado consumidor vulnerable, de acuerdo con el Real Decreto 897/2017. (iv) En las
+modalidades de Tarifa 2.0TD Tarifa Fórmula Pool (Indexada), el Cliente podrá rescindir el
+contrato en cualquier momento sin que proceda cargo alguno en concepto de penalización.
+Para tarifas diferentes a la 2.0TD (3.0TD y superiores): Dada la complejidad técnica y los
+compromisos de adquisición de energía en mercados de futuros asociados a estos
+suministros, si el CLIENTE rescinde el contrato antes del vencimiento del plazo pactado,
+vendrá obligado a abonar a INTEGRA ENERGÍA una penalización por resolución anticipada
+equivalente al 5 % del importe de la energía estimada pendiente de suministro hasta la
+fecha de finalización del contrato. Tras la resolución del contrato, el Cliente vendrá obligado al
+pago de la energía adquirida y de los conceptos regulados y resto de conceptos devengados
+hasta la fecha en que se haga efectiva la baja o el cambio de comercializadora. |
+DUODÉCIMA: REPRESENTACIÓN DEL CLIENTE Y SUBCONTRATACIÓN.- El Cliente
+otorga a INTEGRA ENERGÍA un mandato de representación para actuar en su nombre y
+representación frente a la Empresa Distribuidora y otras Comercializadoras. Esta facultad
+incluye la realización de todas las gestiones necesarias para la ejecución del contrato, tales
+como la suscripción, modiﬁcación o resolución del contrato de acceso a las redes (ATR), la
+activación del suministro, el cambio de titularidad y la cancelación de contratos previos con
+otros suministradores. INTEGRA ENERGÍA actuará como mandataria del Cliente conforme a lo
+previsto en el Artículo 34.2.b) del Reglamento general de suministro. El Cliente autoriza a
+INTEGRA ENERGÍA a subcontratar con terceros la realización de actividades auxiliares o
+instrumentales necesarias para la prestación del servicio. Se deja expresa constancia de que
+la subcontratación no alterará la relación jurídica directa entre el Cliente e INTEGRA ENERGÍA,
+quien mantendrá en todo momento la plena responsabilidad frente al consumidor por el
+cumplimiento de las obligaciones contractuales y la calidad de la atención prestada, sin que
+ello suponga coste adicional alguno para el Cliente. | DECIMOTERCERA: DERECHO DE
+DESISTIMIENTO.- El Cliente que ostente la condición de consumidor y usuario podrá desistir
+del presente contrato en un plazo de catorce (14) días naturales desde la fecha de su ﬁrma,
+sin necesidad de justiﬁcación ni penalización alguna. Para ello, deberá remitir una
+comunicación inequívoca a INTEGRA ENERGÍA a través de los canales de atención al cliente
+indicados en el contrato, pudiendo utilizar el modelo de formulario de desistimiento que
+consta a pie del contrato. El Cliente podrá solicitar expresamente que la prestación del
+servicio y los trámites de activación del suministro comiencen durante el plazo legal de
+desistimiento. En este caso el Cliente conserva su derecho a desistir del presente contrato en
+el plazo estipulado sin necesidad de justificación. En caso de ejercitar este derecho tras haber
+solicitado el inicio inmediato, el Cliente vendrá obligado a abonar a INTEGRA ENERGÍA el
+importe proporcional de la energía adquirida y los conceptos regulados devengados hasta la
+fecha en que se haga efectivo el cese del suministro o el retorno a su anterior
+comercializadora.
+FIRMADO - Fecha:
+(Firma CLIENTE)
+Integración Europea de Energía S.A.U. · Datos del registro · Tomo 4016 · Libro 0 · Folio 107 · HOJA: AS-44879 · INSCRIP 1 · ASTURIAS · CIF. A74340464
+
+[[PAGINA 3]]
+CG Contrato electricidad HOGAR (3/4)
+| DECIMOCUARTA: CAMBIO DE TITULARIDAD, POTENCIA, TARIFA.- Cualquier
+solicitud de traspaso del contrato de adquisición de energía supondrá la resolución del
+contrato anterior, debiendo, el nuevo titular formalizar un nuevo contrato de adquisición de
+energía bajo las condiciones económicas y contractuales vigentes en el momento de la
+solicitud. Asimismo, el usuario efectivo de la energía que ocupe la instalación con justo título
+podrá solicitar el cambio de titularidad a su nombre, siempre que se encuentre al corriente
+de pago de sus facturas. INTEGRA ENERGÍA no percibirá cantidad alguna por la expedición de
+los nuevos contratos derivados de los cambios de titularidad. El CLIENTE podrá solicitar
+modiﬁcaciones de la potencia contratada o de la modalidad tarifaria a través de los canales
+de atención al cliente de INTEGRA ENERGÍA. El distribuidor atenderá las peticiones de
+modiﬁcación siempre que haya transcurrido al menos doce meses desde la última
+modiﬁcación voluntaria, salvo cambios en la estructura tarifaria. Las reducciones de potencia
+no supondrán costes adicionales más allá de los regulados. El cambio de modalidad tarifaria
+podrá suponer la formalización de una adenda o un nuevo contrato con un nuevo Plan de
+Precios. El CLIENTE asumirá los derechos de acometida (extensión, acceso y enganche) o
+veriﬁcación que la Empresa Distribuidora repercuta legalmente a través de la factura de
+INTEGRA ENERGÍA. La negativa a ﬁrmar el nuevo contrato facultará a INTEGRA ENERGÍA para
+resolver la relación contractual y, en su caso, solicitar a la Empresa Distribuidora la
+suspensión del suministro o la baja del contrato de acceso, previa notiﬁcación fehaciente al
+interesado con los plazos de preaviso legalmente establecidos. INTEGRA ENERGÍA podrá
+ceder el contrato y los derechos y obligaciones dimanantes del mismo a cualquier sociedad
+habilitada para el ejercicio de la actividad de comercialización. Para ello cumplirá con los
+plazos y comunicaciones previstas en la normativa tanto a los clientes como a los
+Organismos Competentes. | DECIMOQUINTA: NOTIFICACIONES.- El CLIENTE tiene derecho
+a recibir la factura en formato papel de forma gratuita. No obstante, el CLIENTE, mediante la
+subscripción de este contrato, solicita expresamente el envío de su factura por medios
+electrónicos ya sea por correo electrónico o consultándola y descargándola en su portal del
+cliente o en la App. Siendo en todo caso el acceso gratuito. El Cliente podrá revocar esta
+solicitud en cualquier momento, volviendo al sistema de papel sin coste alguno. Para las
+comunicaciones relativas a la ejecución ordinaria del contrato, INTEGRA ENERGÍA utilizará los
+datos de contacto (dirección postal, correo electrónico o teléfono) facilitados por el CLIENTE. El
+uso de aplicaciones de mensajería instantánea (como WhatsApp) tendrá carácter
+meramente informativo, salvo que el CLIENTE haya prestado su consentimiento expreso para
+este canal especíﬁco. Las notiﬁcaciones que afecten a la validez del contrato, modiﬁcaciones
+de condiciones, requerimientos de pago o avisos de suspensión de suministro, deberán
+realizarse por medios que permitan tener constancia fehaciente de su recepción por el
+CLIENTE o su representante. INTEGRA ENERGÍA utilizará preferentemente medios electrónicos
+fehacientes, como el SMS certiﬁcado, pudiendo optar por el correo postal certiﬁcado, burofax
+o correo electrónico, etc…. INTEGRA ENERGÍA pone a disposición del CLIENTE un área privada
+en su portal web que servirá para consultar comunicaciones, facturas, etc…. El CLIENTE se
+obliga a mantener actualizados sus datos de contacto. INTEGRA ENERGÍA actuará con la
+diligencia debida para asegurar que las comunicaciones lleguen al CLIENTE, pero no será
+responsable de la falta de recepción derivada de la negligencia del CLIENTE en la
+actualización de sus datos, siempre que la empresa haya intentado la notiﬁcación en el
+último domicilio o medio comunicado fehacientemente. | DECIMOSEXTA:
+CONTRATACIÓN A DISTANCIA Y COMUNICACIONES ELECTRÓNICAS.- Las partes
+acuerdan que, en atención al interés legítimo de INTEGRA ENERGÍA, esta podrá dirigirse a EL
+CLIENTE con el ﬁn de gestionar la renovación de sus condiciones contractuales, informar
+sobre actualizaciones de precios o proponer la suscripción de nuevos productos y servicios
+del sector energético que sean similares o complementarios a los inicialmente contratados.
+Para ello, INTEGRA ENERGÍA podrá utilizar sistemas de claves de identiﬁcación, códigos de
+seguridad, SMS certiﬁcados con enlace a plataformas de contratación (landing pages) o
+cualquier otro sistema de ﬁrma electrónica que garantice la identidad del ﬁrmante y la
+integridad del consentimiento. El CLIENTE podrá oponerse en cualquier momento al
+tratamiento de sus datos con ﬁnes comerciales o revocar el consentimiento prestado para
+productos no similares, de forma sencilla y gratuita, a través de la dirección de correo
+electrónico dpo@integraenergia.es o mediante el procedimiento de "baja" que se incluirá en
+cada comunicación remitida. | DECIMOSÉPTIMA: DATOS DE CARÁCTER PERSONAL.-
+INTEGRACIÓN EUROPEA DE ENERGÍA S.A.U., con domicilio en C/DINAMARCA, 4 POLÍGONO
+ESPÍRITU SANTO, 33010 OVIEDO - ASTURIAS/ASTURIES, tratará los datos personales facilitados
+por el CLIENTE, así como aquellos que se generen durante la vigencia de la relación
+contractual, en calidad de responsable del tratamiento. Los datos serán tratados con la
+ﬁnalidad principal de gestionar la relación precontractual y contractual con el CLIENTE,
+incluyendo, entre otras actuaciones, la tramitación del alta o cambio de comercializador, la
+gestión del punto de suministro, la facturación, el cobro, la atención al cliente, la gestión de
+incidencias, reclamaciones y solicitudes, así como el mantenimiento de la relación
+contractual. La base jurídica de este tratamiento es la ejecución del contrato o la aplicación
+de medidas precontractuales solicitadas por el interesado, conforme al artículo 6.1.b) del
+RGPD. Asimismo, los datos podrán ser tratados para el cumplimiento de obligaciones
+legales aplicables a INTEGRACIÓN EUROPEA DE ENERGÍA S.A.U., incluyendo obligaciones en
+materia energética, tributaria, contable, de atención de derechos de los consumidores y
+usuarios, prevención del fraude y colaboración con autoridades u organismos públicos
+competentes, sobre la base del artículo 6.1.c) del RGPD. Determinados tratamientos
+necesarios para la gestión administrativa interna, prevención del fraude, gestión de impagos,
+defensa frente a reclamaciones o conservación de evidencias contractuales podrán estar
+amparados, cuando proceda, en el interés legítimo de la entidad, conforme al artículo 6.1.f)
+del RGPD. Los datos solicitados que resulten imprescindibles para la formalización y
+ejecución del contrato serán obligatorios y estarán marcados en dicho contrato. La negativa a
+facilitar dichos datos podrá impedir la tramitación del alta, el cambio de comercializador o la
+prestación del servicio contratado. Las categorías de datos tratados podrán incluir datos
+identiﬁcativos y de contacto, datos del punto de suministro, CUPS, dirección del suministro,
+datos de contratación, consumo energético, curvas de carga horaria cuando resulten
+necesarias para la prestación o facturación del servicio, datos económicos, bancarios, de
+facturación, cobro e impago y, en su caso, datos relativos a solvencia patrimonial en los
+términos legalmente previstos. INTEGRA ENERGÍA podrá remitir comunicaciones comerciales
+por correo electrónico u otros medios de comunicación electrónica equivalente cuando
+exista una relación contractual previa, los datos de contacto se hayan obtenido lícitamente y
+las comunicaciones se reﬁeran a productos o servicios propios similares a los inicialmente
+contratados. En todo caso, el CLIENTE podrá oponerse en cualquier momento a la recepción
+de comunicaciones comerciales mediante la marcación de la casilla habilitada a tal efecto y
+a través del mecanismo habilitado en cada una de las comunicaciones. Las comunicaciones
+comerciales telefónicas o aquellas que, por su naturaleza o por la normativa sectorial
+aplicable, requieran consentimiento, solicitud previa o petición expresa del interesado, sólo
+se realizarán cuando concurra la base legal correspondiente y respetando, en todo caso, los
+sistemas de exclusión publicitaria aplicables. La elaboración de perﬁles comerciales
+complejos, la adopción de decisiones automatizadas con efectos jurídicos o signiﬁcativos
+para el CLIENTE, o el envío de publicidad de terceros, sólo se realizarán cuando exista el
+consentimiento expreso del interesado. Los datos podrán ser comunicados, cuando resulte
+necesario para las ﬁnalidades indicadas, a la empresa distribuidora correspondiente,
+operadores del sistema o del mercado, entidades bancarias para la gestión de cobros y
+pagos, Administraciones Públicas, órganos judiciales, organismos reguladores o
+supervisores, incluida la CNMC, y demás entidades u organismos competentes cuando
+exista obligación legal o sea necesario para la ejecución del contrato. Asimismo, en caso de
+impago cierto, vencido y exigible los datos podrán ser comunicados a sistemas de
+información crediticia, previa información al afectado en los términos previstos en la
+normativa aplicable. Los datos personales se conservarán durante la vigencia de la relación
+contractual y, una vez ﬁnalizada, durante los plazos necesarios para cumplir las obligaciones
+legales aplicables y atender las posibles responsabilidades derivadas del tratamiento o de la
+relación contractual. Transcurridos dichos plazos, los datos serán suprimidos o, en su caso,
+bloqueados conforme a la normativa aplicable. El CLIENTE podrá ejercer sus derechos de
+acceso, rectiﬁcación, supresión, oposición, limitación del tratamiento y portabilidad, así como
+retirar los consentimientos prestados cuando el tratamiento se base en el consentimiento,
+mediante comunicación dirigida al Delegado de Protección de Datos a través del correo
+electrónico dpo@integraenergia.es, acreditando su identidad cuando resulte necesario.
+Asimismo, podrá presentar una reclamación ante la Agencia Española de Protección de
+Datos si considera que el tratamiento de sus datos no se ajusta a la normativa aplicable. El
+CLIENTE dispone de información adicional y detallada sobre el tratamiento de sus datos
+personales en la política de privacidad disponible en http://www.integraenergia.es/politicade-privacidad. | DECIMOCTAVA: DECLARACIONES Y RESPONSABILIDAD DEL
+CLIENTE.- El CLIENTE declara que todos los datos facilitados para la formalización del
+presente Contrato, especialmente los relativos a su identidad, el Código Universal del Punto
+de Suministro (CUPS) y las características técnicas de su instalación, son veraces y exactos. El
+CLIENTE se obliga a comunicar a INTEGRA ENERGÍA cualquier variación de dichos datos.
+Asimismo, el CLIENTE declara que la energía adquirida se destinará exclusivamente a su uso
+doméstico o privado, ajeno a cualquier actividad empresarial, profesional o artesanal. El
+CLIENTE se compromete a comunicar a INTEGRA ENERGÍA si se encuentra en situación de
+vulnerabilidad, siendo conocedor de las alternativas en el mercado regulado detalladas en
+la Cláusula Vigesimoprimera. Siendo responsable, en su caso, de mantener actualizada la
+información respecto a la posible situación de vulnerabilidad. La ocultación o falsedad de
+datos esenciales que impidan la ejecución del contrato o la correcta facturación facultará a
+INTEGRA ENERGÍA para resolver el contrato por incumplimiento grave, previa notiﬁcación al
+CLIENTE, sin perjuicio de la reclamación por los daños y perjuicios que dicha inexactitud
+hubiera podido ocasionar. | DECIMONOVENA: RÉGIMEN JURÍDICO Y
+SALVAGUARDAS.- Si cualquier cláusula o parte del presente Contrato fuera declarada nula,
+inválida o ineﬁcaz por resolución judicial ﬁrme, dicha declaración no afectará a la validez del
+resto del contrato, que se mantendrá plenamente vigente. En tal caso, la cláusula afectada se
+tendrá por no puesta, procediéndose, si fuera necesario para la subsistencia del contrato, a
+su integración conforme a lo dispuesto en el Artículo 83 del TRLGDCYU. El hecho de que
+cualquiera de las Partes no exija en un momento determinado el cumplimiento estricto de
+alguna de las obligaciones o no ejercite algún derecho previsto en este Contrato, no podrá
+interpretarse como una renuncia a exigir su cumplimiento en el futuro ni impedirá el ejercicio
+de cualquier otra acción legal que le corresponda. Si por causas no imputables a INTEGRA
+ENERGÍA, la Empresa Distribuidora demorase la concesión del acceso a las redes por un
+plazo superior a sesenta (60) días naturales desde la ﬁrma del contrato, ambas partes
+quedarán facultadas para resolver el presente contrato sin penalización alguna, debiendo
+formalizarse, en su caso, un nuevo acuerdo si persistiera el interés en la contratación. Para
+todo lo no previsto expresamente en este Contrato, la relación entre las partes se regirá por
+la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico, el Real Decreto 88/2026, de 11 de
+febrero, por el que se aprueba el Reglamento general de suministro, comercialización y
+agregación de energía eléctrica, el Texto Refundido de la Ley General para la Defensa de los
+Consumidores y Usuarios, y demás normativa que los desarrolle o sustituya. El contenido del
+presente Contrato queda sujeto a las modiﬁcaciones que resulten obligatorias por futura
+normativa legal o reglamentaria, así como por decisiones vinculantes de la Comisión
+Nacional de los Mercados y la Competencia (CNMC) o cambios en la regulación del mercado
+mayorista de electricidad que afecten a los componentes del precio. En caso de que tales
+modiﬁcaciones supongan una alteración sustancial de las condiciones económicas o
+jurídicas, INTEGRA ENERGÍA notiﬁcará al CLIENTE con una antelación mínima de un mes a su
+aplicación. Si el CLIENTE no aceptase las nuevas condiciones, tendrá derecho a rescindir el
+contrato de forma inmediata y sin penalización alguna, comunicándolo a la
+comercializadora en el plazo de quince (15) días desde la recepción de la notiﬁcación. Si por
+causas legales, regulatorias o técnicas sobrevenidas, el cumplimiento del Contrato resultara
+imposible o excesivamente oneroso para cualquiera de las partes, estas se comprometen a
+negociar de buena fe una solución en el plazo de treinta (30) días naturales. Transcurrido
+dicho plazo sin alcanzar un acuerdo, el Contrato quedará resuelto automáticamente, sin que
+ello genere derecho a indemnización por daños y perjuicios, procediéndose a la liquidación
+de la energía adquirida hasta la fecha efectiva de baja. Para cualquier controversia derivada
+de la interpretación o ejecución del presente Contrato, las partes se someten a la jurisdicción
+de los Juzgados y Tribunales del domicilio del CLIENTE, conforme a la normativa de
+protección de consumidores y usuarios. Sin perjuicio de lo anterior, el CLIENTE persona física
+podrá someter la controversia al Ministerio para la Transición Ecológica y el Reto
+Demográfico a través del procedimiento administrativo gratuito previsto en el Artículo 43.5 de
+la Ley 24/2013, o acudir a la Junta Arbitral Nacional de Consumo, a la que se encuentra
+adherida INTEGRA ENERGÍA o a la que resulte competente.
+FIRMADO - Fecha:
+(Firma CLIENTE)
+Integración Europea de Energía S.A.U. · Datos del registro · Tomo 4016 · Libro 0 · Folio 107 · HOJA: AS-44879 · INSCRIP 1 · ASTURIAS · CIF. A74340464
+
+[[PAGINA 4]]
+CG Contrato electricidad HOGAR (4/4)
+| VIGÉSIMA: ATENCIÓN AL CLIENTE, RECLAMACIONES Y RESOLUCIÓN DE
+CONFLICTOS.- El CLIENTE dispone de un servicio de atención al consumidor gratuito, eﬁcaz,
+accesible y no discriminatorio para solicitar información, comunicar incidencias o presentar
+quejas y reclamaciones. Los canales habilitados son: Teléfono gratuito: 800 808 208
+(disponible de 9:00 a 19:00 de lunes a jueves y de 9:00 a 15:00 los viernes y desde el primer
+día hábil de julio al 22 de septiembre o hábil posterior y en periodo Navideño dos últimas
+semanas de diciembre y hasta el día hábil posterior al día de Reyes). No estará disponible el
+Servicio sábados y domingos, festivos Nacionales, del Principado de Asturies y del Municipio
+de Oviedo. Correo electrónico: att.clientes@integraenergia.es, Dirección postal:
+C/DINAMARCA, 4 POLÍGONO ESPÍRITU SANTO, 33010 OVIEDO - ASTURIAS/ASTURIES. Web y
+Portal del Cliente: www.integraenergia.es. INTEGRA ENERGÍA acusará recibo de toda
+reclamación de forma inmediata. Si la reclamación se presenta por medios electrónicos, se
+remitirá automáticamente un acuse de recibo. En todos los casos, se comunicará al CLIENTE
+un número de referencia identiﬁcativo para el seguimiento de su solicitud. El plazo máximo
+para resolver y contestar las quejas o reclamaciones será de quince (15) días hábiles desde
+su presentación. La resolución será siempre motivada y no podrá cerrarse por el mero
+transcurso del plazo si no es por causa imputable al CLIENTE. Si transcurrido el plazo de
+quince días hábiles el CLIENTE no hubiera obtenido respuesta satisfactoria, o si la
+reclamación fuera desestimada, podrá acudir a las siguientes vías: Arbitraje de Consumo:
+INTEGRA ENERGÍA se encuentra adherida al Sistema Arbitral de Consumo. El CLIENTE podrá
+dirigir su reclamación ante la Junta Arbitral de Consumo competente. Vía Administrativa
+(Personas Físicas): Los usuarios ﬁnales que sean personas físicas podrán someter la
+controversia al Ministerio para la Transición Ecológica y el Reto Demográﬁco (u organismo
+que asuma sus competencias), mediante el procedimiento gratuito aprobado al efecto,
+cuando la controversia se reﬁera a sus derechos especíﬁcos como usuarios ﬁnales de
+energía eléctrica según la Ley 24/2013. Resolución de Litigios en Línea: Conforme al Art. 14.1
+del Reglamento (UE) 524/2013, se informa del acceso a la plataforma de resolución de litigios
+en línea de la Comisión Europea a través del siguiente enlace:
+https://ec.europa.eu/consumers/odr/. | VIGESIMOPRIMERA: RÉGIMEN DE MERCADO
+LIBRE, PVPC Y BONO SOCIAL.- El presente contrato se suscribe bajo la modalidad de
+mercado libre. El CLIENTE reconoce haber sido informado de que esta elección implica la no
+aplicación del Precio Voluntario para el Pequeño Consumidor (PVPC) ni de los descuentos
+asociados al Bono Social por parte de INTEGRA ENERGÍA, al ser estas ﬁguras exclusivas de las
+Comercializadoras de Referencia en el mercado regulado. Se informa expresamente al
+CLIENTE de que, si en el momento de la ﬁrma fuera beneﬁciario del Bono Social, la
+suscripción de este contrato en mercado libre supondrá la pérdida automática de dicho
+beneﬁcio. Para la validez de este contrato, el CLIENTE deberá haber suscrito el documento
+independiente de "Renuncia a la aplicación del bono social" facilitado por la Compañía. El
+CLIENTE tiene derecho a acogerse al PVPC y, en su caso, al Bono Social, siempre que cumpla
+los requisitos legales (potencia contratada ≤ 10 kW y/o situación de vulnerabilidad). Para ello,
+deberá dirigirse a una Comercializadora de Referencia. El cambio a la modalidad de PVPC
+acreditando la condición de consumidor vulnerable se realizará sin ningún tipo de
+penalización ni coste adicional, siempre que no se modiﬁquen los parámetros técnicos del
+contrato de acceso. En caso de producirse un requerimiento de pago por impago de facturas,
+INTEGRA ENERGÍA le informará nuevamente sobre la posibilidad de acogerse al PVPC y
+solicitar el Bono Social ante una Comercializadora de Referencia. | VIGESIMOSEGUNDA:
+CONFIDENCIALIDAD Y DISCRECIÓN.- Ambas partes se comprometen a no divulgar la
+información privada o comercialmente sensible que hayan intercambiado para la ﬁrma y
+ejecución de este contrato. Esta obligación de conﬁdencialidad no limitará, en ningún caso, el
+derecho del CLIENTE a la libre comparación de ofertas. Asimismo, INTEGRA ENERGÍA podrá
+comunicar los datos del CLIENTE a la Empresa Distribuidora, a la Comisión Nacional de los
+Mercados y la Competencia (CNMC) y a las autoridades administrativas o judiciales que lo
+requieran por ley. Esta obligación de conﬁdencialidad se mantendrá vigente durante la
+relación contractual y hasta cinco años después de su terminación. | VIGESIMOTERCERA:
+CONDICIONES FÓRMULA POOL (PRECIO INDEXADO).- La "Fórmula Pool" es un
+mecanismo de precio indexado que permite ajustar el precio base de adquisición de
+energía a la evolución real del mercado mayorista. El precio ﬁnal se compone de: Precio
+Base: El precio inicial acordado en el Plan de Precios (que ya incluye los descuentos
+aplicables). Ajuste de Mercado (A.M.): Un importe variable (al alza o a la baja) que resulta de
+comparar el "Coste de la Energía" real con el "Intervalo de Referencia" (precio mínimo y
+máximo) pactado en el Anexo Fórmula Pool. Para calcular el "Coste de la Energía" de cada
+periodo de facturación, se utilizarán los siguientes parámetros oﬁciales: Precio Medio
+Horario: Obtenido del mercado diario e intradiario gestionado por el Operador del Mercado
+Ibérico de Energía (OMIE). Componentes de Liquidación de Red Eléctrica de España (REE):
+incluyen los Servicios de Ajuste del Sistema (restricciones técnicas, servicios complementarios
+y gestión de desvíos), procesos del Operador del Sistema (OS), pagos por capacidad y
+cualquier otro concepto regulado de liquidación, extraídos de REE el primer día hábil
+posterior al último día del periodo a facturar. Coeﬁciente de Pérdidas: Se aplicará el
+coeﬁciente vigente según la normativa para trasladar el coste de la energía desde la red de
+transporte hasta el punto de suministro. El Cliente puede consultar estos valores en las webs
+oﬁciales de OMIE y ESIOS-REE. El resultado de la comparación se trasladará a la factura
+mensual de tal forma que, si el Coste de la Energía es inferior al precio mínimo del intervalo,
+aparecerá una línea denominada "Ajuste de Mercado" con la cifra correspondiente en
+negativo, restando el importe correspondiente en el término energía. Si el Coste de la Energía
+es superior al precio máximo del intervalo, aparecerá una línea denominada "Ajuste de
+Mercado" con el importe correspondiente en positivo, sumando la diferencia al precio base
+del término energía. Si el Coste de la Energía se sitúa dentro del intervalo pactado, no se
+reﬂejará ningún ajuste y el cliente pagará únicamente su Precio Base. A efectos de asegurar
+la transparencia, se exponen los siguientes escenarios basados en un consumo de 200 kWh
+y un umbral/intervalo pactado de 100 €/MWh (0,10 €/kWh): Mercado a la baja: Si el precio
+medio del mercado (aplicadas pérdidas) es de 60 €/MWh (0,06 €/kWh), la diferencia con el
+umbral es de -0,04 €/kWh. Cálculo: 200 kWh x -0,04 € = -8,00 €. Resultado en factura: Se
+restarán 8,00 € del importe base. El cliente paga menos. Mercado al alza: Si el precio medio
+del mercado (aplicadas pérdidas) es de 180 €/MWh (0,18 €/kWh), la diferencia con el umbral
+es de +0,08 €/kWh. Cálculo: 200 kWh x 0,08 € = +16,00 €. Resultado en factura: Se añadirán
+16,00 € al importe base. El cliente asume la subida. Mercado estable: Si el precio medio del
+mercado (aplicadas pérdidas) coincide con el umbral de 100 €/MWh (0,10 €/kWh). Cálculo:
+Diferencia 0. Resultado en factura: No hay ajuste. El cliente paga exactamente el precio base
+pactado. Cualquier variación en los componentes regulados o la creación de nuevos
+conceptos normativos que afecten al coste de la energía será comunicada al CLIENTE con
+una antelación mínima de un mes a su aplicación, informándole de su derecho a rescindir el
+contrato sin penalización alguna. Finalizado el primer año, si no se suscribe un nuevo
+contrato, el intervalo se ﬁjará en 0 €/MW (indexación total al mercado) y el descuento sobre
+el precio base será del 20%. INTEGRA ENERGÍA comunicará por escrito y de forma separada
+a la factura, con un mes de antelación, las nuevas condiciones de descuento y umbrales
+aplicables. Se informa al cliente que carece de compromiso de permanencia. |
+VIGESIMOCUARTA: TARIFA HÍBRIDA (INDEXADA).- Para aquellos Clientes que lo
+seleccionen expresamente mediante el Anexo correspondiente, el contrato de adquisición
+de energía se regirá por la modalidad de Tarifa Híbrida, la cual constituye una variante
+promocional de la Fórmula Pool descrita en la cláusula anterior. La Tarifa Híbrida es, en
+esencia, un precio indexado al mercado mayorista. No obstante, como promoción de
+bienvenida, durante los tres (3) primeros periodos de facturación mensuales (hasta un
+máximo de 92 días), INTEGRA ENERGÍA no aplicará al Cliente los "Ajustes de Mercado" (A.M.)
+derivados de la evolución del pool. Durante este periodo de carencia, el Cliente abonará, en
+cuanto al término de energía, exclusivamente el Precio Base pactado (más conceptos
+regulados e impuestos), asumiendo la Comercializadora el riesgo de las variaciones del
+mercado. Emitidas las tres primeras facturas, se aplicará el mecanismo de la Fórmula Pool
+acordado, detallado en la Cláusula VIGESIMOCUARTA, reﬂejándose en factura los ajustes al
+alza o a la baja que correspondan según el coste real de la energía en cada periodo. La
+concesión de la exención de ajustes de mercado durante las tres primeras facturas está
+supeditada a que el Cliente mantenga la vigencia del contrato durante un periodo mínimo de
+doce (12) meses desde su entrada en vigor. En caso de que el Cliente ejerza su derecho a
+rescindir el contrato antes de cumplir la primera anualidad, se producirá la pérdida del
+beneﬁcio promocional no consolidado. En consecuencia, INTEGRA ENERGÍA procederá, en la
+factura de cierre o liquidación, a la regularización de los tres primeros periodos de
+facturación. Dicha regularización consistirá en el recálculo del precio de la energía
+consumida en dicho periodo aplicando retroactivamente la Fórmula Pool (Ajustes de
+Mercado reales). Si el mercado estuvo por encima del umbral en esos meses, la
+regularización resultará en un cargo adicional para el Cliente. Si el mercado estuvo por
+debajo, resultará en un abono a su favor. Esta operación no constituye una penalización por
+baja, sino la reversión de una promoción cuyas condiciones de consolidación no han sido
+cumplidas por el Cliente.
+FIRMADO - Fecha:
+(Firma CLIENTE)
+Información acerca del ahorro y la eficiencia energética
+COMISIÓN NACIONAL DE LOS MERCADOS Y LA COMPETENCIA (CNMC)
+http://www.cnmc.es
+INSTITUTO PARA LA DIVERSIFICACIÓN Y EL AHORRO DE ENERGÍA (IDAE)
+http://www.idae.es/
+Carta de revocación Por favor, rellene y firme la carta SÓLO EN CASO DE QUERER ANULAR DICHO CONTRATO
+Carta de revocación válida únicamente para clientes con la condición de consumidor y usuario conforme el art 3 del Real Decreto Legislativo 1/2007, de 16 de noviembre, por el que se aprueba el texto
+refundido de la Ley General para la Defensa de los Consumidores y Usuarios y otras leyes complementarias. Por favor, rellene y firme la carta SÓLO EN CASO DE QUERER ANULAR EL CONTRATO. Mediante el
+presente documento y en mi condición de consumidor y usuario, vengo a revocar mi consentimiento otorgado mediante la firma del contrato de adquisición de energía de referencia, al amparo de lo previsto
+en el artículo 102 del mismo articulado, y dentro del plazo de 14 días desde la firma del contrato. Lo que indico a los efectos oportunos.
+En Día Mes Año Firma D/Dña.
+NIF/CIF
+Integración Europea de Energía S.A.U. · Datos del registro · Tomo 4016 · Libro 0 · Folio 107 · HOJA: AS-44879 · INSCRIP 1 · ASTURIAS · CIF. A74340464

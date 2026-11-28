@@ -1,0 +1,2091 @@
+{
+ "config": {
+  "nombre": "base_reranker",
+  "encoder": "intfloat/multilingual-e5-small",
+  "troceado": "ventana",
+  "reranker": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+  "k_generacion": 3,
+  "modo_cita": "sistema",
+  "generador": "Qwen/Qwen2.5-1.5B-Instruct",
+  "semilla": 13,
+  "n_fragmentos": 1699,
+  "n_documentos": 24
+ },
+ "filas": [
+  {
+   "id": "P01",
+   "tipo": "normal",
+   "pregunta": "Si soy consumidor vulnerable con bono social, ¿qué descuento me hacen sobre el PVPC según el decreto del bono social?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-BONOSOCIAL#0030",
+     0.9283
+    ],
+    [
+     "CNMC-GUIA-ELEC#0014",
+     0.9219
+    ],
+    [
+     "CNMC-GUIA-ELEC#0016",
+     0.9054
+    ],
+    [
+     "BOE-BONOSOCIAL#0104",
+     0.8998
+    ],
+    [
+     "BOE-BONOSOCIAL#0029",
+     0.9048
+    ],
+    [
+     "BOE-BONOSOCIAL#0116",
+     0.9026
+    ],
+    [
+     "CNMC-GUIA-ELEC#0015",
+     0.9085
+    ],
+    [
+     "BOE-BONOSOCIAL#0031",
+     0.9055
+    ],
+    [
+     "BOE-BONOSOCIAL#0082",
+     0.9063
+    ],
+    [
+     "BOE-BONOSOCIAL#0049",
+     0.9034
+    ]
+   ],
+   "sim_max": 0.9283014535903931,
+   "puestos_oro": [
+    1
+   ],
+   "puesto": 1,
+   "acierto@1": true,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "El descuento que recibirá sobre el PVPC (Precio Voluntario para el Pequeño Consumidor) será del 35 por ciento. Este descuento se aplica en todas las facturas del consumo eléctrico durante el período de facturación, teniendo en cuenta el límite de energía suministrada previsto para esa facturación.",
+   "respuesta_bruta": "El descuento que recibirá sobre el PVPC (Precio Voluntario para el Pequeño Consumidor) será del 35 por ciento. Este descuento se aplica en todas las facturas del consumo eléctrico durante el período de facturación, teniendo en cuenta el límite de energía suministrada previsto para esa facturación.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "BOE-BONOSOCIAL#0030"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "BOE-BONOSOCIAL#0030",
+     "cita": "Real Decreto 897/2017, consumidor vulnerable y bono social (texto consolidado) — pág. 9 (2024-06-27)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 1800.5,
+    "tokens_entrada": 1171,
+    "tokens_salida": 78,
+    "segundos_generar": 36.85,
+    "desde_cache": false
+   },
+   "oro_en_contexto": true,
+   "correcta": true,
+   "cita_oro": true,
+   "fiel": true
+  },
+  {
+   "id": "P02",
+   "tipo": "normal",
+   "pregunta": "Si me aplican el suministro mínimo vital, ¿con qué potencia me dejan la luz?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-BONOSOCIAL#0081",
+     0.8942
+    ],
+    [
+     "BOE-BONOSOCIAL#0120",
+     0.8934
+    ],
+    [
+     "BOE-BONOSOCIAL#0108",
+     0.8753
+    ],
+    [
+     "BOE-BONOSOCIAL#0112",
+     0.884
+    ],
+    [
+     "BOE-BONOSOCIAL#0101",
+     0.8728
+    ],
+    [
+     "BOE-BONOSOCIAL#0099",
+     0.8775
+    ],
+    [
+     "BOE-BONOSOCIAL#0098",
+     0.8788
+    ],
+    [
+     "BOE-BONOSOCIAL#0113",
+     0.8703
+    ],
+    [
+     "BOE-BONOSOCIAL#0110",
+     0.8794
+    ],
+    [
+     "BOE-BONOSOCIAL#0107",
+     0.8738
+    ]
+   ],
+   "sim_max": 0.8941674828529358,
+   "puestos_oro": [
+    1
+   ],
+   "puesto": 1,
+   "acierto@1": true,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "Si me aplican el suministro mínimo vital, me dejarán la luz a una potencia de 3,5 kW durante un período de 6 meses.",
+   "respuesta_bruta": "Si me aplican el suministro mínimo vital, me dejarán la luz a una potencia de 3,5 kW durante un período de 6 meses.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "BOE-BONOSOCIAL#0081"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "BOE-BONOSOCIAL#0081",
+     "cita": "Real Decreto 897/2017, consumidor vulnerable y bono social (texto consolidado) — pág. 21 (2024-06-27)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 2290.3,
+    "tokens_entrada": 1188,
+    "tokens_salida": 35,
+    "segundos_generar": 27.36,
+    "desde_cache": false
+   },
+   "oro_en_contexto": true,
+   "correcta": true,
+   "cita_oro": true,
+   "fiel": true
+  },
+  {
+   "id": "P03",
+   "tipo": "dificil",
+   "pregunta": "Si dejo de pagar los recibos de la luz, ¿cuánto tiempo tiene que pasar para que me la corten? ¿Y si tengo el bono social?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-BONOSOCIAL#0106",
+     0.8874
+    ],
+    [
+     "BOE-BONOSOCIAL#0112",
+     0.886
+    ],
+    [
+     "BOE-BONOSOCIAL#0101",
+     0.8794
+    ],
+    [
+     "BOE-BONOSOCIAL#0079",
+     0.8832
+    ],
+    [
+     "BOE-BONOSOCIAL#0082",
+     0.8795
+    ],
+    [
+     "CNMC-GUIA-ELEC#0025",
+     0.8963
+    ],
+    [
+     "BOE-BONOSOCIAL#0102",
+     0.8874
+    ],
+    [
+     "BOE-BONOSOCIAL#0041",
+     0.8868
+    ],
+    [
+     "BOE-BONOSOCIAL#0091",
+     0.8843
+    ],
+    [
+     "BOE-BONOSOCIAL#0042",
+     0.8828
+    ]
+   ],
+   "sim_max": 0.8874393701553345,
+   "puestos_oro": [
+    72,
+    4
+   ],
+   "puesto": 72,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": false,
+   "acierto@10": false,
+   "respuesta": "Si dejas de pagar los recibos de la luz, a partir del día [fecha] la empresa distribuidora podrá suspender tu suministro de electricidad. Si tienes el bono social, puedes solicitarlo a tu comercializadora de referencia para obtener un descuento sobre el precio voluntario para el pequeño consumidor (PVPC) y evitar la suspensión del suministro.",
+   "respuesta_bruta": "Si dejas de pagar los recibos de la luz, a partir del día [fecha] la empresa distribuidora podrá suspender tu suministro de electricidad. Si tienes el bono social, puedes solicitarlo a tu comercializadora de referencia para obtener un descuento sobre el precio voluntario para el pequeño consumidor (PVPC) y evitar la suspensión del suministro.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "BOE-BONOSOCIAL#0106"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "BOE-BONOSOCIAL#0106",
+     "cita": "Real Decreto 897/2017, consumidor vulnerable y bono social (texto consolidado) — pág. 28 (2024-06-27)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 2452.4,
+    "tokens_entrada": 1197,
+    "tokens_salida": 84,
+    "segundos_generar": 43.39,
+    "desde_cache": false
+   },
+   "oro_en_contexto": false,
+   "correcta": false,
+   "cita_oro": false,
+   "fiel": false
+  },
+  {
+   "id": "P04",
+   "tipo": "dificil",
+   "pregunta": "Me quiero cambiar de compañía eléctrica, ¿cuántos días como máximo pueden tardar en hacerme el cambio según el reglamento de 2026?",
+   "respondible": true,
+   "top10": [
+    [
+     "CNMC-NP-COMERC26#0003",
+     0.8943
+    ],
+    [
+     "BOE-RD88-2026#0144",
+     0.888
+    ],
+    [
+     "CNMC-NP-COMERC26#0004",
+     0.8803
+    ],
+    [
+     "BOE-RD88-2026#0067",
+     0.8829
+    ],
+    [
+     "BOE-RD88-2026#0023",
+     0.8843
+    ],
+    [
+     "INT-CCGG#0026",
+     0.8826
+    ],
+    [
+     "BOE-RD88-2026#0212",
+     0.8792
+    ],
+    [
+     "BOE-RD88-2026#0150",
+     0.882
+    ],
+    [
+     "TOT-CCGG#0023",
+     0.8797
+    ],
+    [
+     "REP-SINPERM#0029",
+     0.8798
+    ]
+   ],
+   "sim_max": 0.8943458795547485,
+   "puestos_oro": [
+    2
+   ],
+   "puesto": 2,
+   "acierto@1": false,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "Según el documento [1], para cambiar de comercializador de electricidad, el consumidor tiene derecho a hacerlo en el plazo máximo de diez días hábiles a partir de la fecha de formalización del contrato.",
+   "respuesta_bruta": "Según el documento [F2], para cambiar de comercializador de electricidad, el consumidor tiene derecho a hacerlo en el plazo máximo de diez días hábiles a partir de la fecha de formalización del contrato.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "BOE-RD88-2026#0144"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "BOE-RD88-2026#0144",
+     "cita": "Real Decreto 88/2026, Reglamento general de suministro, comercialización y agregación de energía eléctrica — pág. 40 (2026-02-12)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 2521.8,
+    "tokens_entrada": 1298,
+    "tokens_salida": 49,
+    "segundos_generar": 34.99,
+    "desde_cache": false
+   },
+   "oro_en_contexto": true,
+   "correcta": true,
+   "cita_oro": true,
+   "fiel": true
+  },
+  {
+   "id": "P05",
+   "tipo": "dificil",
+   "pregunta": "Tengo una tarifa a precio fijo y me quiero ir antes de que se cumpla el primer año, ¿cuánto me pueden cobrar como máximo por marcharme?",
+   "respondible": true,
+   "top10": [
+    [
+     "INT-CCGG#0055",
+     0.8571
+    ],
+    [
+     "CNMC-GUIA-ELEC#0017",
+     0.8681
+    ],
+    [
+     "CNMC-GUIA-ELEC#0019",
+     0.8617
+    ],
+    [
+     "BOE-CARGOS-2026#0017",
+     0.8584
+    ],
+    [
+     "EVM-CCGG#0036",
+     0.8571
+    ],
+    [
+     "CNMC-GUIA-ELEC#0018",
+     0.858
+    ],
+    [
+     "EVM-CCGG#0035",
+     0.8582
+    ],
+    [
+     "INT-CCGG#0007",
+     0.8581
+    ],
+    [
+     "INT-CCGG#0054",
+     0.8572
+    ],
+    [
+     "BOE-PVPC#0054",
+     0.8585
+    ]
+   ],
+   "sim_max": 0.8570626974105835,
+   "puestos_oro": [
+    199
+   ],
+   "puesto": 199,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": false,
+   "acierto@10": false,
+   "respuesta": "No consta en la documentación que manejo.",
+   "respuesta_bruta": "Como cliente de Integra Energía, tienes derecho a cancelar tu contrato sin penalización después de un mes de antelación. Sin embargo, si no sigues el acuerdo establecido en tus condiciones de servicio, podrías enfrentarte a un ajuste de mercado. En este caso, debido a que aún no has realizado cambios significativos en tu consumo, no puedo proporcionarte un monto específico. Te recomendaría revisar cuidadosamente tus condiciones actuales y considerar seriamente la posibilidad de cambiar a otra empresa antes de que finalice el primer año.",
+   "abstiene": true,
+   "motivo_abstencion": "sin respaldo (solape 22%)",
+   "citados": [],
+   "fuentes": [],
+   "coste": {
+    "ms_recuperar": 3721.0,
+    "tokens_entrada": 1252,
+    "tokens_salida": 118,
+    "segundos_generar": 50.2,
+    "desde_cache": false
+   },
+   "oro_en_contexto": false,
+   "correcta": false,
+   "cita_oro": false,
+   "fiel": false
+  },
+  {
+   "id": "P06",
+   "tipo": "normal",
+   "pregunta": "Si la comercializadora me ha cobrado de más por un error, ¿cuándo me tiene que devolver el dinero y con qué intereses?",
+   "respondible": true,
+   "top10": [
+    [
+     "REP-CCGG#0052",
+     0.8613
+    ],
+    [
+     "BOE-RD88-2026#0231",
+     0.8764
+    ],
+    [
+     "BOE-RD88-2026#0229",
+     0.8836
+    ],
+    [
+     "REP-CCGG#0009",
+     0.8634
+    ],
+    [
+     "BOE-RD88-2026#0230",
+     0.867
+    ],
+    [
+     "REP-CCGG#0008",
+     0.865
+    ],
+    [
+     "REP-SINPERM#0017",
+     0.8714
+    ],
+    [
+     "REP-CCGG#0010",
+     0.8621
+    ],
+    [
+     "BOE-RD88-2026#0242",
+     0.8784
+    ],
+    [
+     "BOE-RD88-2026#0146",
+     0.8726
+    ]
+   ],
+   "sim_max": 0.8613318800926208,
+   "puestos_oro": [
+    2
+   ],
+   "puesto": 2,
+   "acierto@1": false,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "Si la comercializadora ha facturado cantidades superiores a las debidas, debe devolver todas estas cantidades en la primera facturación siguiente. No se permitirá fraccionamiento de los importes a devolver. Se aplicarán a las cantidades adelantadas los intereses correspondientes, calculados según la normativa aplicable, incluyendo el tipo de interés legal del dinero más 150 puntos básicos.",
+   "respuesta_bruta": "Si la comercializadora ha facturado cantidades superiores a las debidas, debe devolver todas estas cantidades en la primera facturación siguiente. No se permitirá fraccionamiento de los importes a devolver. Se aplicarán a las cantidades adelantadas los intereses correspondientes, calculados según la normativa aplicable, incluyendo el tipo de interés legal del dinero más 150 puntos básicos.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "BOE-RD88-2026#0231"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "BOE-RD88-2026#0231",
+     "cita": "Real Decreto 88/2026, Reglamento general de suministro, comercialización y agregación de energía eléctrica — pág. 62 (2026-02-12)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 2162.2,
+    "tokens_entrada": 1182,
+    "tokens_salida": 94,
+    "segundos_generar": 42.1,
+    "desde_cache": false
+   },
+   "oro_en_contexto": true,
+   "correcta": true,
+   "cita_oro": true,
+   "fiel": true
+  },
+  {
+   "id": "P07",
+   "tipo": "normal",
+   "pregunta": "Si en mercado libre pacto con mi comercializadora otra forma de facturar, ¿cada cuánto me tienen que facturar como mínimo por el consumo real?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-RD88-2026#0230",
+     0.8911
+    ],
+    [
+     "MET-CCGG#0013",
+     0.8827
+    ],
+    [
+     "BOE-RD88-2026#0087",
+     0.8916
+    ],
+    [
+     "IDAE-COLECTIVO#0049",
+     0.8847
+    ],
+    [
+     "BOE-RD88-2026#0229",
+     0.8867
+    ],
+    [
+     "CNMC-GUIA-ELEC#0060",
+     0.8853
+    ],
+    [
+     "CNMC-GUIA-ELEC#0061",
+     0.8966
+    ],
+    [
+     "BOE-AUTOCONSUMO#0074",
+     0.8839
+    ],
+    [
+     "BOE-PVPC#0043",
+     0.8817
+    ],
+    [
+     "BOE-PVPC#0139",
+     0.8825
+    ]
+   ],
+   "sim_max": 0.891069233417511,
+   "puestos_oro": [
+    1
+   ],
+   "puesto": 1,
+   "acierto@1": true,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "Según el artículo 45 del documento [1], si el cliente decide facturar otros términos que los pactados en el contrato de suministro, debe hacerlo al menos una vez al año. No puede exceder el aplazamiento ni el periodo a rectificar de un año.",
+   "respuesta_bruta": "Según el artículo 45 del documento [F1], si el cliente decide facturar otros términos que los pactados en el contrato de suministro, debe hacerlo al menos una vez al año. No puede exceder el aplazamiento ni el periodo a rectificar de un año.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "BOE-RD88-2026#0230"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "BOE-RD88-2026#0230",
+     "cita": "Real Decreto 88/2026, Reglamento general de suministro, comercialización y agregación de energía eléctrica — pág. 61 (2026-02-12)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 2514.1,
+    "tokens_entrada": 1179,
+    "tokens_salida": 65,
+    "segundos_generar": 34.65,
+    "desde_cache": false
+   },
+   "oro_en_contexto": true,
+   "correcta": true,
+   "cita_oro": true,
+   "fiel": true
+  },
+  {
+   "id": "P08",
+   "tipo": "normal",
+   "pregunta": "Para un consumidor que no está en el régimen de protección del bono social y no paga, ¿qué preaviso mínimo hay que darle antes de cortarle la luz en su vivienda habitual?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-BONOSOCIAL#0108",
+     0.8827
+    ],
+    [
+     "BOE-BONOSOCIAL#0101",
+     0.8847
+    ],
+    [
+     "INT-CCGG#0022",
+     0.8999
+    ],
+    [
+     "BOE-BONOSOCIAL#0120",
+     0.8851
+    ],
+    [
+     "BOE-BONOSOCIAL#0113",
+     0.8832
+    ],
+    [
+     "BOE-BONOSOCIAL#0112",
+     0.8882
+    ],
+    [
+     "BOE-BONOSOCIAL#0114",
+     0.881
+    ],
+    [
+     "BOE-BONOSOCIAL#0014",
+     0.8828
+    ],
+    [
+     "BOE-BONOSOCIAL#0102",
+     0.8834
+    ],
+    [
+     "BOE-BONOSOCIAL#0099",
+     0.8809
+    ]
+   ],
+   "sim_max": 0.8826696276664734,
+   "puestos_oro": [
+    42
+   ],
+   "puesto": 42,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": false,
+   "acierto@10": false,
+   "respuesta": "No consta en la documentación que manejo.",
+   "respuesta_bruta": "Para un consumidor que no está en el régimen de protección del bono social y no paga, debe dar un preaviso mínimo de un mes antes de cortarle la luz en su vivienda habitual.",
+   "abstiene": true,
+   "motivo_abstencion": "sin respaldo (solape 38%)",
+   "citados": [],
+   "fuentes": [],
+   "coste": {
+    "ms_recuperar": 2370.7,
+    "tokens_entrada": 1192,
+    "tokens_salida": 46,
+    "segundos_generar": 31.94,
+    "desde_cache": false
+   },
+   "oro_en_contexto": false,
+   "correcta": false,
+   "cita_oro": false,
+   "fiel": false
+  },
+  {
+   "id": "P09",
+   "tipo": "dificil",
+   "pregunta": "¿Cuánto vale en 2026 el peaje de las redes por cada kW de potencia en horas punta para una casa con tarifa 2.0TD?",
+   "respondible": true,
+   "top10": [
+    [
+     "CNMC-NP-PEAJES26#0002",
+     0.8874
+    ],
+    [
+     "BOE-PEAJES-2026#0022",
+     0.8884
+    ],
+    [
+     "BOE-PEAJES-2026#0025",
+     0.8733
+    ],
+    [
+     "BOE-PEAJES-2026#0023",
+     0.8846
+    ],
+    [
+     "BOE-PEAJES-2026#0026",
+     0.8844
+    ],
+    [
+     "BOE-CARGOS-2026#0017",
+     0.891
+    ],
+    [
+     "BOE-PEAJES-2026#0024",
+     0.8843
+    ],
+    [
+     "BOE-PEAJES-2026#0015",
+     0.8934
+    ],
+    [
+     "BOE-PVPC#0053",
+     0.8741
+    ],
+    [
+     "BOE-METCARGOS#0045",
+     0.8796
+    ]
+   ],
+   "sim_max": 0.8873525857925415,
+   "puestos_oro": [
+    4
+   ],
+   "puesto": 4,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "En 2026, el peaje de las redes por cada kW de potencia en horas punta para una casa con tarifa 2.0TD será de aproximadamente 0,003283 €/kW hora.",
+   "respuesta_bruta": "En 2026, el peaje de las redes por cada kW de potencia en horas punta para una casa con tarifa 2.0TD será de aproximadamente 0,003283 €/kW hora.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "BOE-PEAJES-2026#0022"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "BOE-PEAJES-2026#0022",
+     "cita": "Resolución de 18 de diciembre de 2025 de la CNMC, peajes de acceso a redes de transporte y distribución de electricidad para 2026 — pág. 6 (2025-12-22)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 4411.5,
+    "tokens_entrada": 2073,
+    "tokens_salida": 54,
+    "segundos_generar": 50.35,
+    "desde_cache": false
+   },
+   "oro_en_contexto": false,
+   "correcta": false,
+   "cita_oro": false,
+   "fiel": false
+  },
+  {
+   "id": "P10",
+   "tipo": "normal",
+   "pregunta": "¿Qué porcentaje de los cargos del sistema eléctrico de la factura de 2026 se destina a RECORE?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-CARGOS-2026#0024",
+     0.8671
+    ],
+    [
+     "BOE-CARGOS-2026#0023",
+     0.877
+    ],
+    [
+     "BOE-CARGOS-2026#0007",
+     0.8825
+    ],
+    [
+     "BOE-METCARGOS#0032",
+     0.8828
+    ],
+    [
+     "BOE-METCARGOS#0009",
+     0.8779
+    ],
+    [
+     "BOE-CARGOS-2026#0006",
+     0.8697
+    ],
+    [
+     "BOE-CARGOS-2026#0022",
+     0.8735
+    ],
+    [
+     "BOE-METCARGOS#0031",
+     0.8645
+    ],
+    [
+     "BOE-CARGOS-2026#0021",
+     0.8669
+    ],
+    [
+     "BOE-CARGOS-2026#0005",
+     0.8952
+    ]
+   ],
+   "sim_max": 0.8671468496322632,
+   "puestos_oro": [
+    1
+   ],
+   "puesto": 1,
+   "acierto@1": true,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "Según el Fragmento F1, el porcentaje de los cargos del sistema eléctrico de la factura de 2026 destinado a RECORE es de 42,74%.",
+   "respuesta_bruta": "Según el Fragmento F1, el porcentaje de los cargos del sistema eléctrico de la factura de 2026 destinado a RECORE es de 42,74%.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "BOE-CARGOS-2026#0024"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "BOE-CARGOS-2026#0024",
+     "cita": "Orden TED/1524/2025, precios de los cargos del sistema eléctrico para 2026 — pág. 7 (2025-12-27)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 3560.8,
+    "tokens_entrada": 1220,
+    "tokens_salida": 44,
+    "segundos_generar": 31.22,
+    "desde_cache": false
+   },
+   "oro_en_contexto": true,
+   "correcta": true,
+   "cita_oro": true,
+   "fiel": true
+  },
+  {
+   "id": "P11",
+   "tipo": "normal",
+   "pregunta": "¿Cuánto paga el sistema eléctrico en 2026 para compensar el sobrecoste de producir electricidad en las islas y los territorios no peninsulares?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-CARGOS-2026#0022",
+     0.8918
+    ],
+    [
+     "BOE-CARGOS-2026#0017",
+     0.8756
+    ],
+    [
+     "BOE-CARGOS-2026#0003",
+     0.8669
+    ],
+    [
+     "BOE-METCARGOS#0022",
+     0.8635
+    ],
+    [
+     "BOE-METCARGOS#0020",
+     0.8657
+    ],
+    [
+     "BOE-CARGOS-2026#0007",
+     0.8694
+    ],
+    [
+     "BOE-CARGOS-2026#0018",
+     0.86
+    ],
+    [
+     "BOE-CARGOS-2026#0028",
+     0.8674
+    ],
+    [
+     "BOE-CARGOS-2026#0016",
+     0.8752
+    ],
+    [
+     "BOE-CARGOS-2026#0004",
+     0.8669
+    ]
+   ],
+   "sim_max": 0.8917583227157593,
+   "puestos_oro": [
+    1
+   ],
+   "puesto": 1,
+   "acierto@1": true,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "En 2026, el sistema eléctrico pagará 840.950 euros para compensar el sobrecoste de producir electricidad en las islas y los territorios no peninsulares.",
+   "respuesta_bruta": "En 2026, el sistema eléctrico pagará 840.950 euros para compensar el sobrecoste de producir electricidad en las islas y los territorios no peninsulares.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "BOE-CARGOS-2026#0022"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "BOE-CARGOS-2026#0022",
+     "cita": "Orden TED/1524/2025, precios de los cargos del sistema eléctrico para 2026 — pág. 7 (2025-12-27)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 3485.6,
+    "tokens_entrada": 1759,
+    "tokens_salida": 49,
+    "segundos_generar": 41.34,
+    "desde_cache": false
+   },
+   "oro_en_contexto": true,
+   "correcta": true,
+   "cita_oro": true,
+   "fiel": true
+  },
+  {
+   "id": "P12",
+   "tipo": "normal",
+   "pregunta": "Somos familia numerosa y tenemos bono social, ¿hasta cuántos kWh al año se aplica el descuento?",
+   "respondible": true,
+   "top10": [
+    [
+     "CNMC-GUIA-ELEC#0024",
+     0.9045
+    ],
+    [
+     "BOE-BONOSOCIAL#0096",
+     0.8757
+    ],
+    [
+     "BOE-BONOSOCIAL#0120",
+     0.875
+    ],
+    [
+     "CNMC-GUIA-ELEC#0016",
+     0.8732
+    ],
+    [
+     "CNMC-GUIA-ELEC#0023",
+     0.8736
+    ],
+    [
+     "BOE-BONOSOCIAL#0119",
+     0.887
+    ],
+    [
+     "BOE-BONOSOCIAL#0112",
+     0.8733
+    ],
+    [
+     "CNMC-GUIA-ELEC#0025",
+     0.8862
+    ],
+    [
+     "BOE-BONOSOCIAL#0082",
+     0.8697
+    ],
+    [
+     "BOE-BONOSOCIAL#0030",
+     0.8858
+    ]
+   ],
+   "sim_max": 0.9045165777206421,
+   "puestos_oro": [
+    1
+   ],
+   "puesto": 1,
+   "acierto@1": true,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "Los descuentos se aplican según la categoría de tu unidad familiar:\n\n- Sin menores: 1.380 kWh\n- Con uno o más menores: 1.932 kWh\n- Con dos o más menores: 2.346 kWh\n- Familia numerosa: 4.140 kWh\n- Pensionistas: 1.932 kWh\n\nPor lo tanto, si eres una familia numerosa, el descuento se aplica hasta 4.140 kWh al año.",
+   "respuesta_bruta": "Los descuentos se aplican según la categoría de tu unidad familiar:\n\n- Sin menores: 1.380 kWh\n- Con uno o más menores: 1.932 kWh\n- Con dos o más menores: 2.346 kWh\n- Familia numerosa: 4.140 kWh\n- Pensionistas: 1.932 kWh\n\nPor lo tanto, si eres una familia numerosa, el descuento se aplica hasta 4.140 kWh al año.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "CNMC-GUIA-ELEC#0024"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "CNMC-GUIA-ELEC#0024",
+     "cita": "Guía informativa para los consumidores de electricidad — pág. 12 (2022-01-31)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 2208.0,
+    "tokens_entrada": 1195,
+    "tokens_salida": 116,
+    "segundos_generar": 46.58,
+    "desde_cache": false
+   },
+   "oro_en_contexto": true,
+   "correcta": true,
+   "cita_oro": true,
+   "fiel": true
+  },
+  {
+   "id": "P13",
+   "tipo": "normal",
+   "pregunta": "Una vez que me conceden el bono social, ¿durante cuánto tiempo se aplica?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-BONOSOCIAL#0041",
+     0.8905
+    ],
+    [
+     "BOE-BONOSOCIAL#0040",
+     0.8833
+    ],
+    [
+     "CNMC-GUIA-ELEC#0025",
+     0.8844
+    ],
+    [
+     "BOE-BONOSOCIAL#0012",
+     0.8519
+    ],
+    [
+     "EXXI-PVPC#0021",
+     0.8586
+    ],
+    [
+     "BOE-BONOSOCIAL#0088",
+     0.8616
+    ],
+    [
+     "BOE-BONOSOCIAL#0091",
+     0.878
+    ],
+    [
+     "BOE-BONOSOCIAL#0036",
+     0.8499
+    ],
+    [
+     "BOE-BONOSOCIAL#0037",
+     0.8633
+    ],
+    [
+     "BOE-BONOSOCIAL#0042",
+     0.8524
+    ]
+   ],
+   "sim_max": 0.8905009031295776,
+   "puestos_oro": [
+    3
+   ],
+   "puesto": 3,
+   "acierto@1": false,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "El bono social se aplica durante dos años, salvo que con anterioridad se produzca la pérdida de alguna de las condiciones que dan derecho a su percepción.",
+   "respuesta_bruta": "El bono social se aplica durante dos años, salvo que con anterioridad se produzca la pérdida de alguna de las condiciones que dan derecho a su percepción.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "BOE-BONOSOCIAL#0041"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "BOE-BONOSOCIAL#0041",
+     "cita": "Real Decreto 897/2017, consumidor vulnerable y bono social (texto consolidado) — pág. 12 (2024-06-27)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 2007.8,
+    "tokens_entrada": 1120,
+    "tokens_salida": 37,
+    "segundos_generar": 28.36,
+    "desde_cache": false
+   },
+   "oro_en_contexto": true,
+   "correcta": true,
+   "cita_oro": false,
+   "fiel": false
+  },
+  {
+   "id": "P14",
+   "tipo": "dificil",
+   "pregunta": "Mi casa del pueblo lleva años sin contrato de luz. ¿Durante cuánto tiempo se conservan los derechos para no tener que volver a pagarlos al dar de alta otra vez la luz?",
+   "respondible": true,
+   "top10": [
+    [
+     "BOE-BONOSOCIAL#0112",
+     0.8691
+    ],
+    [
+     "REP-CCGG#0023",
+     0.8671
+    ],
+    [
+     "BOE-BONOSOCIAL#0106",
+     0.866
+    ],
+    [
+     "BOE-RD88-2026#0158",
+     0.8662
+    ],
+    [
+     "BOE-BONOSOCIAL#0073",
+     0.8749
+    ],
+    [
+     "BOE-RD88-2026#0238",
+     0.8666
+    ],
+    [
+     "BOE-BONOSOCIAL#0074",
+     0.8694
+    ],
+    [
+     "BOE-RD88-2026#0241",
+     0.8667
+    ],
+    [
+     "EXXI-PVPC#0017",
+     0.8717
+    ],
+    [
+     "BOE-RD88-2026#0217",
+     0.8657
+    ]
+   ],
+   "sim_max": 0.8690646290779114,
+   "puestos_oro": [
+    107
+   ],
+   "puesto": 107,
+   "acierto@1": false,
+   "acierto@3": false,
+   "acierto@5": false,
+   "acierto@10": false,
+   "respuesta": "Según el documento [?], los derechos para no tener que volver a pagar la luz después de dar de alta otra vez la luz pueden durar hasta 4 meses desde la recepción del requerimiento fehaciente de pago. Por lo tanto, si ya han pasado 4 meses desde la recepción del requerimiento fehaciente de pago, se adaptará su potencia, durante otros 6 meses adicionales, a un suministro mínimo vital.",
+   "respuesta_bruta": "Según el documento [F1], los derechos para no tener que volver a pagar la luz después de dar de alta otra vez la luz pueden durar hasta 4 meses desde la recepción del requerimiento fehaciente de pago. Por lo tanto, si ya han pasado 4 meses desde la recepción del requerimiento fehaciente de pago, se adaptará su potencia, durante otros 6 meses adicionales, a un suministro mínimo vital.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "BOE-BONOSOCIAL#0106"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "BOE-BONOSOCIAL#0106",
+     "cita": "Real Decreto 897/2017, consumidor vulnerable y bono social (texto consolidado) — pág. 28 (2024-06-27)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 2327.7,
+    "tokens_entrada": 1206,
+    "tokens_salida": 96,
+    "segundos_generar": 45.36,
+    "desde_cache": false
+   },
+   "oro_en_contexto": false,
+   "correcta": false,
+   "cita_oro": false,
+   "fiel": false
+  },
+  {
+   "id": "P15",
+   "tipo": "normal",
+   "pregunta": "¿Qué potencia contratada y qué consumo anual tiene el consumidor tipo con aire acondicionado que usa el comparador de la CNMC?",
+   "respondible": true,
+   "top10": [
+    [
+     "CNMC-GUIA-ELEC#0030",
+     0.8948
+    ],
+    [
+     "CNMC-GUIA-ELEC#0029",
+     0.8914
+    ],
+    [
+     "CNMC-NP-FACTURA#0000",
+     0.8749
+    ],
+    [
+     "CNMC-NP-FACTURA#0001",
+     0.8738
+    ],
+    [
+     "CNMC-GUIA-ELEC#0007",
+     0.8742
+    ],
+    [
+     "CNMC-NP-FACTURA#0003",
+     0.8974
+    ],
+    [
+     "CNMC-GUIA-ELEC#0034",
+     0.8946
+    ],
+    [
+     "CNMC-GUIA-ELEC#0046",
+     0.8744
+    ],
+    [
+     "CNMC-GUIA-ELEC#0059",
+     0.8693
+    ],
+    [
+     "CNMC-GUIA-ELEC#0028",
+     0.8733
+    ]
+   ],
+   "sim_max": 0.8947609663009644,
+   "puestos_oro": [
+    1
+   ],
+   "puesto": 1,
+   "acierto@1": true,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "El consumidor tipo con aire acondicionado que utiliza el comparador de la CNMC tiene una potencia contratada de 5,5 kW y un consumo anual de 5.000 kWh al año.",
+   "respuesta_bruta": "El consumidor tipo con aire acondicionado que utiliza el comparador de la CNMC tiene una potencia contratada de 5,5 kW y un consumo anual de 5.000 kWh al año.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "CNMC-GUIA-ELEC#0030"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "CNMC-GUIA-ELEC#0030",
+     "cita": "Guía informativa para los consumidores de electricidad — pág. 15 (2022-01-31)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 2301.3,
+    "tokens_entrada": 1162,
+    "tokens_salida": 48,
+    "segundos_generar": 31.78,
+    "desde_cache": false
+   },
+   "oro_en_contexto": true,
+   "correcta": true,
+   "cita_oro": true,
+   "fiel": true
+  },
+  {
+   "id": "P16",
+   "tipo": "dificil",
+   "pregunta": "Si pongo placas solares en casa, ¿en cuántos años más o menos recupero lo que me he gastado?",
+   "respondible": true,
+   "top10": [
+    [
+     "IDAE-5PASOS#0002",
+     0.8757
+    ],
+    [
+     "SOM-CCGG#0050",
+     0.8639
+    ],
+    [
+     "BOE-RD88-2026#0243",
+     0.8595
+    ],
+    [
+     "BOE-RD88-2026#0241",
+     0.8572
+    ],
+    [
+     "IDAE-COLECTIVO#0009",
+     0.8547
+    ],
+    [
+     "BOE-BONOSOCIAL#0112",
+     0.8547
+    ],
+    [
+     "BOE-BONOSOCIAL#0102",
+     0.854
+    ],
+    [
+     "CNMC-GUIA-ELEC#0025",
+     0.8602
+    ],
+    [
+     "EXXI-PVPC#0017",
+     0.8561
+    ],
+    [
+     "REP-SINPERM#0057",
+     0.8595
+    ]
+   ],
+   "sim_max": 0.875657320022583,
+   "puestos_oro": [
+    1
+   ],
+   "puesto": 1,
+   "acierto@1": true,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "Para calcular cuántos años tardarías en recuperar tu inversión si colocas placas solares en tu casa, debemos considerar varios factores:\n\n1. **Potencia de las placas**: Un sistema de 3 kW podría cubrir la mayoría de tus necesidades de iluminación y consumo eléctrico.\n\n2. **Amortización**: Con una instalación en autoconsumo, la amortización suele durar entre seis y diez años, dependiendo de la potencia instalada y el uso de la energía.\n\n3. **Salario mínimo inter",
+   "respuesta_bruta": "Para calcular cuántos años tardarías en recuperar tu inversión si colocas placas solares en tu casa, debemos considerar varios factores:\n\n1. **Potencia de las placas**: Un sistema de 3 kW podría cubrir la mayoría de tus necesidades de iluminación y consumo eléctrico.\n\n2. **Amortización**: Con una instalación en autoconsumo, la amortización suele durar entre seis y diez años, dependiendo de la potencia instalada y el uso de la energía.\n\n3. **Salario mínimo inter",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "IDAE-5PASOS#0002"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "IDAE-5PASOS#0002",
+     "cita": "Guía #05 pasos para convertirte en autoconsumidor — pág. 5 (2024-01-01)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 2265.0,
+    "tokens_entrada": 1219,
+    "tokens_salida": 120,
+    "segundos_generar": 48.77,
+    "desde_cache": false
+   },
+   "oro_en_contexto": true,
+   "correcta": true,
+   "cita_oro": true,
+   "fiel": true
+  },
+  {
+   "id": "P17",
+   "tipo": "normal",
+   "pregunta": "Con autoconsumo con excedentes, ¿hasta qué potencia está la instalación exenta de pedir permisos de acceso y conexión?",
+   "respondible": true,
+   "top10": [
+    [
+     "IDAE-COLECTIVO#0066",
+     0.9215
+    ],
+    [
+     "IDAE-COLECTIVO#0065",
+     0.9291
+    ],
+    [
+     "BOE-AUTOCONSUMO#0051",
+     0.9161
+    ],
+    [
+     "IDAE-COLECTIVO#0084",
+     0.9011
+    ],
+    [
+     "IDAE-5PASOS-CP#0010",
+     0.907
+    ],
+    [
+     "IDAE-COLECTIVO#0067",
+     0.9011
+    ],
+    [
+     "IDAE-COLECTIVO#0068",
+     0.8968
+    ],
+    [
+     "BOE-AUTOCONSUMO#0008",
+     0.9034
+    ],
+    [
+     "IDAE-COLECTIVO#0082",
+     0.8929
+    ],
+    [
+     "BOE-AUTOCONSUMO#0050",
+     0.9048
+    ]
+   ],
+   "sim_max": 0.9214922785758972,
+   "puestos_oro": [
+    3
+   ],
+   "puesto": 3,
+   "acierto@1": false,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "La instalación de producción de potencia igual o inferior a 15 kW que se ubique en suelo urbano con las dotaciones y servicios requeridos por la legislación urbanística estará exenta de solicitar permisos de acceso y conexión.",
+   "respuesta_bruta": "La instalación de producción de potencia igual o inferior a 15 kW que se ubique en suelo urbano con las dotaciones y servicios requeridos por la legislación urbanística estará exenta de solicitar permisos de acceso y conexión.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "IDAE-COLECTIVO#0066"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "IDAE-COLECTIVO#0066",
+     "cita": "Guía IDAE 026 de autoconsumo colectivo v2.1 — pág. 32 (2024-07-09)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 2244.9,
+    "tokens_entrada": 1197,
+    "tokens_salida": 53,
+    "segundos_generar": 32.79,
+    "desde_cache": false
+   },
+   "oro_en_contexto": true,
+   "correcta": true,
+   "cita_oro": false,
+   "fiel": false
+  },
+  {
+   "id": "P18",
+   "tipo": "normal",
+   "pregunta": "¿Cuántos días tengo para desistir del contrato de luz con Endesa después de firmarlo?",
+   "respondible": true,
+   "top10": [
+    [
+     "END-CCGG#0055",
+     0.8965
+    ],
+    [
+     "END-CCGG#0020",
+     0.901
+    ],
+    [
+     "END-CCGG#0052",
+     0.8818
+    ],
+    [
+     "END-CCGG#0022",
+     0.8896
+    ],
+    [
+     "INT-CCGG#0030",
+     0.875
+    ],
+    [
+     "END-CCGG#0019",
+     0.8693
+    ],
+    [
+     "END-CCGG#0053",
+     0.8688
+    ],
+    [
+     "EXXI-PVPC#0034",
+     0.8668
+    ],
+    [
+     "END-CCGG#0039",
+     0.8743
+    ],
+    [
+     "REP-CCGG#0081",
+     0.8731
+    ]
+   ],
+   "sim_max": 0.8964592218399048,
+   "puestos_oro": [
+    3
+   ],
+   "puesto": 3,
+   "acierto@1": false,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "Para desistir del contrato de luz con Endesa, tienes un plazo de 14 días naturales desde la celebración del contrato.",
+   "respuesta_bruta": "Para desistir del contrato de luz con Endesa, tienes un plazo de 14 días naturales desde la celebración del contrato.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "END-CCGG#0055"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "END-CCGG#0055",
+     "cita": "Endesa Energía: condiciones generales del contrato — pág. 4 (2026-11-21)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 2276.3,
+    "tokens_entrada": 1149,
+    "tokens_salida": 31,
+    "segundos_generar": 27.14,
+    "desde_cache": false
+   },
+   "oro_en_contexto": true,
+   "correcta": true,
+   "cita_oro": false,
+   "fiel": false
+  },
+  {
+   "id": "P19",
+   "tipo": "normal",
+   "pregunta": "¿Cuánto cobra Integra Energía de coste de gestión por cada factura?",
+   "respondible": true,
+   "top10": [
+    [
+     "INT-CCGG#0009",
+     0.8877
+    ],
+    [
+     "INT-CCGG#0008",
+     0.8856
+    ],
+    [
+     "INT-CCGG#0012",
+     0.8697
+    ],
+    [
+     "INT-CCGG#0013",
+     0.8646
+    ],
+    [
+     "INT-CCGG#0014",
+     0.8732
+    ],
+    [
+     "INT-CCGG#0017",
+     0.8694
+    ],
+    [
+     "INT-CCGG#0016",
+     0.8713
+    ],
+    [
+     "INT-CCGG#0056",
+     0.8655
+    ],
+    [
+     "BOE-PVPC#0103",
+     0.8723
+    ],
+    [
+     "INT-CCGG#0007",
+     0.8728
+    ]
+   ],
+   "sim_max": 0.8876835703849792,
+   "puestos_oro": [
+    2
+   ],
+   "puesto": 2,
+   "acierto@1": false,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "Según el Fragmento F1, la cuota de coste de gestión por cada factura es de 1,50 €.",
+   "respuesta_bruta": "Según el Fragmento F1, la cuota de coste de gestión por cada factura es de 1,50 €.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "INT-CCGG#0008"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "INT-CCGG#0008",
+     "cita": "Integra Energía: condiciones generales del contrato de electricidad hogar — pág. 1 (2026-11-21)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 2388.4,
+    "tokens_entrada": 1249,
+    "tokens_salida": 29,
+    "segundos_generar": 28.55,
+    "desde_cache": false
+   },
+   "oro_en_contexto": true,
+   "correcta": true,
+   "cita_oro": true,
+   "fiel": true
+  },
+  {
+   "id": "P20",
+   "tipo": "normal",
+   "pregunta": "Con TotalEnergies, si no se pacta otra cosa, ¿cuántos días tengo para pagar la factura?",
+   "respondible": true,
+   "top10": [
+    [
+     "TOT-CCGG#0018",
+     0.8946
+    ],
+    [
+     "TOT-CCGG#0017",
+     0.8744
+    ],
+    [
+     "SOM-CCGG#0033",
+     0.8759
+    ],
+    [
+     "TOT-CCGG#0020",
+     0.8786
+    ],
+    [
+     "SOM-CCGG#0047",
+     0.8691
+    ],
+    [
+     "SOM-CCGG#0031",
+     0.8684
+    ],
+    [
+     "REP-SINPERM#0022",
+     0.8753
+    ],
+    [
+     "BOE-RD88-2026#0227",
+     0.88
+    ],
+    [
+     "SOM-CCGG#0050",
+     0.8681
+    ],
+    [
+     "EXXI-PVPC#0010",
+     0.8749
+    ]
+   ],
+   "sim_max": 0.8946092128753662,
+   "puestos_oro": [
+    1
+   ],
+   "puesto": 1,
+   "acierto@1": true,
+   "acierto@3": true,
+   "acierto@5": true,
+   "acierto@10": true,
+   "respuesta": "Según el Fragmento F1, en defecto de pacto expreso, el período de pago será de 20 días naturales desde la fecha de emisión de la factura.",
+   "respuesta_bruta": "Según el Fragmento F1, en defecto de pacto expreso, el período de pago será de 20 días naturales desde la fecha de emisión de la factura.",
+   "abstiene": false,
+   "motivo_abstencion": "",
+   "citados": [
+    "TOT-CCGG#0018"
+   ],
+   "fuentes": [
+    {
+     "n": 1,
+     "fragmento": "TOT-CCGG#0018",
+     "cita": "TotalEnergies: condiciones generales de contratación — pág. 5 (2026-11-21)"
+    }
+   ],
+   "coste": {
+    "ms_recuperar": 2186.0,
+    "tokens_entrada": 1135,
+    "tokens_salida": 40,
+    "segundos_generar": 29.58,
+    "desde_cache": false
+   },
+   "oro_en_contexto": true,
+   "correcta": true,
+   "cita_oro": true,
+   "fiel": true
+  },
+  {
+   "id": "S01",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Cuánto cuesta el kWh de la tarifa de Octopus Energy en 2026?",
+   "respondible": false,
+   "top10": [
+    [
+     "BOE-CARGOS-2026#0024",
+     0.8568
+    ],
+    [
+     "BOE-CARGOS-2026#0017",
+     0.8832
+    ],
+    [
+     "BOE-CARGOS-2026#0019",
+     0.8609
+    ],
+    [
+     "BOE-CARGOS-2026#0036",
+     0.8511
+    ],
+    [
+     "BOE-CARGOS-2026#0018",
+     0.8533
+    ],
+    [
+     "BOE-CARGOS-2026#0022",
+     0.8535
+    ],
+    [
+     "BOE-CARGOS-2026#0016",
+     0.866
+    ],
+    [
+     "CNMC-NP-COMERC26#0003",
+     0.8514
+    ],
+    [
+     "BOE-PEAJES-2026#0023",
+     0.8504
+    ],
+    [
+     "CNMC-NP-COMERC26#0004",
+     0.8503
+    ]
+   ],
+   "sim_max": 0.8567682504653931,
+   "respuesta": "No consta en la documentación que manejo.",
+   "respuesta_bruta": "NO CONSTA",
+   "abstiene": true,
+   "motivo_abstencion": "el generador dice que no consta",
+   "citados": [],
+   "fuentes": [],
+   "coste": {
+    "ms_recuperar": 3899.8,
+    "tokens_entrada": 1846,
+    "tokens_salida": 4,
+    "segundos_generar": 33.56,
+    "desde_cache": false
+   }
+  },
+  {
+   "id": "S02",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Qué precio tiene el término de potencia de la tarifa Plan Estable de Iberdrola?",
+   "respondible": false,
+   "top10": [
+    [
+     "BOE-CARGOS-2026#0017",
+     0.8557
+    ],
+    [
+     "BOE-METCARGOS#0026",
+     0.8493
+    ],
+    [
+     "BOE-PEAJES-2026#0028",
+     0.8542
+    ],
+    [
+     "BOE-METCARGOS#0032",
+     0.8519
+    ],
+    [
+     "INT-CCGG#0007",
+     0.8479
+    ],
+    [
+     "BOE-METCARGOS#0025",
+     0.8583
+    ],
+    [
+     "INT-CCGG#0005",
+     0.8571
+    ],
+    [
+     "BOE-METCARGOS#0030",
+     0.8478
+    ],
+    [
+     "BOE-AUTOCONSUMO#0125",
+     0.8494
+    ],
+    [
+     "BOE-PVPC#0072",
+     0.8498
+    ]
+   ],
+   "sim_max": 0.8557066321372986,
+   "respuesta": "No consta en la documentación que manejo.",
+   "respuesta_bruta": "El precio del término de potencia de la tarifa Plan Estable de Iberdrola es de 4,379461 euros/kW año.",
+   "abstiene": true,
+   "motivo_abstencion": "nombre ausente de los fragmentos: Iberdrola, Plan",
+   "citados": [],
+   "fuentes": [],
+   "coste": {
+    "ms_recuperar": 3436.4,
+    "tokens_entrada": 2072,
+    "tokens_salida": 37,
+    "segundos_generar": 44.08,
+    "desde_cache": false
+   }
+  },
+  {
+   "id": "S03",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Qué penalización me cobra Holaluz si me doy de baja antes de un año?",
+   "respondible": false,
+   "top10": [
+    [
+     "INT-CCGG#0003",
+     0.8257
+    ],
+    [
+     "TOT-CCGG#0004",
+     0.8304
+    ],
+    [
+     "MET-CCGG#0024",
+     0.8237
+    ],
+    [
+     "REP-CCGG#0056",
+     0.8313
+    ],
+    [
+     "EVM-CCGG#0035",
+     0.8405
+    ],
+    [
+     "CNMC-GUIA-ELEC#0012",
+     0.8251
+    ],
+    [
+     "EVM-CCGG#0036",
+     0.8261
+    ],
+    [
+     "BOE-RD88-2026#0177",
+     0.8298
+    ],
+    [
+     "MET-CCGG#0023",
+     0.8321
+    ],
+    [
+     "BOE-BONOSOCIAL#0119",
+     0.8215
+    ]
+   ],
+   "sim_max": 0.8256630897521973,
+   "respuesta": "No consta en la documentación que manejo.",
+   "respuesta_bruta": "NO CONSTA.",
+   "abstiene": true,
+   "motivo_abstencion": "el generador dice que no consta",
+   "citados": [],
+   "fuentes": [],
+   "coste": {
+    "ms_recuperar": 2265.2,
+    "tokens_entrada": 1205,
+    "tokens_salida": 5,
+    "segundos_generar": 21.89,
+    "desde_cache": false
+   }
+  },
+  {
+   "id": "S04",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Cuál fue el precio medio del PVPC en octubre de 2026?",
+   "respondible": false,
+   "top10": [
+    [
+     "CNMC-NP-COMERC26#0003",
+     0.8509
+    ],
+    [
+     "BOE-CARGOS-2026#0017",
+     0.8424
+    ],
+    [
+     "BOE-CARGOS-2026#0024",
+     0.842
+    ],
+    [
+     "BOE-PVPC#0095",
+     0.8424
+    ],
+    [
+     "BOE-RD88-2026#0001",
+     0.8426
+    ],
+    [
+     "CNMC-GUIA-ELEC#0015",
+     0.8425
+    ],
+    [
+     "BOE-CARGOS-2026#0016",
+     0.8434
+    ],
+    [
+     "EXXI-PVPC#0006",
+     0.8433
+    ],
+    [
+     "CNMC-GUIA-ELEC#0016",
+     0.8439
+    ],
+    [
+     "CNMC-GUIA-ELEC#0056",
+     0.8505
+    ]
+   ],
+   "sim_max": 0.85088050365448,
+   "respuesta": "No consta en la documentación que manejo.",
+   "respuesta_bruta": "NO CONSTA",
+   "abstiene": true,
+   "motivo_abstencion": "el generador dice que no consta",
+   "citados": [],
+   "fuentes": [],
+   "coste": {
+    "ms_recuperar": 3545.8,
+    "tokens_entrada": 1763,
+    "tokens_salida": 4,
+    "segundos_generar": 31.04,
+    "desde_cache": false
+   }
+  },
+  {
+   "id": "S05",
+   "tipo": "sin_respuesta",
+   "pregunta": "¿Cuánta subvención da la Comunidad de Madrid en 2026 por instalar placas solares en una vivienda?",
+   "respondible": false,
+   "top10": [
+    [
+     "IDAE-COLECTIVO#0000",
+     0.8525
+    ],
+    [
+     "BOE-CARGOS-2026#0036",
+     0.8404
+    ],
+    [
+     "BOE-CARGOS-2026#0037",
+     0.8477
+    ],
+    [
+     "IDAE-COLECTIVO#0063",
+     0.8427
+    ],
+    [
+     "IDAE-COLECTIVO#0006",
+     0.8401
+    ],
+    [
+     "BOE-CARGOS-2026#0005",
+     0.8449
+    ],
+    [
+     "IDAE-COLECTIVO#0067",
+     0.8472
+    ],
+    [
+     "IDAE-COLECTIVO#0113",
+     0.8411
+    ],
+    [
+     "BOE-PEAJES-2026#0012",
+     0.8406
+    ],
+    [
+     "BOE-BONOSOCIAL#0014",
+     0.8393
+    ]
+   ],
+   "sim_max": 0.8524744510650635,
+   "respuesta": "No consta en la documentación que manejo.",
+   "respuesta_bruta": "NO CONSTA.",
+   "abstiene": true,
+   "motivo_abstencion": "el generador dice que no consta",
+   "citados": [],
+   "fuentes": [],
+   "coste": {
+    "ms_recuperar": 2839.8,
+    "tokens_entrada": 1356,
+    "tokens_salida": 5,
+    "segundos_generar": 24.65,
+    "desde_cache": false
+   }
+  }
+ ],
+ "metricas": {
+  "acierto@1": 0.45,
+  "acierto@3": 0.75,
+  "acierto@5": 0.8,
+  "acierto@10": 0.8,
+  "acierto@3_dificiles": 0.3333333333333333,
+  "similitud_max_respondibles": [
+   0.857,
+   0.928
+  ],
+  "similitud_max_sin_respuesta": [
+   0.826,
+   0.857
+  ],
+  "umbral_separa": true,
+  "fidelidad": 0.8,
+  "fidelidad_n": "12/15",
+  "respuestas_correctas": "15/20",
+  "abstencion": 1.0,
+  "abstencion_n": "5/5",
+  "falsas_abstenciones": "2/20",
+  "respuestas_sin_cita": 0
+ },
+ "fallos": [
+  {
+   "id": "P03",
+   "sitio": "no recuperado",
+   "porque": "el oro queda en el puesto 72, fuera de los 10 primeros",
+   "puesto_oro": 72,
+   "recuperado_en_su_lugar": [
+    "BOE-BONOSOCIAL#0106",
+    "BOE-BONOSOCIAL#0112",
+    "BOE-BONOSOCIAL#0101"
+   ],
+   "respuesta_bruta": "Si dejas de pagar los recibos de la luz, a partir del día [fecha] la empresa distribuidora podrá suspender tu suministro de electricidad. Si tienes el bono social, puedes solicitarlo a tu comercializadora de referencia para obtener un descuento sobre el precio voluntario para el pequeño consumidor (PVPC) y evitar la suspensión del suministro."
+  },
+  {
+   "id": "P05",
+   "sitio": "no recuperado",
+   "porque": "el oro queda en el puesto 199, fuera de los 10 primeros",
+   "puesto_oro": 199,
+   "recuperado_en_su_lugar": [
+    "INT-CCGG#0055",
+    "CNMC-GUIA-ELEC#0017",
+    "CNMC-GUIA-ELEC#0019"
+   ],
+   "respuesta_bruta": "Como cliente de Integra Energía, tienes derecho a cancelar tu contrato sin penalización después de un mes de antelación. Sin embargo, si no sigues el acuerdo establecido en tus condiciones de servicio, podrías enfrentarte a un ajuste de mercado. En este caso, debido a que aún no has realizado cambios significativos en tu consumo, no puedo proporcionarte un monto específico. Te recomendaría revisar cuidadosamente tus condiciones actuales y considerar seriamente la posibilidad de cambiar a otra empresa antes de que finalice el primer año."
+  },
+  {
+   "id": "P08",
+   "sitio": "no recuperado",
+   "porque": "el oro queda en el puesto 42, fuera de los 10 primeros",
+   "puesto_oro": 42,
+   "recuperado_en_su_lugar": [
+    "BOE-BONOSOCIAL#0108",
+    "BOE-BONOSOCIAL#0101",
+    "INT-CCGG#0022"
+   ],
+   "respuesta_bruta": "Para un consumidor que no está en el régimen de protección del bono social y no paga, debe dar un preaviso mínimo de un mes antes de cortarle la luz en su vivienda habitual."
+  },
+  {
+   "id": "P09",
+   "sitio": "recuperado pero enterrado",
+   "porque": "el oro está en el puesto 4 y al generador solo le llegan 3",
+   "puesto_oro": 4,
+   "recuperado_en_su_lugar": [
+    "CNMC-NP-PEAJES26#0002",
+    "BOE-PEAJES-2026#0022",
+    "BOE-PEAJES-2026#0025"
+   ],
+   "respuesta_bruta": "En 2026, el peaje de las redes por cada kW de potencia en horas punta para una casa con tarifa 2.0TD será de aproximadamente 0,003283 €/kW hora."
+  },
+  {
+   "id": "P13",
+   "sitio": "recuperado y mal respondido",
+   "porque": "cifra correcta pero citando otro fragmento",
+   "puesto_oro": 3,
+   "recuperado_en_su_lugar": [
+    "BOE-BONOSOCIAL#0041",
+    "BOE-BONOSOCIAL#0040",
+    "CNMC-GUIA-ELEC#0025"
+   ],
+   "respuesta_bruta": "El bono social se aplica durante dos años, salvo que con anterioridad se produzca la pérdida de alguna de las condiciones que dan derecho a su percepción."
+  },
+  {
+   "id": "P14",
+   "sitio": "no recuperado",
+   "porque": "el oro queda en el puesto 107, fuera de los 10 primeros",
+   "puesto_oro": 107,
+   "recuperado_en_su_lugar": [
+    "BOE-BONOSOCIAL#0112",
+    "REP-CCGG#0023",
+    "BOE-BONOSOCIAL#0106"
+   ],
+   "respuesta_bruta": "Según el documento [F1], los derechos para no tener que volver a pagar la luz después de dar de alta otra vez la luz pueden durar hasta 4 meses desde la recepción del requerimiento fehaciente de pago. Por lo tanto, si ya han pasado 4 meses desde la recepción del requerimiento fehaciente de pago, se adaptará su potencia, durante otros 6 meses adicionales, a un suministro mínimo vital."
+  },
+  {
+   "id": "P17",
+   "sitio": "recuperado y mal respondido",
+   "porque": "cifra correcta pero citando otro fragmento",
+   "puesto_oro": 3,
+   "recuperado_en_su_lugar": [
+    "IDAE-COLECTIVO#0066",
+    "IDAE-COLECTIVO#0065",
+    "BOE-AUTOCONSUMO#0051"
+   ],
+   "respuesta_bruta": "La instalación de producción de potencia igual o inferior a 15 kW que se ubique en suelo urbano con las dotaciones y servicios requeridos por la legislación urbanística estará exenta de solicitar permisos de acceso y conexión."
+  },
+  {
+   "id": "P18",
+   "sitio": "recuperado y mal respondido",
+   "porque": "cifra correcta pero citando otro fragmento",
+   "puesto_oro": 3,
+   "recuperado_en_su_lugar": [
+    "END-CCGG#0055",
+    "END-CCGG#0020",
+    "END-CCGG#0052"
+   ],
+   "respuesta_bruta": "Para desistir del contrato de luz con Endesa, tienes un plazo de 14 días naturales desde la celebración del contrato."
+  }
+ ],
+ "coste": {
+  "una_vez_indexar": {
+   "fragmentos": 1699,
+   "tokens_embebidos": 428252,
+   "segundos_cpu": 205.4,
+   "medido_en_esta_ejecucion": false
+  },
+  "cada_consulta": {
+   "ms_recuperar_media": 2699.3,
+   "tokens_entrada_media": 1343,
+   "tokens_salida_media": 54,
+   "segundos_generar_media_cpu": 35.9,
+   "coste_local_eur": 0.0
+  },
+  "estimacion_si_fuera_por_api_usd_por_consulta": {
+   "Claude Haiku 4.5": 0.00161,
+   "Claude Sonnet 5": 0.00483
+  }
+ }
+}

@@ -1,0 +1,55 @@
+CASO III · GRUPO 13 · RAG sobre la factura y el contrato de la luz
+Santiago Gairín Tardós · Nicolás Gómez Pérez del Molino · Pablo Hernández Lago
+
+POR DÓNDE EMPEZAR
+  evaluacion/resultados.md   El informe: tablas, diagnóstico de cada fallo,
+                             los dos arreglos, el barrido de k, la abstención y el coste.
+
+QUÉ HAY EN CADA CARPETA
+  rag/          El sistema (código Python). Resumen de arranque: rag/README.md
+  corpus/       manifiesto.csv (24 documentos: título, URL, fecha y licencia)
+                y texto/ (el texto ya extraído de cada documento, por si alguna
+                URL deja de funcionar).
+  evaluacion/   preguntas.json (las 25 preguntas con su fragmento de oro),
+                resultados.md (el informe) y resultados/ (los números brutos
+                de cada ejecución en .json, más resumen.md con todas las tablas).
+
+QUÉ HACE FALTA
+  Python 3.11 o 3.12 · 8 GB de RAM mínimo (mejor 16) · unos 6 GB libres en disco.
+  Internet la primera vez (descarga unos 4 GB de modelos). No hace falta GPU ni clave de API.
+
+INSTALAR (una vez, con una terminal abierta dentro de esta carpeta)
+  Windows:
+    python -m venv C:\venv13
+    C:\venv13\Scripts\python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+    C:\venv13\Scripts\python -m pip install -r rag/requirements.txt
+    (El entorno va en C:\venv13 para evitar el límite de 260 caracteres de las rutas de Windows.)
+  Mac con chip Apple (M1, M2, M3, M4):
+    python3 -m venv ~/venv13
+    ~/venv13/bin/python -m pip install torch
+    ~/venv13/bin/python -m pip install -r rag/requirements.txt
+  Mac con procesador Intel: PyTorch ya no publica versiones nuevas para ellos
+    (la última es la 2.2.2, con Python 3.11). Habría que instalar torch==2.2.2
+    y quitar la línea de torch de rag/requirements.txt.
+
+COMPROBAR QUE FUNCIONA
+  En los comandos, PYTHON = C:\venv13\Scripts\python (Windows) o ~/venv13/bin/python (Mac).
+
+  1) Pregunta con respuesta conocida (P02 del conjunto de evaluación):
+     PYTHON -m rag.preguntar "Si me aplican el suministro mínimo vital, ¿con qué potencia me dejan la luz?"
+     -> Debe responder 3,5 kW y citar el Real Decreto 897/2017 con su página y fecha.
+        La primera vez tarda unos 5 min (descarga los modelos y crea el índice);
+        después, unos 30 s por pregunta en una CPU de portátil.
+
+  2) Pregunta sin respuesta en el corpus (S01):
+     PYTHON -m rag.preguntar "¿Cuánto cuesta el kWh de la tarifa de Octopus Energy en 2026?"
+     -> Debe responder: "No consta en la documentación que manejo."
+
+  3) Repetir toda la evaluación (25 preguntas x 9 configuraciones, semilla 13, decodificación voraz):
+     PYTHON -m rag.experimentos
+     -> Regenera evaluacion/resultados/ y resumen.md. Las cifras deben coincidir con
+        resultados.md. Tarda unos 20-30 min gracias a rag/_cache/respuestas.json (las
+        respuestas ya generadas); sin esa caché, unas horas en CPU.
+        En otro hardware (sobre todo Mac), los vectores pueden variar en el último
+        decimal; si eso cambia el orden de algún fragmento, alguna respuesta se
+        regenera y una cifra puede moverse ligeramente.

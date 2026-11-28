@@ -1,0 +1,10 @@
+# Instalar (Windows, sin GPU), desde la carpeta raíz del proyecto:
+#   python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+#   python -m pip install -r rag/requirements.txt
+torch>=2.4,<3
+transformers>=4.56,<5
+sentence-transformers>=3.0,<6
+accelerate>=0.30,<2
+numpy>=1.24,<3
+requests>=2.31
+pypdf>=4

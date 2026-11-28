@@ -1,0 +1,1142 @@
+{
+ "171cdf28404279a7beae93e881b8058e8d68641f": {
+  "texto": "El descuento que recibirá sobre el PVPC (Precio Voluntario para el Pequeño Consumidor) será del 35 por ciento. Este descuento se aplica en la factura del consumidor vulnerable y puede ser mayor si se trata de un consumidor vulnerable severo, siendo del 50 por ciento en ese caso.",
+  "tokens_entrada": 1173,
+  "tokens_salida": 73,
+  "segundos": 137.35
+ },
+ "8d5d1b1965eb5be780a99972abe703f59f5595eb": {
+  "texto": "Si me aplican el suministro mínimo vital, me dejarán la luz a una potencia de 3,5 kW durante un período de 6 meses.",
+  "tokens_entrada": 1187,
+  "tokens_salida": 35,
+  "segundos": 134.56
+ },
+ "f23c018a733dc1ffc2670d4cf7049b0ad4f244d6": {
+  "texto": "Si dejas de pagar los recibos de la luz, según el documento [F3], tienes que esperar 2 meses a partir de la notificación del requerimiento para que la empresa distribuidora pueda suspender tu suministro de electricidad. Si tienes el bono social, puedes solicitarlo a tu comercializadora de referencia para evitar la suspensión del suministro.",
+  "tokens_entrada": 1165,
+  "tokens_salida": 83,
+  "segundos": 145.69
+ },
+ "7b8ee66c909d9a3758b299de0216b4c0aaf3dd5b": {
+  "texto": "Según el Reglamento General de Suministro, Comercialización y Agregación de Energía Eléctrica de 2026, el proceso de cambio de comercializador de energía eléctrica tiene un plazo máximo de diez días hábiles para el consumidor de electricidad.",
+  "tokens_entrada": 1245,
+  "tokens_salida": 66,
+  "segundos": 147.32
+ },
+ "9a93dcae97aba4b610a31e9f18512fc6d1349562": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 1223,
+  "tokens_salida": 5,
+  "segundos": 131.52
+ },
+ "87735afd025af38fa267fda472da1d0e3d61a57f": {
+  "texto": "La comercializadora debe devolver el dinero en la primera facturación siguiente, sin fraccionamiento de los importes a devolver. Se aplicarán a las cantidades adelantadas los intereses correspondientes, considerando al efecto el tipo de interés legal del dinero más 150 puntos básicos. Estos intereses serán asumidos por el responsable de la lectura en caso de que el error en la facturación sea imputable al mismo.",
+  "tokens_entrada": 1214,
+  "tokens_salida": 102,
+  "segundos": 153.61
+ },
+ "7226b0e322358b7d5f02e7922b4a9c2718dbbbc8": {
+  "texto": "Según el documento [F2], el consumidor puede elegir el modo de pago y no debe haber discriminación. Sin embargo, el reglamento también establece que el comercializador deberá proporcionar al consumidor \"al menos una vez por cada período de facturación, todos los datos pertinentes a la respuesta de demanda o los datos sobre electricidad suministrada y vendida\". Esto implica que el comercializador debería proporcionar estos datos al menos una vez al año, aunque no especifica qué tipo de datos específicamente deben incluirse. Por lo tanto, es posible que el comercializador no tenga que facturar el consumo real cada mes, sino que podría optar por proporcionar los datos relevantes anualmente.",
+  "tokens_entrada": 987,
+  "tokens_salida": 155,
+  "segundos": 140.25
+ },
+ "df054032ea1298a65777c272d375454c8d60faed": {
+  "texto": "Según el documento [F1], para el resto de consumidores el plazo de preaviso será de un mes. Por tanto, para un consumidor que no está en el régimen de protección del bono social y no paga, debe tener previsto un preaviso mínimo de un mes antes de poder proceder a la suspensión del suministro de electricidad.",
+  "tokens_entrada": 1175,
+  "tokens_salida": 82,
+  "segundos": 145.0
+ },
+ "aba2dafc6731d9f2bbe4d19d96e4a349d064c930": {
+  "texto": "En 2026, el precio de los términos de potencia para una casa con tarifa 2.0TD será de 3,233054 euros/kW año.",
+  "tokens_entrada": 2239,
+  "tokens_salida": 45,
+  "segundos": 256.87
+ },
+ "c8288e1398f51d4a728944fe2572fa87a89945d9": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 1196,
+  "tokens_salida": 4,
+  "segundos": 134.88
+ },
+ "b0b913aec8b3c9fcbf5ce38136be524e64bc0467": {
+  "texto": "En 2026, el sistema eléctrico pagará 840.950 euros para compensar el sobrecoste de producir electricidad en las islas y los territorios no peninsulares.",
+  "tokens_entrada": 1756,
+  "tokens_salida": 49,
+  "segundos": 209.21
+ },
+ "abb598d1a151817841f0976fdd255046eea9c1fa": {
+  "texto": "El descuento del 2.346 kWh se aplica a las unidades familiares numerosas.",
+  "tokens_entrada": 1179,
+  "tokens_salida": 23,
+  "segundos": 131.68
+ },
+ "8bf58a6bf3bbcbbf44d7dc44cbdfe15c300d617c": {
+  "texto": "El bono social se aplicará durante el plazo de dos años, salvo que con anterioridad se produzca la pérdida de alguna de las condiciones que dan derecho a su percepción.",
+  "tokens_entrada": 1120,
+  "tokens_salida": 41,
+  "segundos": 132.64
+ },
+ "3e8a2920da1ea9fce78ab48fa00c56a1904d426b": {
+  "texto": "Según el fragmento [F1], durante 20 días naturales después de emitir la factura, el cliente puede solicitar la suspensión del suministro de electricidad. Por lo tanto, los derechos para no tener que volver a pagarlos al dar de alta otra vez la luz duran hasta 20 días naturales desde la emisión de la factura.",
+  "tokens_entrada": 988,
+  "tokens_salida": 80,
+  "segundos": 124.09
+ },
+ "e652bc5fbedb93465aff53ee87e6d5682db03e26": {
+  "texto": "El consumidor tipo con aire acondicionado que utiliza el comparador de la CNMC tiene una potencia contratada de 5,5 kW y un consumo anual de 5.000 kWh.",
+  "tokens_entrada": 1139,
+  "tokens_salida": 46,
+  "segundos": 131.46
+ },
+ "ecd5d64c3c0ac7ba15a4ed01724bb4bf48043762": {
+  "texto": "En general, un sistema de 3 kW puede cubrir la mayoría de las necesidades de iluminación y consumo eléctrico de un hogar de cuatro miembros y una superficie de setenta metros cuadrados. La amortización en una instalación en autoconsumo está entre seis y diez años, dependiendo de la potencia instalada y el uso de la energía.",
+  "tokens_entrada": 1179,
+  "tokens_salida": 82,
+  "segundos": 145.98
+ },
+ "2b6f5a7660c9600fa8e69192426d95d30a1d059f": {
+  "texto": "La instalación de producción de energía eléctrica en autoconsumo CON excedentes, de potencia igual o inferior a 15 kW, está exenta de solicitar los permisos de acceso y conexión.",
+  "tokens_entrada": 1197,
+  "tokens_salida": 46,
+  "segundos": 137.9
+ },
+ "1926be8f1198d038b42df5a59d3a88ddcd0c96a3": {
+  "texto": "Tienes 14 días naturales desde la celebración del Contrato para desistir sin coste alguno.",
+  "tokens_entrada": 1135,
+  "tokens_salida": 26,
+  "segundos": 127.85
+ },
+ "ee3f1d7f60565a3c25600dec8c63b6ec9b06b901": {
+  "texto": "Según el fragmento [F1], la empresa Integra Energía paga un coste de gestión de 1,50 € por factura.",
+  "tokens_entrada": 1236,
+  "tokens_salida": 33,
+  "segundos": 140.79
+ },
+ "c6a06efa4ffde9b8ceea159ed7ec02dfb614c749": {
+  "texto": "Según el documento [F1], el periodo de pago será de 20 días naturales desde la fecha de emisión de la factura.",
+  "tokens_entrada": 1137,
+  "tokens_salida": 31,
+  "segundos": 129.17
+ },
+ "5c83a85098fb824772d2843b3649db28a5b84d65": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 1511,
+  "tokens_salida": 4,
+  "segundos": 163.35
+ },
+ "804eeaa33111ea1463bd8ebad33967a5010a734a": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 1183,
+  "tokens_salida": 4,
+  "segundos": 126.73
+ },
+ "0f32e5d47291c55fa2686ff287de1a18a0e3968d": {
+  "texto": "La penalización que me cobra Holaluz si me doy de baja antes de un año es del 10% del importe que resulte de multiplicar el precio del contrato por la energía estimada pendiente de suministro. Esta modalidad indexada se aplica solo en casos de personas jurídicas.",
+  "tokens_entrada": 1233,
+  "tokens_salida": 69,
+  "segundos": 148.68
+ },
+ "566045ac12eb43fc92e4debbdc92440e723d4c8f": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 1171,
+  "tokens_salida": 4,
+  "segundos": 126.85
+ },
+ "866c4cd9f52794ae272326f5740388eb28bcd410": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 1328,
+  "tokens_salida": 5,
+  "segundos": 140.38
+ },
+ "60fc8751be09737bbf9980fbe8af15d91430e57b": {
+  "texto": "Según el artículo 6 del Real Decreto 897/2017, si eres consumidor vulnerable con bono social, recibirás un descuento del 60% sobre el precio voluntario para el pequeño consumidor (PVPC). Este descuento se aplica a la suma de tu consumo de energía total durante el período de facturación.",
+  "tokens_entrada": 857,
+  "tokens_salida": 79,
+  "segundos": 110.1
+ },
+ "50c8cdccd6236337c427248ae226852dc15bf1fa": {
+  "texto": "Si me aplican el suministro mínimo vital, podré mantener mi potencia actual hasta que termine el período de adaptación, que durará 6 meses. Durante este tiempo, mi potencia no podrá superar el límite establecido en el anexo VIII, que es de 3,5 kW.",
+  "tokens_entrada": 813,
+  "tokens_salida": 68,
+  "segundos": 101.64
+ },
+ "5f319cf66cffc06e9c2b3dc0284e0b88bcaa4c18": {
+  "texto": "Si dejaste de pagar los recibos de la luz, tienes que esperar al menos 15 días hábiles para que te corte la luz. Si tienes el bono social, la regulación establece que el comercializador de referencia regularizará tu suministro de electricidad aplicando el PVPC en la siguiente factura que emita, siempre que tenga conocimiento de este hecho quince días hábiles antes de la emisión de la factura. Si no realiza esta acción, la regularización se hará desde la factura inmediatamente posterior.",
+  "tokens_entrada": 1050,
+  "tokens_salida": 119,
+  "segundos": 138.64
+ },
+ "533daeab70c3627f035acb1abd862d7f92df9997": {
+  "texto": "Según el artículo 18 del Reglamento General de Suministro, Comercialización y Agregación de Energía Eléctrica de 2026, el proceso de cambio de comercializador y el intercambio de información entre los diferentes sujetos involucrados en el mismo se realizará en el plazo más breve posible. En todo caso, el consumidor de electricidad tendrá derecho a cambiar de comercializador en el plazo máximo de diez días hábiles a partir de la fecha de formalización del contrato. Excepcionalmente, este plazo podrá ampliarse cinco días hábiles en aquellos casos en los que sean necesarias actuaciones en campo complejas.",
+  "tokens_entrada": 971,
+  "tokens_salida": 151,
+  "segundos": 138.2
+ },
+ "5a5affeb537bdd44ec0e354903d6cc1e60dc119f": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 1163,
+  "tokens_salida": 5,
+  "segundos": 123.88
+ },
+ "077815a277ed36e7e85901caa4b66c164ee8a2c5": {
+  "texto": "Según el artículo 45 del reglamento general de suministro, comercialización y agregación de energía eléctrica mencionado en el documento [F1], si la comercializadora hubiera facturado cantidades superiores a las debidas, tanto en relación con la energía como al acceso a las redes, deberán devolverse todas las cantidades indebidamente facturadas en la primera facturación siguiente, sin que pueda producirse fraccionamiento de los importes a devolver. Estos intereses serán asumidos por el responsable de la lectura en caso de que el error en la facturación sea imputable al mismo, considerando al efecto el tipo de interés legal del dinero más 150",
+  "tokens_entrada": 921,
+  "tokens_salida": 160,
+  "segundos": 135.66
+ },
+ "9cd1967324417fa1bc8ab7782205417b82c94f1c": {
+  "texto": "Según lo indicado en el Fragmento F1, si decides ser suministrado en el mercado libre, puedes optar por facturar mediante el método de mercado libre o las modalidades previstas en el Real Decreto 216/2014. No hay especificaciones en cuanto al plazo mínimo para facturar basándose en los consumos reales. Por lo tanto, NO CONSTA información específica sobre el plazo mínimo para facturar basándote en los consumos reales.",
+  "tokens_entrada": 1116,
+  "tokens_salida": 107,
+  "segundos": 143.61
+ },
+ "2d98e3ef00e31fa7af63e2e59b8f0fc9951a40c3": {
+  "texto": "Para un consumidor que no está en el régimen de protección del bono social y no paga, debe tenerse previsto un preaviso mínimo de un mes antes de proceder a la suspensión del suministro de electricidad. Este preaviso se aplicará tanto para los consumidores que tienen oficinas de atención al ciudadano como para aquellos que no lo tengan.",
+  "tokens_entrada": 1164,
+  "tokens_salida": 85,
+  "segundos": 143.23
+ },
+ "0eb4bb2cfd88390328a269699e06787b0a760f30": {
+  "texto": "En 2026, el precio del término de potencia contratado para una casa con tarifa 2.0TD será de aproximadamente 0,003575 €/kW hora.",
+  "tokens_entrada": 2508,
+  "tokens_salida": 47,
+  "segundos": 290.48
+ },
+ "75458e6ed04054bee7de7df32e4c122e29df7153": {
+  "texto": "Según el F1, el porcentaje de RECORE en los cargos del sistema eléctrico para 2026 es de 42,74%.",
+  "tokens_entrada": 1065,
+  "tokens_salida": 37,
+  "segundos": 124.75
+ },
+ "15ce57e87f30f9db2446530efde19b760a97855a": {
+  "texto": "En 2026, el sistema eléctrico pagará 840.950 miles de euros para compensar el sobrecoste de producir electricidad en las islas y los territorios no peninsulares.",
+  "tokens_entrada": 1727,
+  "tokens_salida": 51,
+  "segundos": 201.61
+ },
+ "a7f3427947b0776a37d313f964c72acec0781aa9": {
+  "texto": "El descuento del bono social se aplica hasta 4.140 kWh anuales para una unidad familiar numerosa.",
+  "tokens_entrada": 897,
+  "tokens_salida": 28,
+  "segundos": 111.54
+ },
+ "96acd1aed3ae71d3fa29c3ebcf28aafeb8b036a9": {
+  "texto": "El bono social se aplicará durante el plazo de dos años, salvo que con anterioridad se produzca la pérdida de alguna de las condiciones que dan derecho a su percepción.",
+  "tokens_entrada": 883,
+  "tokens_salida": 41,
+  "segundos": 110.35
+ },
+ "ee51fee56e2858c13623e616d5a722abb4cd74f8": {
+  "texto": "Según el documento [F1], si tienes un contrato a precio fijo de luz, podrás renunciar al mismo en cualquier momento sin cargos adicionales por cancelarlo. Sin embargo, este derecho solo se aplica cuando estás pagando por energía eléctrica directamente. Si has tenido luz a través de otros proveedores, como Gas Natural Fenosa, tendrás que seguir siguiendo las reglas específicas de tu compañía de suministro.",
+  "tokens_entrada": 770,
+  "tokens_salida": 99,
+  "segundos": 109.2
+ },
+ "228eda7d9ae3e0bb711954f7f665321361ec884d": {
+  "texto": "El consumidor tipo con aire acondicionado que utiliza el comparador de la CNMC tiene una potencia contratada de 5,5 kW y un consumo anual de 5.000 kWh al año.",
+  "tokens_entrada": 1163,
+  "tokens_salida": 48,
+  "segundos": 140.75
+ },
+ "a9c03489b0d63161ac19e36e380c5f949a726530": {
+  "texto": "El descuento que recibirá sobre el PVPC (Precio Voluntario para el Pequeño Consumidor) será del 35 por ciento. Este descuento se aplica en todas las facturas del consumo durante el período de facturación, teniendo en cuenta el límite de energía suministrada previsto para esa facturación.",
+  "tokens_entrada": 1173,
+  "tokens_salida": 75,
+  "segundos": 32.61
+ },
+ "433fbc50fa40713cc24fed21511f4234f3305f30": {
+  "texto": "Si me aplican el suministro mínimo vital, me dejarán la luz a una potencia de 3,5 kW durante un período de 6 meses.",
+  "tokens_entrada": 1187,
+  "tokens_salida": 35,
+  "segundos": 26.66
+ },
+ "ae6b0f16b52b8a1571ed63fe0a392b4dbe801014": {
+  "texto": "Si dejas de pagar los recibos de la luz, según el documento [F3], tienes que esperar 2 meses a partir de la notificación del requerimiento para que la empresa distribuidora pueda suspender tu suministro de electricidad. Si tienes el bono social, puedes solicitarlo directamente a tu comercializadora de referencia, que será aplicado en la próxima factura después de cumplirse los 15 días hábiles desde la recepción de la solicitud.",
+  "tokens_entrada": 1165,
+  "tokens_salida": 103,
+  "segundos": 40.37
+ },
+ "65651cebb32be74fef77ded56c2126dbf96dcda7": {
+  "texto": "Según el Reglamento General de Suministro, Comercialización y Agregación de Energía Eléctrica de 2026, el proceso de cambio de comercializador de energía eléctrica tiene un plazo máximo de diez días hábiles para el consumidor de electricidad.",
+  "tokens_entrada": 1245,
+  "tokens_salida": 66,
+  "segundos": 33.03
+ },
+ "e14ebfb5f2b197a203b5f654e951ab621a4de79a": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 1223,
+  "tokens_salida": 5,
+  "segundos": 20.5
+ },
+ "0fd360ce3cc012c43e7be0a79caed0a8320a5c25": {
+  "texto": "La comercializadora debe devolver el dinero en la primera facturación siguiente, sin fraccionamiento de los importes a devolver. Se aplicarán a las cantidades adelantadas los intereses correspondientes, considerando al efecto el tipo de interés legal del dinero más 150 puntos básicos. Estos intereses serán asumidos por el responsable de la lectura en caso de que el error en la facturación sea imputable al mismo.",
+  "tokens_entrada": 1214,
+  "tokens_salida": 102,
+  "segundos": 41.97
+ },
+ "a51ed7f156a20fe714f00a1b4a45d1b2802dbace": {
+  "texto": "Según lo indicado en el Fragmento F2, \"En caso de acordar otras condiciones, la facturación sobre la base del consumo real se realizará al menos una vez al año\", por lo que cada año deberías recibir una factura que refleje tu consumo real.",
+  "tokens_entrada": 987,
+  "tokens_salida": 61,
+  "segundos": 28.83
+ },
+ "b39fb8702049e65eb70f63beabffad4012f86240": {
+  "texto": "Según el documento [F1], para el resto de consumidores el plazo de preaviso será de un mes. Por tanto, para un consumidor que no está en el régimen de protección del bono social y no paga, debe tener previsto un preaviso mínimo de un mes antes de poder proceder a la suspensión del suministro de electricidad.",
+  "tokens_entrada": 1175,
+  "tokens_salida": 82,
+  "segundos": 35.77
+ },
+ "e6cf59b5054fe2ee952d5190225e7a2ecc83f572": {
+  "texto": "En 2026, el precio de los términos de potencia para una casa con tarifa 2.0TD será de 3,233054 euros/kW año.",
+  "tokens_entrada": 2239,
+  "tokens_salida": 45,
+  "segundos": 45.6
+ },
+ "443325e37b7887b6bc98f848ad95d1fd0b44041e": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 1196,
+  "tokens_salida": 4,
+  "segundos": 19.29
+ },
+ "e8cda40a1b5a48f6ce71105b3d69b5cfc1cb8753": {
+  "texto": "En 2026, el sistema eléctrico pagará 840.950 euros para compensar el sobrecoste de producir electricidad en las islas y los territorios no peninsulares.",
+  "tokens_entrada": 1756,
+  "tokens_salida": 49,
+  "segundos": 38.25
+ },
+ "098cf166501618e656a7c0079f0fb3d7e7eb287a": {
+  "texto": "El descuento del 2.346 kWh se aplica a las unidades familiares numerosas.",
+  "tokens_entrada": 1179,
+  "tokens_salida": 23,
+  "segundos": 23.01
+ },
+ "8adf86c2a750399667ec808bea442b4bfa3e5d10": {
+  "texto": "El bono social se aplicará durante el plazo de dos años, siempre que con anterioridad no se produzca la pérdida de alguna de las condiciones que dan derecho a su percepción.",
+  "tokens_entrada": 1120,
+  "tokens_salida": 41,
+  "segundos": 26.98
+ },
+ "e1c87794d76eff5638a6fa3eb9d3fd84aeab9a66": {
+  "texto": "Según el fragmento [F1], durante 20 días naturales después de emitir la factura, el cliente puede solicitar la suspensión del suministro de electricidad. Por lo tanto, los derechos para no tener que volver a pagarlos al dar de alta otra vez la luz duran hasta 20 días naturales desde la emisión de la factura.",
+  "tokens_entrada": 988,
+  "tokens_salida": 80,
+  "segundos": 34.41
+ },
+ "aeee5404ce0702d8f9ec874f5ead7dac7599db3f": {
+  "texto": "El consumidor tipo con aire acondicionado que utiliza el comparador de la CNMC tiene una potencia contratada de 5,5 kW y un consumo anual de 5.000 kWh.",
+  "tokens_entrada": 1139,
+  "tokens_salida": 46,
+  "segundos": 28.39
+ },
+ "e2fcbaeb09a0a083cefddcf2aa5669217bba220b": {
+  "texto": "En general, un sistema de 3 kW puede cubrir la mayoría de las necesidades de iluminación y consumo eléctrico de un hogar de cuatro miembros y una superficie de setenta metros cuadrados. La amortización en una instalación en autoconsumo está entre seis y diez años, dependiendo de la potencia instalada y el uso que se haga de la energía.",
+  "tokens_entrada": 1179,
+  "tokens_salida": 86,
+  "segundos": 41.19
+ },
+ "5d409969768dcb075b974caa28a8a752c8a87c58": {
+  "texto": "La instalación de producción de energía eléctrica en autoconsumo CON excedentes, de potencia igual o inferior a 15 kW, está exenta de solicitar los permisos de acceso y conexión.",
+  "tokens_entrada": 1197,
+  "tokens_salida": 46,
+  "segundos": 31.78
+ },
+ "9654be7727fc5e8857ef028885ff67880154045a": {
+  "texto": "Tienes 14 días naturales desde la celebración del Contrato para desistir sin coste alguno.",
+  "tokens_entrada": 1135,
+  "tokens_salida": 26,
+  "segundos": 26.46
+ },
+ "05fc0a329a5c37c7e89486a8eed7d86287b79d9b": {
+  "texto": "Según el fragmento [F1], la empresa Integra Energía paga un coste de gestión de 1,50 € por factura.",
+  "tokens_entrada": 1236,
+  "tokens_salida": 33,
+  "segundos": 29.88
+ },
+ "0054ab27defafe06023ad11f889f432543d597ca": {
+  "texto": "Según el documento [F1], el periodo de pago será de 20 días naturales desde la fecha de emisión de la factura.",
+  "tokens_entrada": 1137,
+  "tokens_salida": 31,
+  "segundos": 27.11
+ },
+ "6475cb06b7aa063aa4683c13d8a0b8bf4bbffdf9": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 1511,
+  "tokens_salida": 4,
+  "segundos": 27.49
+ },
+ "8bf39885d36a5b71b0010973a887e251f64d2751": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 1183,
+  "tokens_salida": 4,
+  "segundos": 21.34
+ },
+ "516fba9f22b8306e3eed1c700da75129557722e3": {
+  "texto": "La penalización que me cobra Holaluz si me doy de baja antes de un año es del 10% del importe que resulte de multiplicar el precio del contrato por la energía estimada pendiente de suministro. Esta modalidad indexada se aplica solo en casos de personas jurídicas y durará durante el primer año y cualquier prórroga.",
+  "tokens_entrada": 1233,
+  "tokens_salida": 82,
+  "segundos": 40.77
+ },
+ "7e12fbf7663e2ae13a3f08d1e6f83818fc4080e1": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 1171,
+  "tokens_salida": 4,
+  "segundos": 20.85
+ },
+ "030569181742e6600c83a0305f51129219441685": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 1328,
+  "tokens_salida": 5,
+  "segundos": 24.17
+ },
+ "e51cc28c0a201c18fb80c059730fa6c20f50ca77": {
+  "texto": "Según el artículo 6 del Real Decreto 897/2017, si eres consumidor vulnerable con bono social, recibirás un descuento del 60% sobre el precio voluntario para el pequeño consumidor de energía eléctrica (PVPC). Este descuento se aplica en la factura del consumidor.",
+  "tokens_entrada": 857,
+  "tokens_salida": 74,
+  "segundos": 31.93
+ },
+ "5c90b4c544902e0cbc4b1b3d3879bf5006111186": {
+  "texto": "Si me aplican el suministro mínimo vital, podré mantener mi potencia actual hasta que termine el período de adaptación, que durará 6 meses. Durante este tiempo, mi potencia no podrá superar el límite establecido en el anexo VIII, que es de 3,5 kW.",
+  "tokens_entrada": 813,
+  "tokens_salida": 68,
+  "segundos": 29.51
+ },
+ "03cf848fa8d4d331f322dfd7d99ed563b76635af": {
+  "texto": "Si dejaste de pagar los recibos de la luz, tienes que esperar al menos 15 días hábiles para que te corte la luz. Si tienes el bono social, la regulación establece que el comerciante regularizará tu suministro de electricidad aplicando el PVPC en la siguiente factura que emita, siempre que tenga conocimiento de este hecho quince días hábiles antes de la emisión de la factura. Si no realiza esta acción, la regularización se hará desde la factura inmediatamente posterior.",
+  "tokens_entrada": 1050,
+  "tokens_salida": 118,
+  "segundos": 46.7
+ },
+ "ede96bc709f0ff0351e02e1aa3fcd1bdb2063920": {
+  "texto": "Según el artículo 18 del Reglamento General de Suministro, Comercialización y Agregación de Energía Eléctrica de 2026, el proceso de cambio de comercializador y el intercambio de información entre los diferentes sujetos involucrados en el mismo se realizará en el plazo más breve posible. En todo caso, el consumidor de electricidad tendrá derecho a cambiar de comercializador en el plazo máximo de diez días hábiles a partir de la fecha de formalización del contrato. Excepcionalmente",
+  "tokens_entrada": 971,
+  "tokens_salida": 120,
+  "segundos": 45.92
+ },
+ "79df48e9232779c4b869f92642dab059d49ae0f1": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 1163,
+  "tokens_salida": 5,
+  "segundos": 20.98
+ },
+ "80f11c4fcef56039ece4870b7a2ec55122b0d9f1": {
+  "texto": "Según el artículo 45 del reglamento general de suministro, comercialización y agregación de energía eléctrica mencionado en el documento [F1], si la comercializadora hubiera facturado cantidades superiores a las debidas, tanto en relación con la energía como al acceso a las redes, deberán devolverse todas las cantidades indebidamente facturadas en la primera facturación siguiente, sin que pueda producirse fraccionamiento de los importes a devolver. Estos intereses serán asumidos por el",
+  "tokens_entrada": 921,
+  "tokens_salida": 120,
+  "segundos": 45.17
+ },
+ "2e8bc9600891164eb1366fb7f04aedd5143bc25d": {
+  "texto": "Según lo indicado en el Fragmento F1, si decides ser suministrado en el mercado libre, puedes optar por facturar en cualquiera de las modalidades previstas en el Real Decreto 216/2014, de 28 de marzo, por el que se establece la metodología de cálculo de los precios voluntarios para el pequeño consumidor de energía eléctrica y su régimen jurídico de contratación. Esto significa que puedes elegir entre facturar en mercado libre o seguir con la modalidad",
+  "tokens_entrada": 1116,
+  "tokens_salida": 120,
+  "segundos": 48.81
+ },
+ "600c08bc6b7ad5714048921ced17ef62b99c3f8a": {
+  "texto": "Para un consumidor que no está en el régimen de protección del bono social y no paga, debe tenerse previsto un preaviso mínimo de un mes antes de proceder a la suspensión del suministro de electricidad. Este preaviso se aplicará tanto para los consumidores que tienen oficinas de atención al ciudadano como para aquellos que no lo tengan.",
+  "tokens_entrada": 1164,
+  "tokens_salida": 85,
+  "segundos": 40.28
+ },
+ "8d263ad7054e0132ffa2c2be8762e94b68fe8d73": {
+  "texto": "En 2026, el precio del término de potencia contratado para una casa con tarifa 2.0TD será de aproximadamente 0,003575 €/kW hora.",
+  "tokens_entrada": 2508,
+  "tokens_salida": 47,
+  "segundos": 58.16
+ },
+ "ce15229e4646ca5713cf926ab27ed53a06a5dd4b": {
+  "texto": "Según el F1, el porcentaje de RECORE en los cargos del sistema eléctrico para 2026 es de 42,74%.",
+  "tokens_entrada": 1065,
+  "tokens_salida": 37,
+  "segundos": 27.35
+ },
+ "50394dc9f751facf9cce2d2357574f2d2ea92293": {
+  "texto": "En 2026, el sistema eléctrico pagará 840.950 miles de euros para compensar el sobrecoste de producir electricidad en las islas y los territorios no peninsulares.",
+  "tokens_entrada": 1727,
+  "tokens_salida": 51,
+  "segundos": 41.71
+ },
+ "d25d11ccf017af9fc133262ffdb559a3bbfc8983": {
+  "texto": "El descuento del bono social se aplica hasta 4.140 kWh anuales para una unidad familiar numerosa.",
+  "tokens_entrada": 897,
+  "tokens_salida": 28,
+  "segundos": 21.92
+ },
+ "71d8c391f87e6a0357956dbc482816f0c7da5aa8": {
+  "texto": "El bono social se aplicará durante el plazo de dos años, salvo que con anterioridad se produzca la pérdida de alguna de las condiciones que dan derecho a su percepción.",
+  "tokens_entrada": 883,
+  "tokens_salida": 41,
+  "segundos": 23.94
+ },
+ "73511ccdce8c73c545f44c3e1c43e668a53cc147": {
+  "texto": "Según el documento [F1], si tienes un contrato a precio fijo de luz, podrás renunciar al mismo en cualquier momento sin cargos adicionales por cancelarlo. Sin embargo, este derecho solo se aplica cuando estás pagando por energía eléctrica directamente. Siempre debes consultar tu contrato específico para confirmar estas disposiciones.",
+  "tokens_entrada": 770,
+  "tokens_salida": 76,
+  "segundos": 31.39
+ },
+ "26ed9f2ef8f28c255020f5c8f40bdd693048e4a0": {
+  "texto": "El consumidor tipo con aire acondicionado que utiliza el comparador de la CNMC tiene una potencia contratada de 5,5 kW y un consumo anual de 5.000 kWh al año.",
+  "tokens_entrada": 1163,
+  "tokens_salida": 48,
+  "segundos": 33.68
+ },
+ "c1c5c27c185df316f0d80797ab8f46f8962b09ef": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 960,
+  "tokens_salida": 5,
+  "segundos": 17.87
+ },
+ "697e26b2c00e5e63f066865f4a6ed21230e00229": {
+  "texto": "La instalación de producción en autoconsumo con excedentes está exenta de pedir permisos de acceso y conexión hasta una potencia de 15 kW.",
+  "tokens_entrada": 1089,
+  "tokens_salida": 36,
+  "segundos": 27.85
+ },
+ "1f382496a096714ea6a2dc84c06988b9f9872631": {
+  "texto": "Para desistir del contrato de luz con Endesa después de firmarlo, tienes un plazo de 14 días naturales desde la celebración del Contrato.",
+  "tokens_entrada": 961,
+  "tokens_salida": 36,
+  "segundos": 25.27
+ },
+ "f4d1dc288794cd309aaae0eb1dd8a4d5fce1c700": {
+  "texto": "Según el documento [F1], la cuota de coste de gestión por cada factura es de 1,50 €.",
+  "tokens_entrada": 1317,
+  "tokens_salida": 29,
+  "segundos": 29.66
+ },
+ "444464e898c9a5ea36ec2151866fd58ebe1bedce": {
+  "texto": "Según el Fragmento F1, la Comercializadora podrá emitir un único documento para facturar de manera conjunta los suministros y servicios contratados. El periodo de pago será de 20 días naturales desde la fecha de emisión de la factura.",
+  "tokens_entrada": 1191,
+  "tokens_salida": 58,
+  "segundos": 34.49
+ },
+ "098536a91eb6aedf3c1b7da89a75202b33243f63": {
+  "texto": "[5] 0,007168",
+  "tokens_entrada": 1654,
+  "tokens_salida": 13,
+  "segundos": 31.67
+ },
+ "051f42fc066c8b0b3c5c6c3d6c6baa25786a93be": {
+  "texto": "El precio del término de potencia de la tarifa Plan Estable de Iberdrola es de 4,379461 euros/kW año.",
+  "tokens_entrada": 1709,
+  "tokens_salida": 37,
+  "segundos": 38.08
+ },
+ "0678c2ef58ebb8c5cd5fe10f6267e43b74f73ea7": {
+  "texto": "En el documento [F1], se especifica que si el cliente decide cancelar el contrato antes de un año, deberá pagar una indemnización calculada según los criterios descritos. Según estos criterios:\n\n- **Personas físicas**: La indemnización será del 5% de la facturación prevista por el término de energía que se calculará mediante la multiplicación del precio del contrato por la energía estimada pendiente de suministro.\n  \n- **Personas jurídicas**: La indemnización será el 10% del importe que resulte de multiplic",
+  "tokens_entrada": 1027,
+  "tokens_salida": 120,
+  "segundos": 46.02
+ },
+ "c812cb4874daf22b032953f95464dae0a6090d6a": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 768,
+  "tokens_salida": 4,
+  "segundos": 14.02
+ },
+ "3dc307f3d4e2374b7c287f3d386e96f2d0974f02": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 1321,
+  "tokens_salida": 5,
+  "segundos": 24.33
+ },
+ "10224dcdf22583fbfa011d83e7857f7a5bce062e": {
+  "texto": "Según el artículo 6 del Real Decreto 897/2017, el descuento sobre el PVPC para los consumidores vulnerables es del 35% en general y del 50% para aquellos considerados consumidores vulnerables severos. Este descuento se aplica sobre el precio voluntario para el pequeño consumidor (PVPC), que se calcula siguiendo la metodología establecida en el Real Decreto 216/2014.",
+  "tokens_entrada": 1075,
+  "tokens_salida": 108,
+  "segundos": 42.68
+ },
+ "3867fd1d3114a1b00717ad6e4e5e9e12450b12a0": {
+  "texto": "Si me aplican el suministro mínimo vital, me dejarán la luz a una potencia de 3,5 kW durante un período de 6 meses.",
+  "tokens_entrada": 1037,
+  "tokens_salida": 35,
+  "segundos": 26.41
+ },
+ "6582a8304e47a41b8123267ef67674d8e2b1d685": {
+  "texto": "Si dejas de pagar los recibos de la luz, el plazo para que te corten el suministro es de cinco meses desde la emisión de la factura. Si tienes el bono social, no podrás tener tu factura suspendida ni cortada mientras estés beneficiario del mismo. Recuerda que debes comunicar cualquier cambio que pueda afectar a tu condición de vulnerabilidad social dentro del plazo de un mes desde que ocurra.",
+  "tokens_entrada": 1127,
+  "tokens_salida": 97,
+  "segundos": 42.88
+ },
+ "237c71834258dd8ced934c48ca610ce747a1f22d": {
+  "texto": "Según el artículo 18 del Reglamento General de Suministro, Comercialización y Agregación de Energía Eléctrica del Real Decreto 88/2026, el consumidor de electricidad tiene derecho a cambiar de comercializador en el plazo máximo de diez días hábiles a partir de la fecha de formalización del contrato.",
+  "tokens_entrada": 1204,
+  "tokens_salida": 81,
+  "segundos": 40.15
+ },
+ "b53e8bd6fa3ffaeb02cd77c7bd00b578b3ca9ab4": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 1006,
+  "tokens_salida": 4,
+  "segundos": 18.74
+ },
+ "06b0b18468811b424957effa853c04889e4bb85e": {
+  "texto": "Según el artículo 45 del Reglamento General de Suministro, Comercialización y Agregación de Energía Eléctrica (Real Decreto 88/2026), si la comercializadora hubiera facturado cantidades superiores a las debidas, debe devolver todas las cantidades indebidamente facturadas en la primera facturación siguiente. Los intereses correspondientes se calcularán basándose en el tipo de interés legal del dinero más 150 puntos básicos. Este proceso se realizará en la primera fact",
+  "tokens_entrada": 1184,
+  "tokens_salida": 120,
+  "segundos": 47.92
+ },
+ "cd594acd3f0b8070a9e2a83dbea92e3f18e0ed33": {
+  "texto": "Según el artículo 45 del Reglamento General de Suministro, Comercialización y Agregación de Energía Eléctrica, si acordamos otra forma de facturar, como el consumo real, debe hacerse al menos una vez al año.",
+  "tokens_entrada": 1047,
+  "tokens_salida": 58,
+  "segundos": 31.41
+ },
+ "41c386b75c643fa464d4db82d05b10a91dd28fe4": {
+  "texto": "Según el anexo IX del documento \"Real Decreto 897/2017\", para un consumidor que no está en el régimen de protección del bono social y no paga, debe darse un preaviso mínimo de un mes antes de proceder a la suspensión del suministro.",
+  "tokens_entrada": 1198,
+  "tokens_salida": 70,
+  "segundos": 37.11
+ },
+ "1c4086c8b3b3c422727d84b014ff335f38519b19": {
+  "texto": "Según el Fragmento F1, el porcentaje de los cargos del sistema eléctrico destinado a RECORE es de 42,74%.",
+  "tokens_entrada": 1020,
+  "tokens_salida": 35,
+  "segundos": 25.42
+ },
+ "d2656516f492332f8ad0e1e5bcce8ddc3a47129a": {
+  "texto": "En 2026, el sistema eléctrico pagará 840.950 miles de euros para compensar el sobrecoste de producir electricidad en las islas y los territorios no peninsulares.",
+  "tokens_entrada": 1652,
+  "tokens_salida": 51,
+  "segundos": 40.28
+ },
+ "fe0ec65e2b03f7b18b16d2e1a9abca3c333a6988": {
+  "texto": "El descuento se aplica hasta 4.140 kWh al año para una unidad familiar numerosa.",
+  "tokens_entrada": 1300,
+  "tokens_salida": 24,
+  "segundos": 28.86
+ },
+ "6a4c87c365532d20642192a66316b77e162c528c": {
+  "texto": "El bono social se aplicará durante el plazo de dos años, salvo que con anterioridad se produzca la pérdida de alguna de las condiciones que dan derecho a su percepción.",
+  "tokens_entrada": 883,
+  "tokens_salida": 41,
+  "segundos": 24.28
+ },
+ "7824c042729d5f7e168a74a6ed6d9498a9de3158": {
+  "texto": "Según el documento [F1], la duración del contrato de luz es por el plazo establecido en las condiciones generales de contratación (CE). No consta información específica sobre cuánto tiempo se conservan estos derechos después de dar de alta la luz nuevamente.",
+  "tokens_entrada": 965,
+  "tokens_salida": 61,
+  "segundos": 30.26
+ },
+ "76f8e029bea8a2fd4e5e090584e3778d44b7587f": {
+  "texto": "El consumidor tipo con aire acondicionado que utiliza el comparador de la CNMC tiene una potencia contratada de 5,5 kW y un consumo anual de 5.000 kWh.",
+  "tokens_entrada": 1074,
+  "tokens_salida": 46,
+  "segundos": 29.51
+ },
+ "ef2199192246416fce7eaab18d2a3736bc3edcd1": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 837,
+  "tokens_salida": 5,
+  "segundos": 15.49
+ },
+ "d6fe489e9172028f80d9d54801bd3729262c28d3": {
+  "texto": "Según el documento [F1], las instalaciones de producción en autoconsumo CON excedentes, de potencia inferior a 15 kW que no cumplan las condiciones de suelo urbanizado anteriores y el resto de las instalaciones de potencia igual o inferior a 100 kW, están obligadas a solicitar permisos de acceso y conexión, pero estarían exentas de la presentación del aval.\n\nPor lo tanto, hasta una potencia de 100 kW, las instalaciones pueden ser exentas de pedir permisos de",
+  "tokens_entrada": 1242,
+  "tokens_salida": 120,
+  "segundos": 48.66
+ },
+ "fd7b25ddedbc68176dc4bdb5a2c0ed2deca7314f": {
+  "texto": "Según el Fragmento F1, el cliente tiene 14 días naturales para ejercer el derecho de desistimiento del contrato de luz con Endesa, comenzando desde la celebración del mismo.",
+  "tokens_entrada": 1105,
+  "tokens_salida": 45,
+  "segundos": 29.52
+ },
+ "ded071fe390716c9ef09f65b8a72e3e8fba701f9": {
+  "texto": "Según el fragmento [F1], Integra Energía paga 1,50 € por factura de coste de gestión.",
+  "tokens_entrada": 1346,
+  "tokens_salida": 30,
+  "segundos": 30.13
+ },
+ "f2296681c546af22e04dea3808c30c2a4a8db465": {
+  "texto": "Según el Fragmento F1, si no se pacta otra cosa, el período de pago es de 20 días naturales desde la fecha de emisión de la factura.",
+  "tokens_entrada": 1090,
+  "tokens_salida": 39,
+  "segundos": 27.83
+ },
+ "aecd80e8a264824129ee759abe02b9c01d79fbc8": {
+  "texto": "En 2026, la tarifa de Octopus Energy tendrá un precio de 0,064292 euros por kilowatios hora (kWh).",
+  "tokens_entrada": 1721,
+  "tokens_salida": 39,
+  "segundos": 38.91
+ },
+ "8bbece681892930ad978a795ee52728871637c73": {
+  "texto": "El precio del término de potencia de la tarifa Plan Estable de Iberdrola es expresado en euros por kW y año. Este precio se obtiene dividiendo el término de ajuste unitario, definido en el apartado 3, por el coeficiente de potencia establecido en el anexo. Por favor, consulta el anexo para obtener estos valores específicos.",
+  "tokens_entrada": 1424,
+  "tokens_salida": 84,
+  "segundos": 44.88
+ },
+ "068999ea88a37d9615a67ad7f0151143e2cd0263": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 1036,
+  "tokens_salida": 4,
+  "segundos": 18.67
+ },
+ "04b3da542de2e0f11b1f4d8dd18203bdd1f50d81": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 1283,
+  "tokens_salida": 5,
+  "segundos": 22.91
+ },
+ "bc6a0aa6fda6d1b4340f4d50a5457c3175e236a2": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 1328,
+  "tokens_salida": 5,
+  "segundos": 23.89
+ },
+ "e0e63d299d8012548f0a31511bc63b1c6735b7a3": {
+  "texto": "El descuento que recibirá sobre el PVPC (Precio Voluntario para el Pequeño Consumidor) será del 35 por ciento. Este descuento se aplica en todas las facturas del consumo eléctrico durante el período de facturación, teniendo en cuenta el límite de energía suministrada previsto para esa facturación.",
+  "tokens_entrada": 1171,
+  "tokens_salida": 78,
+  "segundos": 36.85
+ },
+ "1619923e752e6435de0debdb20441ea1d20881f7": {
+  "texto": "Si me aplican el suministro mínimo vital, me dejarán la luz a una potencia de 3,5 kW durante un período de 6 meses.",
+  "tokens_entrada": 1188,
+  "tokens_salida": 35,
+  "segundos": 27.36
+ },
+ "c9a12b982c6ef7cb5660686a954e5543d0a730c7": {
+  "texto": "Si dejas de pagar los recibos de la luz, a partir del día [fecha] la empresa distribuidora podrá suspender tu suministro de electricidad. Si tienes el bono social, puedes solicitarlo a tu comercializadora de referencia para obtener un descuento sobre el precio voluntario para el pequeño consumidor (PVPC) y evitar la suspensión del suministro.",
+  "tokens_entrada": 1197,
+  "tokens_salida": 84,
+  "segundos": 43.39
+ },
+ "c3f1b7383cac13338545e84a48714f708ab4684e": {
+  "texto": "Según el documento [F2], para cambiar de comercializador de electricidad, el consumidor tiene derecho a hacerlo en el plazo máximo de diez días hábiles a partir de la fecha de formalización del contrato.",
+  "tokens_entrada": 1298,
+  "tokens_salida": 49,
+  "segundos": 34.99
+ },
+ "22c27b75de23faf65f700c0f4546b6ec285d96c6": {
+  "texto": "Como cliente de Integra Energía, tienes derecho a cancelar tu contrato sin penalización después de un mes de antelación. Sin embargo, si no sigues el acuerdo establecido en tus condiciones de servicio, podrías enfrentarte a un ajuste de mercado. En este caso, debido a que aún no has realizado cambios significativos en tu consumo, no puedo proporcionarte un monto específico. Te recomendaría revisar cuidadosamente tus condiciones actuales y considerar seriamente la posibilidad de cambiar a otra empresa antes de que finalice el primer año.",
+  "tokens_entrada": 1252,
+  "tokens_salida": 118,
+  "segundos": 50.2
+ },
+ "035eb59a04fb6ea5a9ad6321165eb9bfb1168143": {
+  "texto": "Si la comercializadora ha facturado cantidades superiores a las debidas, debe devolver todas estas cantidades en la primera facturación siguiente. No se permitirá fraccionamiento de los importes a devolver. Se aplicarán a las cantidades adelantadas los intereses correspondientes, calculados según la normativa aplicable, incluyendo el tipo de interés legal del dinero más 150 puntos básicos.",
+  "tokens_entrada": 1182,
+  "tokens_salida": 94,
+  "segundos": 42.1
+ },
+ "015d09e34311807d311e81ad369ee038c1a98433": {
+  "texto": "Según el artículo 45 del documento [F1], si el cliente decide facturar otros términos que los pactados en el contrato de suministro, debe hacerlo al menos una vez al año. No puede exceder el aplazamiento ni el periodo a rectificar de un año.",
+  "tokens_entrada": 1179,
+  "tokens_salida": 65,
+  "segundos": 34.65
+ },
+ "2bbbeb15cef60ec7040aa867d86c21ed649511af": {
+  "texto": "Para un consumidor que no está en el régimen de protección del bono social y no paga, debe dar un preaviso mínimo de un mes antes de cortarle la luz en su vivienda habitual.",
+  "tokens_entrada": 1192,
+  "tokens_salida": 46,
+  "segundos": 31.94
+ },
+ "0fa5dc5809d2ae226ce4c36a174e7471904c1c0c": {
+  "texto": "En 2026, el peaje de las redes por cada kW de potencia en horas punta para una casa con tarifa 2.0TD será de aproximadamente 0,003283 €/kW hora.",
+  "tokens_entrada": 2073,
+  "tokens_salida": 54,
+  "segundos": 50.35
+ },
+ "814d0845a9e7b82fcac12797e24145b8fa50dddf": {
+  "texto": "Según el Fragmento F1, el porcentaje de los cargos del sistema eléctrico de la factura de 2026 destinado a RECORE es de 42,74%.",
+  "tokens_entrada": 1220,
+  "tokens_salida": 44,
+  "segundos": 31.22
+ },
+ "4ef939548608ad4414f549ec344702fb66b3b93e": {
+  "texto": "En 2026, el sistema eléctrico pagará 840.950 euros para compensar el sobrecoste de producir electricidad en las islas y los territorios no peninsulares.",
+  "tokens_entrada": 1759,
+  "tokens_salida": 49,
+  "segundos": 41.34
+ },
+ "77d277aea08385efdad21d253da6dcd088ceee56": {
+  "texto": "Los descuentos se aplican según la categoría de tu unidad familiar:\n\n- Sin menores: 1.380 kWh\n- Con uno o más menores: 1.932 kWh\n- Con dos o más menores: 2.346 kWh\n- Familia numerosa: 4.140 kWh\n- Pensionistas: 1.932 kWh\n\nPor lo tanto, si eres una familia numerosa, el descuento se aplica hasta 4.140 kWh al año.",
+  "tokens_entrada": 1195,
+  "tokens_salida": 116,
+  "segundos": 46.58
+ },
+ "b9135e78526c2c08de88ded21603c8885f956e73": {
+  "texto": "El bono social se aplica durante dos años, salvo que con anterioridad se produzca la pérdida de alguna de las condiciones que dan derecho a su percepción.",
+  "tokens_entrada": 1120,
+  "tokens_salida": 37,
+  "segundos": 28.36
+ },
+ "22887fac8e50f02fb3dabb85f1d6b7e601298bd7": {
+  "texto": "Según el documento [F1], los derechos para no tener que volver a pagar la luz después de dar de alta otra vez la luz pueden durar hasta 4 meses desde la recepción del requerimiento fehaciente de pago. Por lo tanto, si ya han pasado 4 meses desde la recepción del requerimiento fehaciente de pago, se adaptará su potencia, durante otros 6 meses adicionales, a un suministro mínimo vital.",
+  "tokens_entrada": 1206,
+  "tokens_salida": 96,
+  "segundos": 45.36
+ },
+ "f9d987aad85268941c9aaa12c3af24a6d3abf0e5": {
+  "texto": "El consumidor tipo con aire acondicionado que utiliza el comparador de la CNMC tiene una potencia contratada de 5,5 kW y un consumo anual de 5.000 kWh al año.",
+  "tokens_entrada": 1162,
+  "tokens_salida": 48,
+  "segundos": 31.78
+ },
+ "24f5ae5ee259b4a53ef0163a1ed8995b96377f1b": {
+  "texto": "Para calcular cuántos años tardarías en recuperar tu inversión si colocas placas solares en tu casa, debemos considerar varios factores:\n\n1. **Potencia de las placas**: Un sistema de 3 kW podría cubrir la mayoría de tus necesidades de iluminación y consumo eléctrico.\n\n2. **Amortización**: Con una instalación en autoconsumo, la amortización suele durar entre seis y diez años, dependiendo de la potencia instalada y el uso de la energía.\n\n3. **Salario mínimo inter",
+  "tokens_entrada": 1219,
+  "tokens_salida": 120,
+  "segundos": 48.77
+ },
+ "38048d86d5f557c535343f2b09bcbe5dfcbef115": {
+  "texto": "La instalación de producción de potencia igual o inferior a 15 kW que se ubique en suelo urbano con las dotaciones y servicios requeridos por la legislación urbanística estará exenta de solicitar permisos de acceso y conexión.",
+  "tokens_entrada": 1197,
+  "tokens_salida": 53,
+  "segundos": 32.79
+ },
+ "22d0ffd0e4a5d1a103d0da056c72113ca9a9ed16": {
+  "texto": "Para desistir del contrato de luz con Endesa, tienes un plazo de 14 días naturales desde la celebración del contrato.",
+  "tokens_entrada": 1149,
+  "tokens_salida": 31,
+  "segundos": 27.14
+ },
+ "29f5bcf79accc5d1f08370468b6d94defd9057ab": {
+  "texto": "Según el Fragmento F1, la cuota de coste de gestión por cada factura es de 1,50 €.",
+  "tokens_entrada": 1249,
+  "tokens_salida": 29,
+  "segundos": 28.55
+ },
+ "1964a6902b8e5f718673290af64fa8765adc39c4": {
+  "texto": "Según el Fragmento F1, en defecto de pacto expreso, el período de pago será de 20 días naturales desde la fecha de emisión de la factura.",
+  "tokens_entrada": 1135,
+  "tokens_salida": 40,
+  "segundos": 29.58
+ },
+ "d875bb4dfe6bdb69d866a189161a62c02e6b3f83": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 1846,
+  "tokens_salida": 4,
+  "segundos": 33.56
+ },
+ "38b661aebfa9cd68f8b8d44f4e071ee7dad4e8d3": {
+  "texto": "El precio del término de potencia de la tarifa Plan Estable de Iberdrola es de 4,379461 euros/kW año.",
+  "tokens_entrada": 2072,
+  "tokens_salida": 37,
+  "segundos": 44.08
+ },
+ "f8177ccf13d6a844d204be3e74c2e1364da5e112": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 1205,
+  "tokens_salida": 5,
+  "segundos": 21.89
+ },
+ "e4c837d159376490be68e05b2c43e8650ec1f11e": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 1763,
+  "tokens_salida": 4,
+  "segundos": 31.04
+ },
+ "8385062e12828beec686e88de14f495f65eb66f1": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 1356,
+  "tokens_salida": 5,
+  "segundos": 24.65
+ },
+ "0ac93e2ad012a10966ae2c941acb9af077ef613b": {
+  "texto": "El descuento que recibirá es del 35 por ciento sobre el PVPC, calculado según la metodología de cálculo de los precios voluntarios para el pequeño consumidor de energía eléctrica y su régimen jurídico de contratación, que será aplicado en la factura del consumidor. Este descuento se hará teniendo en cuenta el límite de energía suministrada previsto para la facturación del término de energía del PVPC por periodo de facturación, calculado según se establece en el anexo I.",
+  "tokens_entrada": 523,
+  "tokens_salida": 120,
+  "segundos": 35.27
+ },
+ "347ea3b9481f5b0056d487de03bef3c5f34e4fe0": {
+  "texto": "Si me aplican el suministro mínimo vital, según el texto, podré mantener la luz hasta una potencia máxima de 3,5 kW. Esto se refiere específicamente a aquellos casos en los que mi potencia contratada supera esa cantidad.",
+  "tokens_entrada": 525,
+  "tokens_salida": 56,
+  "segundos": 20.93
+ },
+ "7535f4251f9a94f6eb46ccdf569eadd5ed4e9409": {
+  "texto": "Si dejas de pagar los recibos de la luz, según la guía informativa mencionada, el comercializador puede tomar medidas para recabar el pago, pero no se cortan automáticamente. La duración depende de varios factores, incluyendo el plazo establecido para recibir la solicitud y la fecha de emisión de la factura.\n\nEn cuanto al bono social, si lo solicitas y es aprobado, se aplicará en la primera factura recibida después de la solicitud, siempre que haya sido emitida al menos en los 15 días háb",
+  "tokens_entrada": 508,
+  "tokens_salida": 120,
+  "segundos": 34.52
+ },
+ "c04995e877f1982479ecca0e011f8243cd9184ca": {
+  "texto": "Según el informe de la CNMC citado en el fragmento, el tiempo medio de cambio para la transición a un nuevo comercializador en el sector eléctrico es de 5 días.",
+  "tokens_entrada": 553,
+  "tokens_salida": 43,
+  "segundos": 18.44
+ },
+ "8b034e132f7760f999043511616ea4cc955abc69": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 529,
+  "tokens_salida": 5,
+  "segundos": 10.24
+ },
+ "e0caff7014fcc884653d0cb1747a05091f7a8fb0": {
+  "texto": "Si se hubieran facturado por peajes y cargos cantidades superiores a las debidas, deberán devolverse todas las cantidades indebidamente facturadas en la primera facturación siguiente, sin que pueda producirse fraccionamiento de los importes a devolver. En este caso, se aplicarán a las cantidades adelantadas los intereses correspondientes, considerando al efecto el tipo de interés establecido en el reglamento.",
+  "tokens_entrada": 528,
+  "tokens_salida": 101,
+  "segundos": 31.23
+ },
+ "dd7456f703668b1b1de133472d79c00ff26f70df": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 335,
+  "tokens_salida": 4,
+  "segundos": 6.09
+ },
+ "1e8ded0a1b2666494e0819a34239b85c19f52259": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 529,
+  "tokens_salida": 5,
+  "segundos": 10.18
+ },
+ "bf1c2c7c55e74cd005b509f99c98b2c1adcc57f9": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 557,
+  "tokens_salida": 5,
+  "segundos": 10.17
+ },
+ "9b836d1f4c860c84384d3480b9427f5c4945f2a9": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 530,
+  "tokens_salida": 4,
+  "segundos": 9.48
+ },
+ "ee4c8653e4c3dd222cee03552d64360db841747c": {
+  "texto": "En 2026, el sistema eléctrico pagará 840.950 miles de euros para compensar el sobrecoste de producir electricidad en las islas y los territorios no peninsulares.",
+  "tokens_entrada": 564,
+  "tokens_salida": 51,
+  "segundos": 21.17
+ },
+ "65158e3d2d6f6a98d708aa5833fe7a34844fc2c5": {
+  "texto": "Los descuentos se aplican a las siguientes categorías:\n\n- Unidad familiar sin menores o demandante individual: 1.380 kWh\n- Unidad familiar con un menor: 1.932 kWh\n- Unidad familiar con dos menores: 2.346 kWh\n- Unidad familiar familias numerosas: 4.140 kWh\n\nPor lo tanto, si pertenecemos a una unidad familiar numerosa, el descuento se aplica hasta 4.140 kWh al año.",
+  "tokens_entrada": 545,
+  "tokens_salida": 117,
+  "segundos": 36.12
+ },
+ "c3a5852bacd304467b5440acd138579a05f9f2dc": {
+  "texto": "El bono social se aplica durante dos años, salvo que se produzcan circunstancias específicas que lo impidan.",
+  "tokens_entrada": 486,
+  "tokens_salida": 30,
+  "segundos": 14.62
+ },
+ "ebc4d08e332c512589ec848d5c1bf696cb9b3fed": {
+  "texto": "Según la guía informativa mencionada en el Fragmento F1, durante el período de duda legal, que puede durar hasta tres meses desde la cancelación del contrato anterior, los clientes tienen derecho a no pagar los derechos de acceso a red.\n\n[Fragmento F1] No consta.",
+  "tokens_entrada": 518,
+  "tokens_salida": 65,
+  "segundos": 23.49
+ },
+ "fe1bcc500be1710bb0545da3fea04cb44d3e2d9e": {
+  "texto": "En la sección \"Tus consumos\" de la nota de prensa, se muestra la potencia contratada y el consumo anual en el último año. Sin embargo, no proporciona específicamente estos datos para el consumidor tipo con aire acondicionado que usa el comparador de la CNMC.",
+  "tokens_entrada": 529,
+  "tokens_salida": 67,
+  "segundos": 23.49
+ },
+ "5f45a8064255c56922644b0f85bc0315c4ba74ef": {
+  "texto": "En general, tras la inversión inicial, el ahorro en la factura eléctrica es inmediato y notable. Dependiendo de la potencia instalada y el uso de la energía, la amortización podría estar entre seis y diez años.",
+  "tokens_entrada": 527,
+  "tokens_salida": 53,
+  "segundos": 20.63
+ },
+ "88e8f3291d15f51b0400e7a2cf72acc54e264f0d": {
+  "texto": "Las instalaciones de producción de energía eléctrica en autoconsumo CON excedentes, de potencia igual o inferior a 15 kW, cuando se ubican en suelo urbano que cumpla con las dotaciones y servicios requeridos por la legislación urbanística, son exentas de solicitar los permisos de acceso y conexión y no necesitan presentar avales y garantías para la conexión.",
+  "tokens_entrada": 539,
+  "tokens_salida": 88,
+  "segundos": 28.0
+ },
+ "8998f06411c2c3e14234bc12ed620dd8db904168": {
+  "texto": "[14 días naturales]",
+  "tokens_entrada": 502,
+  "tokens_salida": 8,
+  "segundos": 9.82
+ },
+ "cc54319e09ad86c048483d658a7e67b5c645d6ef": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 534,
+  "tokens_salida": 4,
+  "segundos": 10.01
+ },
+ "7386736eec3039d0c7674f427b9447a82c41215e": {
+  "texto": "Según el documento [F1], en defecto de pacto expreso, el período de pago será de 20 días naturales desde la fecha de emisión de la factura.",
+  "tokens_entrada": 500,
+  "tokens_salida": 40,
+  "segundos": 17.01
+ },
+ "c28485d54d20d23cf291d938753fd52d6f0202e6": {
+  "texto": "En 2026, según los datos proporcionados en el Fragmento F1, el precio de los términos de energía para la tarifa de Octopus Energy es de 0,064292 euros por kWh.",
+  "tokens_entrada": 1044,
+  "tokens_salida": 52,
+  "segundos": 29.74
+ },
+ "fe66e73aa2a66711ffac215cc3ed1c3d373c2b07": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 515,
+  "tokens_salida": 4,
+  "segundos": 9.36
+ },
+ "032748477d4057fe54aedb31b207a8d2766d75e0": {
+  "texto": "La indemnización para las personas jurídicas es del 10% del importe calculado según la fórmula indicada en el documento.",
+  "tokens_entrada": 530,
+  "tokens_salida": 33,
+  "segundos": 16.35
+ },
+ "fe08dc7b68c1d6fda9a2f6ced995ad902ad6de57": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 537,
+  "tokens_salida": 4,
+  "segundos": 10.14
+ },
+ "7fbe9fc87d226b6f3bc0bd73098138c5dee71f0c": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 623,
+  "tokens_salida": 5,
+  "segundos": 11.77
+ },
+ "ae2ef4cb4a87a92839bb29c4032d60e58d1f4789": {
+  "texto": "El descuento aplicable al consumidor vulnerable es del 35 por ciento sobre el PVPC. Este descuento se aplica teniendo en cuenta el límite de energía suministrada previsto para la facturación del término de energía del PVPC por periodo de facturación, calculado según se establece en el anexo I.",
+  "tokens_entrada": 1821,
+  "tokens_salida": 75,
+  "segundos": 48.86
+ },
+ "188a624259d4fcb97441b18579017f580ed89229": {
+  "texto": "Si me aplican el suministro mínimo vital, me dejarán la luz a una potencia de 3,5 kW durante un período de 6 meses.",
+  "tokens_entrada": 1840,
+  "tokens_salida": 35,
+  "segundos": 40.26
+ },
+ "9124af031a152f32894b3a0060ed19d7bbd0bdda": {
+  "texto": "Si dejas de pagar los recibos de la luz, tienes que esperar 2 meses a partir de la notificación del requerimiento de pago para que la empresa distribuida pueda suspender tu suministro de electricidad. Si tienes el bono social, la empresa distribuida adaptará tu potencia a un suministro mínimo vital durante otros 6 meses adicionales, pero no podrás ser suspendido durante este período.",
+  "tokens_entrada": 1787,
+  "tokens_salida": 90,
+  "segundos": 51.9
+ },
+ "d75aabd996d5ad5ed5435305dfde03aeeb7f4874": {
+  "texto": "Según el Reglamento General de Suministro, Comercialización y Agregación de Energía Eléctrica de 2026, el proceso de cambio de comercializador de energía eléctrica tiene un plazo máximo de diez días hábiles para que el consumidor de electricidad pueda cambiar de comercializador.",
+  "tokens_entrada": 1983,
+  "tokens_salida": 72,
+  "segundos": 51.68
+ },
+ "23245bee2e5445d734a0976cb6438355462f17c1": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 1883,
+  "tokens_salida": 4,
+  "segundos": 33.26
+ },
+ "d58e645baffc57a97437e15c502a098234ef3c87": {
+  "texto": "La comercializadora debe devolver el dinero en la primera facturación siguiente, sin fraccionamiento de los importes a devolver. Se aplicarán a las cantidades adelantadas los intereses correspondientes, calculados con el tipo de interés legal más 150 puntos básicos.",
+  "tokens_entrada": 1845,
+  "tokens_salida": 64,
+  "segundos": 47.65
+ },
+ "1c2ff6a7deb4e1bd5b11e6347f56ad2fa59bc7cd": {
+  "texto": "Según el documento [F2], el comerciante tiene que realizar la facturación del suministro de energía con base y en la periodicidad de las lecturas facilitadas por el encargado de la lectura, sin perjuicio de las condiciones que los consumidores en mercado libre puedan acordar con su comercializador y que se reflejen en el correspondiente contrato de suministro. En caso de acordar otras condiciones, la facturación sobre la base del consumo real se realizará al menos una vez al año.",
+  "tokens_entrada": 1681,
+  "tokens_salida": 117,
+  "segundos": 58.24
+ },
+ "0bb88675248cbf07fb7bcd71dee5c3eb6ae2688b": {
+  "texto": "Para un consumidor que no está en el régimen de protección del bono social y no paga, debe darle un preaviso mínimo de un mes antes de cortarle la luz en su vivienda habitual.",
+  "tokens_entrada": 1837,
+  "tokens_salida": 47,
+  "segundos": 44.09
+ },
+ "6b1d8394ed0c2a74b715df235c8f74bd29687ed9": {
+  "texto": "En 2026, el precio de los términos de potencia para una casa con tarifa 2.0TD será de 3,166260 euros por kilovatio hora (kWh).",
+  "tokens_entrada": 3531,
+  "tokens_salida": 50,
+  "segundos": 76.44
+ },
+ "3bf048f5d58e0a8a5027b553b7312401bddd41a8": {
+  "texto": "Según el documento [F4], el porcentaje de los cargos del sistema eléctrico destinado a RECORE será de 42,74%.",
+  "tokens_entrada": 1843,
+  "tokens_salida": 35,
+  "segundos": 40.3
+ },
+ "829a0cd27544a27a0d6a0835653aaa55fc1b9fd2": {
+  "texto": "En 2026, el sistema eléctrico pagará 840.950 euros para compensar el sobrecoste de producir electricidad en las islas y los territorios no peninsulares.",
+  "tokens_entrada": 2474,
+  "tokens_salida": 49,
+  "segundos": 54.4
+ },
+ "bf412b1cc3a4d30c47e797ab1d2498acfab359a8": {
+  "texto": "El descuento del bono social se aplica hasta 4.140 kWh al año para las familias numerosas.",
+  "tokens_entrada": 1815,
+  "tokens_salida": 28,
+  "segundos": 37.69
+ },
+ "5f20b1c3b0d5c4c59cf7cfe70b0f5afbdc6e3536": {
+  "texto": "Durante el plazo de dos años, salvo que con anterioridad se produzca la pérdida de alguna de las condiciones que dan derecho a su percepción.",
+  "tokens_entrada": 1710,
+  "tokens_salida": 35,
+  "segundos": 37.21
+ },
+ "e93d4e590eabe5ae227587c836c6020791716122": {
+  "texto": "Según el fragmento [F1], durante 20 días naturales después de emitirse la factura, el cliente tendrá derecho a solicitar la suspensión del suministro de electricidad. Si el último día de ese período hubiera sido sábado o festivo, el plazo se ampliaría al primer día laborable siguiente.",
+  "tokens_entrada": 1617,
+  "tokens_salida": 72,
+  "segundos": 43.54
+ },
+ "691387cbf325ac243a504b37891b10dcb97d2d1c": {
+  "texto": "El consumidor tipo con aire acondicionado que utiliza el comparador de la CNMC tiene una potencia contratada de 5,5 kW y un consumo anual de 5.000 kWh.",
+  "tokens_entrada": 1685,
+  "tokens_salida": 46,
+  "segundos": 39.45
+ },
+ "d92866a8cb4f29b9c29feb4d4bb9977043f4cb3d": {
+  "texto": "En general, según el documento [F1], una instalación fotovoltaica de 3 kW podría amortizarse entre seis y diez años, dependiendo de la potencia instalada y el uso de la energía. Sin embargo, este tiempo puede variar según otros factores como la eficiencia del sistema y el costo de mantenimiento. Es importante recordar que la recuperación de la inversión suele ser más rápida cuando se utiliza la energía producida de manera consistente.",
+  "tokens_entrada": 1859,
+  "tokens_salida": 102,
+  "segundos": 56.13
+ },
+ "1a6a4d6482d3e97342def9b507d60acde542c1d6": {
+  "texto": "Las instalaciones de producción en autoconsumo CON excedentes (estén o no acogidas a compensación), de potencia inferior a 15 kW que no cumplan las condiciones de suelo urbanizado anteriores y el resto de las instalaciones de potencia igual o inferior a 100 kW, están obligadas a solicitar el permiso de acceso y conexión.",
+  "tokens_entrada": 1902,
+  "tokens_salida": 83,
+  "segundos": 51.7
+ },
+ "b7b59c6933d73041c2a644b8a430a0f3d64e45d9": {
+  "texto": "Tiene 14 días naturales para desistir del contrato de luz con Endesa después de firmarlo.",
+  "tokens_entrada": 1786,
+  "tokens_salida": 25,
+  "segundos": 36.05
+ },
+ "c95625c926fc4fb02cb5633023ad3575cff7f691": {
+  "texto": "Integra Energía paga 1,50 € por factura para la gestión del área privada y gestión de datos del contrato.",
+  "tokens_entrada": 1927,
+  "tokens_salida": 29,
+  "segundos": 40.39
+ },
+ "c9ae4f142ed39c5a65a875c6e77e6882ead4fd3f": {
+  "texto": "Según el documento [F1], en defecto de pacto expreso, el periodo de pago será de 20 días naturales desde la fecha de emisión de la factura.",
+  "tokens_entrada": 1797,
+  "tokens_salida": 40,
+  "segundos": 39.53
+ },
+ "935257c7ec57043e660ad17387768117c0078f40": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 2250,
+  "tokens_salida": 4,
+  "segundos": 40.41
+ },
+ "d6b7f534dfc32f7006a13a40a0bac8f420a838ea": {
+  "texto": "El término de potencia de la tarifa Plan Estable de Iberdrola es de 4,379461 euros por kW/año.",
+  "tokens_entrada": 2369,
+  "tokens_salida": 36,
+  "segundos": 50.6
+ },
+ "7599995d1c19ba2bc0c4053d93a92fcb827673d3": {
+  "texto": "La penalización que Holaluz me paga si me doy de baja antes de un año es del 5% del valor de la energía pendiente de suministrar al precio del momento de la resolución.",
+  "tokens_entrada": 1880,
+  "tokens_salida": 46,
+  "segundos": 43.44
+ },
+ "9b8b9410ad0b3874ff52526f4ab516aabfca6b3d": {
+  "texto": "NO CONSTA",
+  "tokens_entrada": 1891,
+  "tokens_salida": 4,
+  "segundos": 33.45
+ },
+ "2d1e0ad4f5ec0b771c99ca7796785f1f6a7d412c": {
+  "texto": "NO CONSTA.",
+  "tokens_entrada": 2004,
+  "tokens_salida": 5,
+  "segundos": 56254.1
+ },
+ "95a60e99d49943571c88d4d31542474df6028b7f": {
+  "texto": "Un cambio de comercializador tiene un plazo máximo de 21 días hábiles para su realización.",
+  "tokens_entrada": 1124,
+  "tokens_salida": 24,
+  "segundos": 25.45
+ }
+}

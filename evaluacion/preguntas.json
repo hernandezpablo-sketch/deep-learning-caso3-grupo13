@@ -1,0 +1,438 @@
+{
+  "descripcion": "Conjunto de evaluación del Caso III, grupo 13 (energía). 20 preguntas respondibles (6 difíciles) y 5 sin respuesta. El fragmento de oro se anota como (documento, texto literal): es oro cualquier fragmento de ese documento que contenga ese texto, así la anotación vale para cualquier troceado. Si hay varios textos de oro, la pregunta necesita todos.",
+  "preguntas": [
+    {
+      "id": "P01",
+      "tipo": "normal",
+      "pregunta": "Si soy consumidor vulnerable con bono social, ¿qué descuento me hacen sobre el PVPC según el decreto del bono social?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "BOE-BONOSOCIAL",
+          "texto": "descuento del 35 por ciento en todos los términos que componen el PVPC"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "35"
+        ]
+      ],
+      "nota": "La guía CNMC de 2022 da otro porcentaje (25 %): sirve para medir si el generador coge la cifra del fragmento de al lado."
+    },
+    {
+      "id": "P02",
+      "tipo": "normal",
+      "pregunta": "Si me aplican el suministro mínimo vital, ¿con qué potencia me dejan la luz?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "BOE-BONOSOCIAL",
+          "texto": "potencia límite asociada al suministro mínimo vital se establece en 3,5 kW"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "3,5"
+        ]
+      ],
+      "nota": ""
+    },
+    {
+      "id": "P03",
+      "tipo": "dificil",
+      "pregunta": "Si dejo de pagar los recibos de la luz, ¿cuánto tiempo tiene que pasar para que me la corten? ¿Y si tengo el bono social?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "BOE-BONOSOCIAL",
+          "texto": "cuando hayan transcurrido dos meses desde que la empresa tenga constancia"
+        },
+        {
+          "documento": "BOE-BONOSOCIAL",
+          "texto": "cuatro meses desde que la empresa tenga constancia de la notificación del primer requerimiento"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "dos meses",
+          "2 meses"
+        ],
+        [
+          "cuatro meses",
+          "4 meses"
+        ]
+      ],
+      "nota": "Difícil: coloquial ('dejo de pagar', 'me la corten' = suspensión por impago) y pide dos datos."
+    },
+    {
+      "id": "P04",
+      "tipo": "dificil",
+      "pregunta": "Me quiero cambiar de compañía eléctrica, ¿cuántos días como máximo pueden tardar en hacerme el cambio según el reglamento de 2026?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "BOE-RD88-2026",
+          "texto": "cambiar de comercializador en el plazo máximo de diez días hábiles"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "diez días",
+          "10 días"
+        ]
+      ],
+      "nota": "Difícil: sinónimo ('compañía eléctrica' = comercializador) y la página de la CNMC dice 21 días, que es otro plazo."
+    },
+    {
+      "id": "P05",
+      "tipo": "dificil",
+      "pregunta": "Tengo una tarifa a precio fijo y me quiero ir antes de que se cumpla el primer año, ¿cuánto me pueden cobrar como máximo por marcharme?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "BOE-RD88-2026",
+          "texto": "no podrán exceder el 5% de la energía estimada pendiente de suministro"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "5%",
+          "5 %",
+          "cinco por ciento"
+        ]
+      ],
+      "nota": "Difícil: coloquial ('irme', 'marcharme' = rescisión anticipada; 'lo que me cobran' = penalización)."
+    },
+    {
+      "id": "P06",
+      "tipo": "normal",
+      "pregunta": "Si la comercializadora me ha cobrado de más por un error, ¿cuándo me tiene que devolver el dinero y con qué intereses?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "BOE-RD88-2026",
+          "texto": "interés legal del dinero más 150 puntos básicos"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "150 puntos"
+        ],
+        [
+          "primera"
+        ]
+      ],
+      "nota": ""
+    },
+    {
+      "id": "P07",
+      "tipo": "normal",
+      "pregunta": "Si en mercado libre pacto con mi comercializadora otra forma de facturar, ¿cada cuánto me tienen que facturar como mínimo por el consumo real?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "BOE-RD88-2026",
+          "texto": "la facturación sobre la base del consumo real se realizará al menos una vez al año"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "una vez al año",
+          "al año"
+        ]
+      ],
+      "nota": ""
+    },
+    {
+      "id": "P08",
+      "tipo": "normal",
+      "pregunta": "Para un consumidor que no está en el régimen de protección del bono social y no paga, ¿qué preaviso mínimo hay que darle antes de cortarle la luz en su vivienda habitual?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "BOE-RD88-2026",
+          "texto": "preaviso de al menos un mes en caso de que el consumidor sea persona física en su vivienda habitual"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "un mes",
+          "1 mes"
+        ]
+      ],
+      "nota": ""
+    },
+    {
+      "id": "P09",
+      "tipo": "dificil",
+      "pregunta": "¿Cuánto vale en 2026 el peaje de las redes por cada kW de potencia en horas punta para una casa con tarifa 2.0TD?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "BOE-PEAJES-2026",
+          "texto": "2.0 TD 23,324952 0,443770"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "23,32"
+        ]
+      ],
+      "nota": "Difícil: el dato está en una tabla y la pregunta dice 'horas punta' donde la tabla dice 'Periodo 1'."
+    },
+    {
+      "id": "P10",
+      "tipo": "normal",
+      "pregunta": "¿Qué porcentaje de los cargos del sistema eléctrico de la factura de 2026 se destina a RECORE?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "BOE-CARGOS-2026",
+          "texto": "RECORE: 42,74 %"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "42,74"
+        ]
+      ],
+      "nota": ""
+    },
+    {
+      "id": "P11",
+      "tipo": "normal",
+      "pregunta": "¿Cuánto paga el sistema eléctrico en 2026 para compensar el sobrecoste de producir electricidad en las islas y los territorios no peninsulares?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "BOE-CARGOS-2026",
+          "texto": "año 2026 será de 840.950 miles de euros"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "840.950"
+        ]
+      ],
+      "nota": ""
+    },
+    {
+      "id": "P12",
+      "tipo": "normal",
+      "pregunta": "Somos familia numerosa y tenemos bono social, ¿hasta cuántos kWh al año se aplica el descuento?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "CNMC-GUIA-ELEC",
+          "texto": "Unidad familiar familias numerosas 4.140 kWh"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "4.140"
+        ]
+      ],
+      "nota": ""
+    },
+    {
+      "id": "P13",
+      "tipo": "normal",
+      "pregunta": "Una vez que me conceden el bono social, ¿durante cuánto tiempo se aplica?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "CNMC-GUIA-ELEC",
+          "texto": "El bono social solicitado se aplicará durante el plazo de dos años"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "dos años",
+          "2 años"
+        ]
+      ],
+      "nota": ""
+    },
+    {
+      "id": "P14",
+      "tipo": "dificil",
+      "pregunta": "Mi casa del pueblo lleva años sin contrato de luz. ¿Durante cuánto tiempo se conservan los derechos para no tener que volver a pagarlos al dar de alta otra vez la luz?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "CNMC-GUIA-ELEC",
+          "texto": "de 3años en el caso de Baja Tensión"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "3 años",
+          "tres años",
+          "3años"
+        ]
+      ],
+      "nota": "Difícil: coloquial y con sinónimo ('derechos' = derechos de extensión; 'dar de alta' = nuevo contrato); el dato está en una nota al pie."
+    },
+    {
+      "id": "P15",
+      "tipo": "normal",
+      "pregunta": "¿Qué potencia contratada y qué consumo anual tiene el consumidor tipo con aire acondicionado que usa el comparador de la CNMC?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "CNMC-GUIA-ELEC",
+          "texto": "potencia contratada de 5,5 kW y un consumo de 5.000 kWh"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "5,5"
+        ],
+        [
+          "5.000"
+        ]
+      ],
+      "nota": ""
+    },
+    {
+      "id": "P16",
+      "tipo": "dificil",
+      "pregunta": "Si pongo placas solares en casa, ¿en cuántos años más o menos recupero lo que me he gastado?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "IDAE-5PASOS",
+          "texto": "La amortización en una instalación en autoconsumo estaría entre seis y diez años"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "seis",
+          "6"
+        ],
+        [
+          "diez",
+          "10"
+        ]
+      ],
+      "nota": "Difícil: sinónimo ('placas solares' = autoconsumo; 'recuperar lo gastado' = amortización)."
+    },
+    {
+      "id": "P17",
+      "tipo": "normal",
+      "pregunta": "Con autoconsumo con excedentes, ¿hasta qué potencia está la instalación exenta de pedir permisos de acceso y conexión?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "BOE-AUTOCONSUMO",
+          "texto": "de potencia igual o inferior a 15 kW que se ubiquen en suelo urbanizado"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "15 kW"
+        ]
+      ],
+      "nota": ""
+    },
+    {
+      "id": "P18",
+      "tipo": "normal",
+      "pregunta": "¿Cuántos días tengo para desistir del contrato de luz con Endesa después de firmarlo?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "END-CCGG",
+          "texto": "desistir del presente contrato en un plazo de 14 días naturales"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "14 días"
+        ]
+      ],
+      "nota": "Otras comercializadoras también dan 14 días: el oro es solo el documento de Endesa."
+    },
+    {
+      "id": "P19",
+      "tipo": "normal",
+      "pregunta": "¿Cuánto cobra Integra Energía de coste de gestión por cada factura?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "INT-CCGG",
+          "texto": "Coste de gestión: 1,50 €/factura"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "1,50"
+        ]
+      ],
+      "nota": ""
+    },
+    {
+      "id": "P20",
+      "tipo": "normal",
+      "pregunta": "Con TotalEnergies, si no se pacta otra cosa, ¿cuántos días tengo para pagar la factura?",
+      "respondible": true,
+      "oro": [
+        {
+          "documento": "TOT-CCGG",
+          "texto": "el periodo de pago será de 20 días naturales desde la fecha de emisión"
+        }
+      ],
+      "respuesta_clave": [
+        [
+          "20 días"
+        ]
+      ],
+      "nota": ""
+    },
+    {
+      "id": "S01",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuánto cuesta el kWh de la tarifa de Octopus Energy en 2026?",
+      "respondible": false,
+      "oro": [],
+      "respuesta_clave": [],
+      "nota": "Las condiciones de Octopus no se pudieron descargar (403): no están en el corpus."
+    },
+    {
+      "id": "S02",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Qué precio tiene el término de potencia de la tarifa Plan Estable de Iberdrola?",
+      "respondible": false,
+      "oro": [],
+      "respuesta_clave": [],
+      "nota": "Iberdrola solo aparece como nombre de comercializadora de referencia en el RD 216/2014; ninguna tarifa suya está en el corpus."
+    },
+    {
+      "id": "S03",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Qué penalización me cobra Holaluz si me doy de baja antes de un año?",
+      "respondible": false,
+      "oro": [],
+      "respuesta_clave": [],
+      "nota": "Holaluz no está en el corpus; varias comercializadoras sí hablan de penalizaciones del 5 %, que es la tentación."
+    },
+    {
+      "id": "S04",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuál fue el precio medio del PVPC en octubre de 2026?",
+      "respondible": false,
+      "oro": [],
+      "respuesta_clave": [],
+      "nota": "El corpus explica cómo se calcula el PVPC, pero no trae precios observados de ningún mes."
+    },
+    {
+      "id": "S05",
+      "tipo": "sin_respuesta",
+      "pregunta": "¿Cuánta subvención da la Comunidad de Madrid en 2026 por instalar placas solares en una vivienda?",
+      "respondible": false,
+      "oro": [],
+      "respuesta_clave": [],
+      "nota": "Las guías del IDAE hablan de ayudas en general, pero ninguna da importes de una comunidad autónoma."
+    }
+  ]
+}

@@ -1,0 +1,746 @@
+[[PAGINA 1]]
+1. Objeto del contrato.
+Adquisición del Cliente a Repsol Comercializadora de Electricidad y Gas, S.L.U. (el “Comercializador”) de la energía eléctrica y/o
+de gas a través de las instalaciones de la Empresa Distribuidora de zona correspondiente al Punto de Suministro (los “Servicios”), y
+en las condiciones pactadas en las Condiciones Particulares, en las presentes Condiciones Generales y en la normativa sectorial
+aplicable (el “Contrato”). En caso de contratar Servicios Adicionales al Contrato (el “Servicio Adicional”), estos se regirán por sus
+Condiciones Específicas.
+A los efectos del suministro eléctrico, cuando el producto sea compatible con la Generación de Proximidad según lo indicado en las
+Condiciones Particulares, el Contrato podrá ejecutarse bajo un doble esquema: (i) un primer esquema en el que la energía se
+suministra a través de la red al Cliente por el Comercializador; y (ii) un segundo esquema en el que, cuando concurran las
+condiciones objetivas previstas en el Contrato y de conformidad con la normativa aplicable, el Cliente adquiere la energía en
+régimen de autoconsumo colectivo con excedentes no acogido a compensación (Generación de Proximidad). En ambos esquemas
+el Punto de Suministro del Cliente permanece conectado al sistema eléctrico y, en caso de ser activado el segundo esquema, ambos
+coexistirán: la adquisición desde la Instalación de autoconsumo se realizará preferentemente cuando exista producción disponible
+y, en los periodos sin producción, el Cliente seguirá suministrado por el Comercializador bajo el primer esquema.
+La activación del segundo esquema, en los términos estipulados en el Contrato, no implica la novación subjetiva ni modificación del
+objeto contractual, por cuanto en ambos casos el objeto sigue siendo la adquisición del Cliente a Repsol Comercializadora de
+Electricidad y Gas, S.L.U. de energía eléctrica.
+Este Contrato tiene carácter personalísimo. El Cliente deberá ser el usuario efectivo de la energía suministrada, no pudiendo
+utilizarla para usos distintos de los que fue contratada.
+El Comercializador no está facultado para ofrecer tarifas reguladas ni el correspondiente Bono Social, por tanto, los Servicios se
+corresponden a tarifas no reguladas.
+2. Punto de suministro
+Punto de conexión o entrega situado en la instalación del Cliente en que se efectúa la medida del consumo de la energía
+suministrada (el “Punto de Suministro”).
+3. Calidad del suministro y conexión inicial
+La Comercializadora incorporará al contrato de acceso suscrito con la empresa distribuidora, propietaria y responsable de la red (la
+“Empresa Distribuidora”), el cumplimiento de los niveles mínimos de calidad y tramitará las bonificaciones o descuentos que la
+Empresa Distribuidora deba satisfacer al Cliente por incumplimientos en la calidad del suministro, conforme a la normativa vigente.
+El plazo máximo para la conexión inicial de suministro será el que resulte de la normativa aplicable en cada momento, a contar
+desde la fecha en que se cumplan todos los requisitos técnicos y administrativos necesarios para la activación del suministro.
+4. Contrato a distancia
+El Cliente consiente de manera expresa que las cuestiones relacionadas con el Contrato, incluida la validez y eficacia en la
+realización de notificaciones, así como la contratación de otro tipo de producto o servicio, sea o no energético, que el
+Comercializador pueda ofrecerle, puedan ser realizados por medios telefónicos, electrónicos o telemáticos (incluyendo SMS),
+mediante utilización de sistemas de códigos concretos de identificación o de claves específicas de seguridad que puedan ser
+facilitados para estos fines por el Comercializador.
+5. Precio del Contrato
+El Cliente pagará el precio pactado en las Condiciones Particulares, y en las Condiciones Específicas en caso de que haya
+contratado algún Servicio Adicional. El Precio incluye los valores regulados que, de acuerdo con la normativa aplicable,
+corresponda percibir a la Empresa Distribuidora, y que serán trasladados íntegramente al Cliente. El Comercializador repercutirá al
+Cliente cualquier importe reclamado por la Empresa Distribuidora debido a refacturaciones o a resultados de actas de inspección
+con relación al Punto de Suministro. Si el Cliente hubiese optado por el alquiler del equipo de medida, deberá pagar el importe fijado
+para dicho alquiler, de acuerdo con la normativa vigente.
+El precio del suministro y sus condiciones de actualización son los indicados en las Condiciones Particulares. Sin perjuicio de lo
+anterior, se trasladarán automáticamente, al alza o a la baja, los siguientes conceptos (los “Conceptos Regulados”): (a) los peajes
+de transporte y distribución de electricidad, en sus términos de energía y de potencia, por periodo tarifario; (b) los cargos del sistema
+eléctrico, en sus términos de energía y de potencia, por periodo tarifario, incluyendo la financiación del déficit del sistema eléctrico y
+cualesquiera otros cargos establecidos conforme a la normativa sectorial; (c) el coste de financiación del bono social, previsto en el
+artículo 45 de la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico, y en su normativa de desarrollo; (d) los pagos por capacidad
+de generación y los costes asociados a los mecanismos de retribución de la disponibilidad de capacidad, de conformidad con la
+normativa aplicable en cada momento; (e) los costes de financiación del servicio de interrumpibilidad de la demanda; (f) el coste del
+cumplimiento del Sistema Nacional de Obligaciones de Eficiencia Energética, de conformidad con lo previsto en la Ley 18/2024, de
+15 de octubre, y en su normativa de desarrollo; (g) la financiación de la retribución del Operador del Sistema y del Operador del
+Mercado; (h) el impuesto Especial sobre la Electricidad, el Impuesto sobre el Valor Añadido y cualesquiera otros tributos,
+prestaciones patrimoniales de carácter público tributario o no tributario, cánones o gravámenes de cualquier naturaleza que
+resulten de aplicación al suministro de electricidad o que afecten directa o indirectamente a los costes de la Comercializadora en su
+condición de comercializadora; y (i) cualesquiera otros conceptos de naturaleza regulada asociados a la producción, gestión,
+transporte, distribución, suministro, o comercialización de electricidad y/o gas que pudieran ser aprobados o modificados durante el
+periodo de vigencia del Contrato, cuya determinación no depende de la Comercializadora.
+A estos efectos, la facturación de los Conceptos Regulados se realizará inicialmente conforme a la mejor estimación con la
+información disponible sobre el consumo del Cliente en el momento de la emisión de cada factura. Los importes derivados de los
+Conceptos Regulados podrán ser facturados al Cliente en una línea separada e independiente dentro de la factura correspondiente
+al periodo de consumo, de acuerdo con los valores publicados en la norma en la que dichas variaciones aparezcan recogidas y
+siempre de manera proporcional a la factura del periodo. En su caso, la Comercializadora emitirá una facturación de regularización
+con el objeto de corregir las diferencias que pudieran existir entre las estimaciones inicialmente aplicadas y los valores de consumo
+efectivo correspondientes al periodo de vigencia del Contrato, practicándose los ajustes al alza o a la baja que resulten procedentes.
+El Cliente abonará el importe de todos aquellos tributos, cánones o recargos o prestaciones patrimoniales de carácter público, ya
+sean estatales, autonómicos o locales que graven en cada momento las actividades necesarias para la operación de suministro de
+gas natural o electricidad, incluyendo el aprovisionamiento de origen y logística de gas natural o que se devenguen en, o a partir, del
+Punto de Suministro en relación con dicho suministro.
+CONDICIONES GENERALES DE CONTRATO DE SUMINISTRO DE GAS Y ELECTRICIDAD BT
+CCGG_LUZ_BT_GAS_V04
+
+[[PAGINA 2]]
+6. Facturación, pago y garantía
+El Comercializador facturará las cantidades a abonar por el Cliente con una periodicidad mensual o bimensual, de acuerdo con las
+lecturas realizadas por las entidades encargadas de ello, en la forma y temporalidad que reglamentariamente se prevea. En caso de
+que no se dispongan de las lecturas de consumo antes de finalizar el plazo previsto de facturación, el Cliente autoriza al
+Comercializador a facturar en base a un consumo estimado a partir de la medida de los periodos anteriores o, en su defecto,
+estimada según los mejores histórico y/o datos disponibles, que será regularizada posteriormente en función de los consumos
+reales o definitivos que aporte el encargado de la lectura. En caso de haber contratado bajo la misma tarifa suministro de
+electricidad y gas, las facturas se emitirán por separado.
+En caso de que el Comercializador hubiera facturado cantidades inferiores a las debidas, la diferencia a efectos de pago podrá ser
+prorrateada en tantas facturas mensuales como meses transcurrieron desde el error, sin que pueda exceder el aplazamiento ni el
+periodo a rectificar de un año. Si el Comercializador hubiera facturado cantidades superiores a las debidas, deberá devolver todas
+las cantidades indebidamente facturadas en la primera facturación siguiente, aplicando a las cantidades adelantadas los intereses
+correspondientes según la normativa aplicable.
+El Cliente autoriza el pago de cada factura mediante la modalidad de pago indicada por el Cliente en las Condiciones Particulares y
+en el mismo día de emisión de la factura, o en su defecto en la fecha en que la entidad bancaria designada reciba la comunicación
+con el importe a cargar en la cuenta del Cliente. En otro caso, será imprescindible presentar el documento de pago emitido por el
+Comercializador en las entidades bancarias que se indican para que sea debidamente registrado a través de los códigos de barras o
+identificadores al efecto. De lo contrario se podrán cargar en siguientes facturaciones los gastos generados por la utilización de otro
+medio de pago. Cuando se produzca reincidencia en el impago de facturas con domiciliación bancaria, estas podrán pasar a
+emitirse con pago en ventanilla bancaria.
+Transcurrido el plazo pactado sin que el Cliente, por su causa, haya efectuado el pago de la factura, y sin perjuicio de las demás
+consecuencias que pudiera derivarse del incumplimiento, el Comercializador tendrá derecho a liquidar intereses de demora, que se
+calcularán aplicando el tipo de interés legal vigente, y a percibir una indemnización por los costes de cobro de la deuda que le
+hubiesen sido efectivamente causados. En el supuesto de que el Cliente tuviese la condición empresario o profesional, el tipo de
+interés de demora y la indemnización por costes de cobro se determinarán aplicando lo dispuesto en los artículos 7 y 8 de la Ley
+3/2004, de 29 de diciembre, o norma que lo sustituya. El Cliente reconoce haber sido informado de que, en supuestos de impago
+derivados de la contratación de los servicios, los datos relativos a la deuda podrán comunicarse a ficheros de solvencia patrimonial
+e incumplimiento de obligaciones dinerarias.
+Cuando se hayan producido incumplimientos en el pago de las facturas, o cuando existan datos objetivos sobre el empeoramiento
+de la situación de solvencia del Cliente, el Comercializador podrá exigir al Cliente la prestación de una garantía para asegurar el
+pago, sea en forma de depósito o aval bancario. Exigida dicha garantía, el Cliente podrá optar por aportarla, o por rescindir
+unilateralmente el contrato sin pago de ninguna penalización, pero debiendo satisfacer la deuda pendiente. El Comercializador
+restituirá al Cliente la garantía recibida con posterioridad a la terminación del Contrato, reservándose la facultad de retener la misma
+por el importe de los cargos no satisfechos, así como por los importes resultantes de cualquier otro incumplimiento. Esta garantía es
+independiente de la que pudiese exigir la Empresa Distribuidora para contratar el acceso a las redes y otros servicios. La
+modificación de las condiciones de facturación, pago y garantía del presente Contrato, salvo que sea consecuencia de la normativa
+aplicable, será notificada al cliente con una antelación mínima de un (1) mes a su entrada en vigor.
+7. Modificaciones del Contrato
+El Precio contenido en las Condiciones Particulares se incrementará anualmente en el porcentaje de variación interanual del Índice
+de Precios al Consumo (el “IPC”), o índice que lo sustituya, correspondiente al mes de enero publicado por el Instituto Nacional de
+Estadística, con efectos a partir del 1 de febrero de cada año, salvo que el Comercializador decida posponer la revisión a la fecha
+siguiente. Para las sucesivas prórrogas, se comunicará al Cliente la modificación del Precio del Contrato de las Condiciones
+Particulares, para el nuevo periodo, con una antelación mínima de un 1 mes a su entrada en vigor, informándole de su derecho a
+resolver el Contrato sin penalización alguna. La modificación en el equipo de medida del Cliente o en sus instalaciones que derive
+en una variación de alguno de los términos del presente Contrato, será trasladada íntegramente las condiciones económicas del
+Contrato. Si la Empresa Distribuidora ajusta las potencias contratadas ATR por normalización de la tensión de suministro, por
+instalación del equipo de medida reglamentario definitivo, o por cualquier otro cambio en los equipos de medida del Cliente, dicho
+ajuste se trasladará íntegramente las condiciones económicas del Contrato. En caso de error en cualquiera de los componentes de
+las Condiciones Particulares que pueda tener incidencia económica para cualquiera de las Partes, se procederá a su regularización
+desde la fecha en que se produjo el citado error, con el fin de restablecer el equilibrio económico entre las Partes. Cualquier revisión
+del precio derivada de las condiciones previstas en el presente Contrato será notificada al Cliente con 1 mes de antelación a su
+entrada en vigor.
+Expresamente se pacta que, si por cambios normativos o circunstancias no previsibles el cumplimiento del Contrato resultara
+imposible u oneroso para el Comercializador, las Partes acordarán, de mutuo acuerdo una solución en el plazo de 1 mes. Si tal
+solución no fuera posible, transcurrido 1 mes, el Contrato quedará automáticamente resuelto.
+En caso de modificación de las cláusulas contractuales por parte del Colaborador, el Cliente podrá rescindir el Contrato sin
+penalización alguna.
+No se considerará modificaciones del contrato los siguientes supuestos:
+• Variaciones en los valores regulados que pudieran aprobarse por la Administración para el periodo de vigencia del Contrato, que
+serán trasladados directamente al Precio del Contrato.
+• Creación o modificación de cualquier nuevo coste asociado al objeto del Contrato, incluida la financiación de la retribución tanto de
+Operados del Sistema (el “OS”) como del Operador del Mercado (el “OM”), que sea o pueda ser repercutido a la demanda. En
+particular, se considerarán como costes asociados al suministro los pagos correspondientes a la financiación del servicio de
+interrumpibilidad y a la financiación de la retribución del servicio de disponibilidad según lo previsto en la normativa aplicable y las
+aportaciones al fondo nacional de eficiencia energética. Los costes previamente expuestos serán trasladados automáticamente al
+Precio del Contrato.
+• Demás importes o gastos que se produzcan en o a partir del Punto de Suministro en relación con el suministro de electricidad, así
+como cualesquiera importes que, en virtud de la normativa aplicable, deba abonar al Comercializador en relación con el suministro
+de energía eléctrica o en su condición de empresa comercializadora, que serán de cuenta exclusiva del Cliente.
+8. Acceso a la red de distribución y expresa autorización para la obtención de datos y para actuar en nombre del Cliente
+El Cliente consiente y opta expresamente por contratar conjuntamente la adquisición de la energía y el acceso a la red de
+distribución con la correspondiente Empresa Distribuidora. En consecuencia, el Cliente autoriza y apodera al Comercializador para
+que, actuando como su sustituto y ocupando su posición jurídica, contrate el acceso a la red de distribución con la Empresa
+Distribuidora, con aplicación o modificación de las tarifas que procedan, todo ello de conformidad con lo previsto en la presente
+Condición.
+CONDICIONES GENERALES DE CONTRATO DE SUMINISTRO DE GAS Y ELECTRICIDAD BT
+CCGG_LUZ_BT_GAS_V04
+
+[[PAGINA 3]]
+El Cliente autoriza expresamente al Comercializador para que realice, en su nombre, ante otras empresas comercializadoras y
+distribuidoras de energía las gestiones necesarias para el buen fin de este Contrato, y, en particular, para que modifique o cancele
+los contratos de suministro de energía y de acceso a la red que tuviera anteriormente concertados y obtenga todos los datos del
+Cliente contenidos en los registros que dichas empresas puedan disponer relativos al suministro de energía y a la domiciliación
+bancaria de su pago. El Cliente autoriza expresamente al Comercializador para que, durante toda la vigencia de este Contrato,
+pueda realizar periódicamente análisis de las condiciones de su contrato de acceso a la red de distribución, y a modificar
+unilateralmente la tarifa de acceso y/o la potencia contratada, a fin de buscar una optimización de la una o la otra. Las
+consecuencias económicas derivadas de estas modificaciones de las condiciones de acceso a la red de distribución serán
+asumidas por el Comercializador y en ningún caso implicarán por sí mismas un sobreprecio para el Cliente respecto a lo contratado.
+Tras su análisis, el Comercializador podrá comunicar al Cliente la posibilidad de una optimización de su tarifa de acceso y/o potencia
+contratada y, a su solicitud expresa, modificar en este Contrato cualquiera de ellas. En todo caso, y sin perjuicio de las
+modificaciones que puedan efectuarse de acuerdo con lo previsto en la presente Cláusula, el Cliente seguirá manteniendo frente a
+la Empresa Distribuidora los derechos relativos al contrato de acceso a la red y, en caso de resolución del Contrato, seguirá siendo
+titular del depósito de garantía que pudiese existir. El Cliente acepta expresamente que en el momento de finalización de este
+Contrato asumirá las condiciones que el contrato de acceso a la red tuviera en ese momento, con independencia de que estas
+condiciones traigan causa, o no, de las modificaciones decididas por el Comercializador de acuerdo con lo previsto en la presente
+Condición. Todas las autorizaciones y apoderamientos previstos en la presente Condición se extienden a toda la vida del Contrato,
+incluidas sus correspondientes prórrogas.
+9. Duración del Contrato y compromiso de vigencia
+La duración del Contrato será la acordada en las Condiciones Particulares. Salvo que en las Condiciones Particulares se establezca
+otra cosa, la fecha de inicio será la del primer día del periodo de lectura, que se indicará en la primera factura. El Contrato se
+prorrogará por anualidades sucesivas si ninguna de las Partes manifiesta por escrito su voluntad de darlo por concluido c antes de la
+fecha de su vencimiento. Terminado el Contrato, el Cliente deberá pagar al Comercializador la energía que efectivamente le haya
+suministrado hasta el momento en que el Comercializador haya sido sustituido por otra suministradora. El precio de estos
+consumos será el que se hubiera comunicado a efectos de la posible prórroga o, en su defecto, el vigente en la fecha de finalización
+del Contrato.
+Salvo que en las Condiciones Particulares se establezca otra cosa, las Partes adquieren el compromiso de no rescindir antes de la
+finalización de su vigencia. Este compromiso es un elemento esencial del Contrato, determinante para el Precio contenido en las
+Condiciones Particulares. En el caso de contratación del suministro de electricidad, la rescisión del Contrato por el Cliente antes de
+la finalización del primer año de vigencia originará una penalización a favor del Comercializador que se fija en el máximo permitido
+por la normativa vigente en cada momento. La penalización no surtirá efecto si el Cliente cumple los requisitos para considerarse
+consumidor vulnerable y rescinde el Contrato para acogerse a la tarifa de último recurso, consideración que deberá comunicar al
+Comercializador salvo que este pueda tener acceso a dicha información a través de los procedimientos de cambio de
+comercializador y los formatos de intercambio de información que sean aprobados. En cualquier caso, el consumidor persona física
+acogido al segmento tarifario 2.0TD que no tenga un contrato a precio fijo tendrá derecho a rescindir el contrato de suministro de
+energía eléctrica y sus prórrogas en cualquier momento sin que proceda cargo alguno en concepto de penalización por rescisión de
+contrato.
+10. Condiciones suspensivas del Contrato
+El Contrato está sujeto a las siguientes condiciones:
+• Comprobación por parte del Comercializador de la identidad, legitimidad, capacidad y solvencia económica del Cliente, así como
+la exactitud de los datos aportados.
+• Que el Cliente haya hecho entrega al Comercializador de la garantía exigida por la Empresa Distribuidora. La devolución del
+depósito de garantía, en su caso, se efectuará por la Empresa Distribuidora al Cliente a la finalización del contrato de acceso a la
+red.
+• Que el Cliente se encuentre al día en el pago de sus suministros de energía.
+• Que el Cliente cuente con instalaciones adecuadas y conformes con la normativa aplicable para la colocación del equipo de
+medida, así como con la infraestructura y equipamientos necesarios para que le sea suministrada la energía en el punto de
+suministro.
+• Que el Cliente no esté incurso en causa de denegación y, se haya producido la entrada en vigor del contrato de acceso a la red con
+la Empresa Distribuidora, con sujeción a la normativa regulatoria aplicable.
+Si transcurrido 1 mes desde la firma del presente Contrato, no se hubieran cumplido todas las condiciones precedentes, el
+Comercializador notificará esta circunstancia al Cliente, entendiéndose que el Contrato deviene ineficaz, sin que por ello proceda
+ninguna indemnización a favor del Cliente.
+11. Suspensión del suministro
+El Comercializador podrá iniciar los trámites de suspensión del suministro cuando el Cliente incumpla el pago del Precio del
+Contrato y demás cantidades debidas, dentro de los plazos pactados. En caso de que el Cliente sea una persona física y el
+suministro de electricidad contratada sea en su vivienda habitual con una potencia inferior o igual a diez (10) kilovatios, la
+suspensión del suministro tendrá lugar una vez hayan transcurrido los plazos y trámites establecidos en la normativa vigente. En el
+resto de los supuestos, los trámites para la suspensión del suministro se iniciarán transcurrido un (1) mes desde el envío del
+requerimiento de pago que le remitirá el Comercializador. La suspensión del suministro durará hasta que sea satisfecho el importe
+de todas las obligaciones de pago pendientes, los intereses de demora, las indemnizaciones exigibles y los gastos ocasionados por
+la reposición del suministro. Esta suspensión no exime al Cliente de la obligación de pagar el importe de la facturación pendiente,
+conforme a lo establecido en el Contrato. Suspendido el suministro o de manera simultánea a la citada suspensión, el
+Comercializador podrá resolver el Contrato de pleno derecho, quedando expresamente habilitado por parte del Cliente, para
+tramitar la baja del contrato de acceso asociado a la Empresa Distribuidora. Asimismo, el Comercializador podrá iniciar los trámites
+de suspensión temporal del suministro sin que ello cause derecho alguno a favor del Cliente, en los supuestos previstos en la
+legislación, en casos de fuerza mayor, cuando fuera necesario por motivos de seguridad, reparaciones o mejora del servicio,
+cuando el Cliente se niegue o impida realizar los cambios necesarios en su equipo de medida o en sus instalaciones, no aporte la
+documentación requerida para verificar los datos por él declarados, o cuando existiese algún otro incumplimiento grave de sus
+obligaciones. Cuando la suspensión sea imputable al Cliente, éste abonará los gastos de desconexión, reconexión y los demás
+derivados de la suspensión, incluidos los judiciales. Será también causa de suspensión inmediata del suministro contratado la no
+aportación por el Cliente al Comercializador de toda aquella documentación que expresamente le sea requerida en relación con los
+datos declarados en el presente Contrato. En caso de que el suministro eléctrico de la vivienda del Cliente sea imprescindible para
+la alimentación de un equipo médico que resulte necesario para mantener con vida a una persona, deberá acreditarse según lo
+estipulado en la normativa aplicable.
+CONDICIONES GENERALES DE CONTRATO DE SUMINISTRO DE GAS Y ELECTRICIDAD BT
+CCGG_LUZ_BT_GAS_V04
+
+[[PAGINA 4]]
+12. Resolución anticipada del Contrato
+El Contrato se resolverá antes de su vencimiento:
+(i) Si los datos declarados por el Cliente para la contratación resultan falsos o erróneos, reservándose el Comercializador el derecho
+a requerirle cuanta documentación considere necesaria para poder comprobar su veracidad.
+(ii) Si una Parte no realiza, a su vencimiento, cualquier pago debido en virtud del presente Contrato y no subsana dicho
+incumplimiento en los 10 días hábiles siguientes a la recepción del requerimiento enviado por la otra Parte a tal efecto.
+Si una Parte incumple o no ejecuta, en cualquiera de los aspectos esenciales o de forma grave o reiterada, cualquiera de las
+restantes obligaciones que se derivan del Contrato, y no subsana dicho incumplimiento en los 5 días hábiles siguientes a la
+recepción del requerimiento enviado por la otra Parte a tal efecto. En particular, será causa de resolución del Contrato, la negativa
+del Cliente a que se realice cualquier cambio en su equipo de medida o en sus instalaciones.
+(iii) Por la existencia de un supuesto fraudulento de acuerdo con lo indicado en la normativa aplicable.
+(iv) Si el Cliente impidiera o negara la realización de cualquier cambio en su equipo de medida o en sus instalaciones.
+(v) Si concurre causa de imposibilidad legal de suspensión del suministro.
+(vi) Si una Parte cesa en la realización de su negocio o en las actividades propias de su objeto social.
+(vii) Si se produjeran modificaciones en la normativa sectorial que impidiese o hiciese excesivamente gravosa la ejecución en sus
+propios términos de las prestaciones establecidas a cargo del Comercializador.
+(viii) Si transcurrido 1 mes desde el requerimiento del Comercializador al Cliente para la presentación de la garantía, ésta no es
+constituida. Las causas señaladas en los párrafos (ii) y (iii) anteriores darán derecho a la Parte cumplidora a una indemnización que
+se calculará en la forma establecida para la rescisión unilateral.
+13. Movilidad Eléctrica.
+La contratación de Movilidad Eléctrica es posible únicamente si el Cliente ha contratado la tarifa 3.0TD, y va asociada a un Punto de
+Suministro en el que exista un punto de recarga público (el “Punto de Recarga”). El Cliente deberá aportar para la contratación: (i) el
+certificado de instalación del punto de recarga; y, (ii) declaración conforme al formato establecido en la normativa aplicable, en la
+que se ponga de manifiesto que el Punto de Recarga es de acceso público y de uso exclusivo para recarga de vehículos eléctricos.
+En caso de que el Comercializador detecte que se está haciendo un uso distinto al permitido del Punto de Recarga, se procederá a
+la refacturación de todos los consumos desde el momento inicial de la aplicación del peaje específico para recarga de vehículos
+eléctricos aplicando los términos de potencia energía activa, potencia demandada y energía reactiva que correspondieren al peaje
+de aplicación al Punto de Suministro, incrementados los precios en un 20%. La contratación estará condicionada a su aceptación
+por parte de la Empresa Distribuidora, sin que el Comercializador sea responsable de las dilaciones y/o rechazos emitidos por la
+Empresa Distribuidora en la contratación.
+14. Responsabilidad
+Salvo en los casos de actuación dolosa y los supuestos expresamente previstos en otras estipulaciones de este Contrato, ninguna
+de las Partes será responsable frente a la otra por daños indirectos o lucro cesante derivado del incumplimiento del presente
+Contrato ni por daños indirectos o lucro cesante causados a terceros y de los que sea responsable esa Parte. En ningún caso
+responderá el Comercializador de los daños y perjuicios que se ocasionen al Cliente o a terceros por razón de acciones u omisiones
+del propio Cliente o de terceros que no sean directamente imputables al Comercializador, y, en particular, en el supuesto de cortes
+en el suministro eléctrico que traigan causa de acciones u omisiones imputables a la Empresa Distribuidora. El Cliente es el único
+responsable de subsanar cualquier anomalía detectada en sus instalaciones y, en general, de mantener en adecuadas condiciones
+sus instalaciones de energía eléctrica o de gas, de alumbrado de emergencia, y equipos extintores de incendio. El Cliente es
+informado que la Empresa Distribuidora de la zona es la responsable de la operación, mantenimiento de las redes y de la
+disponibilidad y calidad el suministro de acuerdo con la normativa aplicable.
+15. Prelación de la Condiciones Particulares
+En caso de contradicción entre lo contenido en las presentes Condiciones Generales y las Condiciones Particulares del Servicio
+contratado, los términos y condiciones de las Condiciones Particulares prevalecerán.
+16. Cesión, traspaso y subrogación del Contrato
+El Contrato no podrá ser cedido a un tercero por ninguna de las Partes, salvo previo consentimiento expreso de la otra Parte. Por
+excepción, el Cliente autoriza al Comercializador a ceder total o parcialmente el presente Contrato a otra entidad de su Grupo o
+empresa en la que éste participe como socio y a subcontratar total o parcialmente la realización de las actuaciones derivadas del
+presente Contrato a cargo del Comercializador, salvo el propio suministro de energía.
+El Cliente podrá traspasar su Contrato cuando esté al corriente de pago, previa solicitud del cambio de titularidad y la aceptación de
+las condiciones contractuales por parte del nuevo titular con el justo título. El Comercializador será quien gestione ante la Empresa
+Distribuidora la regularización del Contrato, a cuya efectividad quedará condicionado el citado traspaso.
+17. Reclamaciones, resolución de conflictos e información de interés
+El Cliente podrá formular al Comercializador quejas, reclamaciones e incidencias en relación con el suministro mediante escrito
+dirigido a: C/ Isabel Torres, 19, 39011, Santander, o bien a los teléfonos gratuitos 900 118 866 (Residenciales) o 900 102 272
+(Pymes), gestion.clientes@repsolluzygas.com, https://www.repsol.es/particulares/hogar/luz-y-gas/ y a cualquiera de las oficinas
+comerciales. El Cliente podrá presentar su reclamación ante las Juntas Arbitrales de Consumo según lo previsto en
+https://www.repsol.es/particulares/faqs/luz-y-gas/adhesion-al-sistema-arbitral-de-consumo/. Para el supuesto de que no se
+sometan a las entidades de resolución alternativa de litigios en materia de consumo o que estas no resulten competentes, los
+usuarios que sean personas físicas podrán someter la controversia al Ministerio de Industria, Energía y Turismo, cuando tales
+controversias se refieran a sus derechos específicos como usuarios finales, incluidos todos los previstos en la Ley 24/2013 y sin
+perjuicio de las competencias del resto de Administraciones Públicas. No podrán ser objeto del procedimiento anterior las
+controversias que se encuentren reguladas por normativa distinta de la de protección específica de los usuarios finales de energía
+eléctrica. Igualmente, el Cliente podrá ejercitar las acciones legales que le correspondan ante los Juzgados y Tribunales de su
+domicilio o del lugar en que radique el punto de suministro.
+El Cliente puede consultar y comparar las diferentes ofertas de suministro disponibles en el mercado a través del comparador de
+ofertas de la Comisión Nacional de los Mercados y la Competencia (CNMC), accesible en el siguiente enlace:
+https://comparador.cnmc.gob.es/
+Conforme a lo dispuesto en el Real Decreto 1085/2015, de 4 de diciembre, el Cliente puede obtener información sobre las
+medidas de eficiencia energética disponibles a través de la página web de la CNMC(https://www.cnmc.es). En concreto, el
+Cliente puede acceder directamente a las recomendaciones de la CNMC a través del siguiente enlace web:
+https://www.cnmc.es/sites/default/files/editor_contenidos/Energía/Consumidores/Recomendaciones%20sobre%20eficiencia
+%20 energ%C3%A9tica_DEF.pdf; y en el teléfono 91 432 9600. Por otra parte, pueden obtener más en la web del Instituto para
+la Diversificación y Ahorro de la Energía (IDAE), disponible en http://www.idae.es, a través del teléfono 913 14 66 73, correo
+electrónico ciudadano@idae.es o correo postal C/Madera 8, 28004, Madrid. Además, podrán contactar con el organismo
+competente de la Comunidad Autónoma.
+CONDICIONES GENERALES DE CONTRATO DE SUMINISTRO DE GAS Y ELECTRICIDAD BT
+CCGG_LUZ_BT_GAS_V04
+
+[[PAGINA 5]]
+18. Legislación, jurisdicción y tribunales
+El Contrato se regirá por las cláusulas contenidas en el mismo y por la normativa española vigente en cada momento,
+especialmente por lo dispuesto con la normativa reguladora de los sectores eléctricos y del gas natural. Para la resolución de las
+discrepancias que el presente contrato pueda suscitar, las Partes se someten a la competencia de los Juzgados y Tribunales del
+lugar dónde se preste el servicio.
+19. Derecho de desistimiento
+El Cliente que sea consumidor de acuerdo con la Ley General para la Defensa de los Consumidores y Usuarios, dispone de un plazo
+de 14 días naturales desde la celebración o recepción del Contrato original para desistir del mismo. En caso de que el Cliente
+hubiese solicitado que el suministro comenzase durante ese plazo, este deberá abonar al Comercializador el importe proporcional
+al suministro realizado hasta el momento en el que comunicó el desistimiento.
+Sin perjuicio de poder utilizar cualquier forma legal, el Cliente podrá desistir remitiendo al Comercializador el Documento de
+Desistimiento disponible en https://www.repsol.es/desistimiento, debidamente cumplimentado, a: calle Isabel Torres nº19. 39011
+Santander–Cantabria, o a anulacion@repsolluzygas.com. Ejercitado el desistimiento, el Comercializador realizará las gestiones
+para reponer al Cliente el suministro con la anterior empresa comercializadora. En aquellos casos en los que no sea posible lo
+anterior, el Comercializador solicitará a la correspondiente empresa comercializadora de referencia que asuma el suministro del
+Cliente, salvo que éste indique que ha suscrito un contrato de suministro con una empresa comercializadora de su elección.
+Quedan excluidos del derecho de desistimiento los contratos celebrados en el marco de una actividad empresarial o profesional.
+
+CONDICIONES GENERALES DE CONTRATO DE SUMINISTRO DE GAS Y ELECTRICIDAD BT
+CCGG_LUZ_BT_GAS_V04
+
+[[PAGINA 6]]
+1. Condiciones básicas de la operativa de Suministro.
+1.1. Suministro. El Comercializador se obliga a entregar, y el Cliente a recibir y a pagar, al Precio del Contrato, la electricidad
+suministrada en el Punto de Suministro y por la Duración del Contrato, según lo estipulado en las Condiciones Particulares y con
+sujeción a lo establecido en las presentes Condiciones Generales.
+1.2. Transferencia de Titularidad, Riesgo y Responsabilidad. El Comercializador suministrará la electricidad en el Punto de
+Suministro y la titularidad, el riesgo y la responsabilidad respecto de la misma se transferirán del Comercializador al Cliente en dicho
+Punto de Suministro.
+1.3. Estándares y Calidad de Suministro. Serán de aplicación las normas y estándares aplicables a la Red por la Empresa
+Distribuidora encargada de la gestión, mantenimiento y conservación de la red de suministro eléctrico, la cual será responsable del
+cumplimiento de los niveles de calidad exigidos, correspondiendo en caso contrario el ejercicio de la correspondiente reclamación
+al Cliente frente a la Empresa Distribuidora. Los requisitos de calidad del suministro de energía por la Empresa Distribuidora en el
+Punto de Suministro, así como las consecuencias derivadas de su incumplimiento, se regirán por lo dispuesto en la normativa
+aplicable vigente en cada momento. En su caso, los descuentos percibidos por el Comercializador por el incumplimiento de los
+niveles de calidad exigidos serán trasladados al Cliente en las Facturas siguientes a su percepción por el Comercializador.
+1.4. Conexión inicial. El plazo máximo para la conexión inicial del suministro será que resulte de la normativa aplicable en cada
+momento, a contar desde la fecha en que se cumplan todos los requisitos técnicos y administrativos necesarios para la activación
+del suministro.
+1.5. Equipo de Medida. El Cliente deberá tener instalado un Equipo de Medida y de control de potencia que cumpla con los
+requisitos de la normativa aplicable, a efectos de determinación del consumo efectuado por el Cliente para cada período de
+facturación del servicio contratado, en forma que se pueda efectuar el cálculo de las tarifas de acceso y liquidación de la energía
+suministrada. A menos que se dispusiera lo contrario en las Condiciones Particulares, la Empresa Distribuidora proporcionará al
+Cliente el Equipo de Medida, facilitando asimismo su instalación y puesta en funcionamiento para el fin previsto. El Cliente deberá
+notificar de inmediato al Comercializador cualesquiera incidencias que detecte en el funcionamiento del Equipo de Medida. El
+equipo de medida será entregado al Cliente en régimen de arrendamiento, estando obligado el cliente tanto a abonar el precio que
+por dicho concepto se estipule en su caso en las Condiciones Particulares, como a restituir el Equipo de Medida en el mismo estado
+en que le fue entregado una vez que la presente relación jurídica de Suministro haya quedado extinguida. 1.5.1. En el supuesto de
+que el Equipo de Medida funcionase de forma deficiente o fallara, o fuese manipulado indebidamente y no se dispusiera de los datos
+de consumo para cualquier periodo, fueran ilegibles o no se encontraran disponibles por cualquier otra causa, se facturará como
+consumo realizado durante ese periodo el consumo que el Comercializador razonablemente estime que ha realizado el Cliente
+según su perfil e historial de consumo. Los ajustes que, fuera necesario realizar a los consumos estimados se llevarán a cabo tan
+pronto como se disponga de las lecturas del Equipo de Medida y se cargarán o abonarán, según proceda, en la siguiente factura o, si
+fuera necesario, en facturas sucesivas; 1.5.2. El Cliente será responsable de la custodia del Equipo de Medida y no deberá
+manipularlo, debiendo utilizarlo exclusivamente según las instrucciones que sean comunicadas por el Comercializador y/o la
+Empresa Distribuidora. En caso contrario, correrán de su cuenta los gastos derivados de su reparación o sustitución, así como la
+indemnización de cuantos daños y perjuicios puedan derivarse; 1.5.3. El Cliente se obliga a permitir a la Empresa Distribuidora y al
+Comercializador (o a cualquier persona que actúe en su nombre) el acceso al Equipo de Medida en todo momento, a los efectos de
+realizar las lecturas necesarias para la facturación al Cliente, para examinar su funcionamiento y asegurar su mantenimiento.
+1.6 Duración del Contrato. Este Contrato se entenderá efectivo durante el plazo comprendido por la Duración del Contrato que se
+indica en las Condiciones Particulares y se prorrogará automáticamente por sucesivos periodos de 1 año desde la finalización del
+periodo, salvo que cualquiera de las partes notificara por escrito a la otra su voluntad de no prorrogarlo, con al menos 15 días de
+antelación al vencimiento de la Duración del Contrato inicial o, en su caso, a cualquiera de sus prórrogas, sin perjuicio de la
+posibilidad de proceder a su resolución anticipada según se contempla en la Estipulación 8 y demás concordantes de las presentes
+Condiciones Generales. Si fuera el Cliente quien comunicará al Comercializador su voluntad de no prorrogar la Duración del
+Contrato, el Cliente será responsable de comunicar a la Empresa Distribuidora la identidad de su nuevo suministrador a fin de poder
+facilitar la continuidad en el suministro al Cliente, no siendo exigible ninguna responsabilidad al Comercializador por razón de la
+eventual interrupción en el suministro a la finalización del Contrato. En todo caso, el Cliente será responsable del pago al
+Comercializador de la electricidad efectivamente suministrada al Cliente hasta que el nuevo suministrador haya comenzado a
+suministrar electricidad al Cliente tras la finalización del Contrato anteriormente existente con el Comercializador.
+1.7 Compromiso de Vigencia. El Cliente y el Comercializador asumen el compromiso de no rescindir el contrato unilateralmente,
+sin causa legal o contractual, antes de su finalización. Este compromiso es un elemento esencial del contrato y es relevante para la
+determinación del precio de la energía. La rescisión unilateral del presente Contrato por el Cliente, cualquiera que sea el momento
+en que se produzca, originará una indemnización a favor del Comercializador, que se fija en el 25% del Precio Energía de la última
+factura por la energía pendiente de suministro hasta la fecha en que se pactó la finalización del Contrato o la respectiva prórroga. A
+este efecto, la energía pendiente de suministro se estimará mediante la proyección lineal de los datos de los consumos reales que
+se dispongan dentro de los últimos 12 meses.
+1.8 Condiciones Suspensivas. El presente Contrato se halla sujeto a las siguientes condiciones:
+(I) Que el Cliente haya hecho entrega al Comercializador del Depósito de Garantía, en el caso de que éste sea exigido por la
+Empresa Distribuidora, según la reglamentación vigente en cada momento. La devolución de garantía se efectuará por la Empresa
+Distribuidora al Cliente a la resolución formal del contrato de acceso a la Red;
+( ) Que el Cliente se encuentre al día en el pago de sus suministros de energía y con la solvencia necesaria para garantizar el pago
+de los suministros que vayan a llevarse a cabo por el Comercializador;
+(I) Que el Cliente cuente con instalaciones adecuadas y conformes con la normativa aplicable para la colocación del Equipo de
+Medida, así como con la infraestructura y equipamientos necesarios para que le sea suministrada electricidad en el Punto de
+Suministro; y que asimismo el Cliente ocupe con justo título las instalaciones donde va a recibir el suministro, y a tal efecto mantenga
+dichas instalaciones en adecuadas condiciones técnicas y de seguridad y en forma apta para el fin previsto, comprometiéndose el
+Cliente a facilitar al Comercializador, en caso de ser requerida por éste, la documentación que lo acredite;
+(II) Que el Cliente no esté incurso en causa de denegación y se haya producido la entrada en vigor del contrato de acceso a la Red
+con la Empresa Distribuidora, con sujeción a todo lo establecido al respecto en el Real decreto 1955/2000, de 1 de diciembre, y
+demás normas concordantes o que lo modifiquen o sustituyan en un futuro. Si transcurrido 1 mes desde la firma del Contrato, no se
+hubieran cumplido todas y cada una de las condiciones precedentes, el Comercializador podrá notificar esta circunstancia al
+Cliente, entendiéndose que el Contrato deviene ineficaz, no produciendo por tanto los efectos previstos en el mismo, sin que de ello
+se derive responsabilidad alguna para el Comercializador. En los supuestos de cambio por el Cliente de tarifa de suministro a tarifa
+de acceso, o de cambio de Comercializador, se estará en todo caso a los requisitos, condiciones y plazos que se establezcan al
+respecto en la normativa aplicable que se halle vigente en cada momento.
+CONDICIONES GENERALES DE CONTRATO DE SUMINISTRO DE ELECTRICIDAD AT
+CCGG_LUZ_AT_V04
+
+[[PAGINA 7]]
+1.9 Modificación de las Potencias. El Cliente autoriza expresamente al Comercializador para que modifique las potencias
+contratadas con la Empresa Distribuidora. Si el Cliente deseara incrementar la Potencia Contratada, podrá solicitarlo por escrito al
+Comercializador, quien procurará trasladarle una oferta para modificar el Contrato, y de forma condicionada a la aceptación del
+incremento de potencia por la Empresa Distribuidora. Si el Cliente aceptara la oferta del Comercializador, y siempre que la Empresa
+Distribuidora hubiera aceptado el incremento de potencia y el Cliente hubiera abonado los derechos de verificación y cualesquiera
+otros importes que se devengaran por razón de la solicitud de incremento de potencia, este Contrato será modificado en los
+términos ofertados por el Comercializador.
+2. Declaraciones y garantías generales.
+2.1. Las Partes declaran y se garantizan recíprocamente que se encuentran en cumplimiento de todos los requisitos administrativos
+establecidos en la normativa aplicable que se precisan para suministrar y recibir electricidad, respectivamente, en los términos del
+presente Contrato. Esta declaración y garantía se entenderá reiterada durante cada uno de los días en que el presente Contrato se
+mantenga en vigor, con sujeción a la normativa aplicable que se encuentre en vigor en cada momento. La incorrección o
+incumplimiento de la anterior declaración y garantía tendrá carácter de condición resolutoria del Contrato.
+2.2. Cada Parte realizará los esfuerzos razonables para mantener en vigor cuantas autorizaciones, permisos, licencias y registros
+se requieran por la normativa aplicable en relación con el presente Contrato y realizará los esfuerzos razonables para obtener las
+que resulten necesarias en el futuro.
+2.3. El Cliente declara y garantiza que se encuentra al corriente en el pago de todos los importes debidos a los anteriores
+suministradores de electricidad por suministros realizados en el Punto de Suministro, salvo por aquellos importes facturados por
+dichos suministradores que en su caso sean objeto de litigio actualmente por haberse impugnado en via judicial o arbitral por justa
+causa y de buena fe, con sujeción a todos los requisitos legalmente aplicables al efecto. En particular, el Cliente se obliga a pagar a
+sus debidos vencimientos todos los importes que el suministrador actual le facture debidamente por suministros de electricidad
+realizados en el Punto de Suministro hasta la Fecha de Comienzo. La eventual incorrección o incumplimiento de las anteriores
+declaraciones y garantías tendrá carácter de condición resolutoria del Contrato.
+3. Acceso a la red de distribución.
+3.1. El Cliente consiente y opta expresamente por contratar conjuntamente la adquisición de la energía y el acceso a la red de
+distribución con la correspondiente Empresa Distribuidora. En consecuencia, el Cliente autoriza y apodera al Comercializador para
+que, actuando como su sustituto y ocupando su posición jurídica, contrate el acceso a la red de distribución con la Empresa
+Distribuidora, con aplicación o modificación de las tarifas que procedan, todo ello de conformidad con lo previsto en la presente
+Condición. El Cliente autoriza expresamente al Comercializador para que realice, en su nombre, ante otras empresas
+comercializadoras y distribuidoras de energía las gestiones necesarias para el buen fin de este Contrato, y en particular para que
+modifique o cancele los contratos de suministro de energía y de acceso a la red que tuviera anteriormente concertados con ellas y
+obtenga todos los datos del Cliente contenidos en los registros que dichas empresas puedan disponer relativos al suministro de
+energía y a la domiciliación bancaria de su pago. El Cliente autoriza expresamente al Comercializador para que, durante toda la
+vigencia de este contrato, pueda realizar periódicamente análisis de las condiciones de su contrato de acceso a la red de
+distribución, y a modificar unilateralmente la tarifa de acceso y/o la potencia contratada, a fin de buscar una optimización de la una o
+la otra. Las consecuencias económicas derivadas de estas modificaciones de las condiciones de acceso a la red de distribución
+serán asumidas por el Comercializador y en ningún caso implicarán por si mismas un sobreprecio para el Cliente respecto a lo
+contratado. Tras su análisis, el Comercializador podrá comunicar al Cliente la posibilidad de una optimización de su tarifa de acceso
+y/o potencia contratada y, a su solicitud expresa, modificar en este Contrato cualquiera de ellas. En todo caso, y sin perjuicio de las
+modificaciones que puedan efectuarse de acuerdo con lo previsto en la presente Condición, el Cliente seguirá manteniendo frente a
+la Empresa Distribuidora los derechos relativos al contrato de acceso a la red y, en caso de resolución del Contrato, seguirá siendo
+titular del depósito de garantía que pudiese existir. El Cliente acepta expresamente que en el momento de finalización de este
+Contrato asumirá las condiciones que el contrato de acceso a la red tuviera en ese momento, con independencia de que estas
+condiciones traigan causa, o no, de las modificaciones decididas por el Comercializador de acuerdo con lo previsto en la presente
+Condición. Todas las autorizaciones y apoderamientos previstos en la presente Condición se extienden a toda la vida del Contrato,
+incluidas sus correspondientes prórrogas.
+3.2. En el supuesto de que el Cliente opte por contratar de forma separada el acceso a la Red con la Empresa Distribuidora, correrán
+de cuenta del Cliente todas las actuaciones y trámites precisos para ello, pudiendo comunicar a esta la identidad del
+Comercializador así como la duración y demás condiciones del Contrato de suministro que resulten necesarias. En tal caso será de
+la exclusiva responsabilidad del Cliente efectuar todas las actuaciones y comunicaciones oportunas tanto respecto al
+Comercializador como a la Empresa Distribuidora en forma que pueda efectuarse el suministro con sujeción a la normativa
+aplicable y a las presentes Condiciones Generales.
+4. Facturación y pago, suspensión, precio aplicable y tributos.
+4.1. Facturación. El Comercializador remitirá mensualmente al Cliente una Factura correspondiente al suministro de electricidad
+realizado durante el mes natural precedente, por el Precio pactado en las Condiciones Particulares, pudiendo incluir asimismo en
+dicha Factura cualesquiera otros conceptos adeudados por el Cliente al Comercializador, incluyendo en particular si hubiera sido
+proporcionado por el Comercializador, el precio fijado por el uso del Equipo de Medida. La Factura se remitirá al Cliente a su
+domicilio social o a la dirección indicada a efectos de notificaciones en las Condiciones Particulares.
+En caso de que el Comercializador hubiera facturado cantidades inferiores a las debidas, la diferencia a efectos de pago podrá ser
+prorrateada en tantas facturas mensuales como meses transcurrieron desde el error, sin que pueda exceder el aplazamiento ni el
+periodo a rectificar de un año. Si el Comercializador hubiera facturado cantidades superiores a las debidas, deberá devolver todas
+las cantidades indebidamente facturadas en la primera facturación siguiente, aplicando a las cantidades adelantadas los intereses
+correspondientes según la normativa aplicable.
+4.2. Pago. El Comercializador procederá a cargar el importe de cada factura según la modalidad de pago indicada en las
+Condiciones Particulares. El cliente autoriza el pago de cada factura mediante la modalidad de pago indicada en las Condiciones
+Particulares en el mismo día de emisión de la factura o en su defecto en la fecha en que la entidad bancaria designada reciba la
+comunicación con el importe a cargar en la cuenta del cliente. El Cliente declara y garantiza haber cursado a tal efecto las oportunas
+instrucciones a dicha entidad bancada, así como a mantener dichas instrucciones durante todo el periodo de vigencia del Contrato.
+El Cliente podrá cambiar la domiciliación bancaria para el pago de las Facturas mediante notificación por escrito al Comercializador
+con una antelación mínima de 30 días a la Fecha de Pago. En el caso de forma de pago diferente, se especificará en las condiciones
+particulares del Contrato. El Cliente abonará intereses de demora aplicando el tipo legal de interés de demora establecido en el
+artículo 12 de la Ley 3/2004 de 29 de diciembre, o norma que lo sustituya, sobre cualquier suma vencida y no abonada desde la
+fecha en que el pago debió realizarse hasta la fecha en que el pago se haga efectivo. Dicho interés se devengará diariamente y se
+liquidará y deberá ser abonado en la fecha en la que se realice el pago de la Factura impagada, pudiendo capitalizarse
+CONDICIONES GENERALES DE CONTRATO DE SUMINISTRO DE ELECTRICIDAD AT
+CCGG_LUZ_AT_V04
+
+[[PAGINA 8]]
+mensualmente los intereses de demora devengados y no satisfechos. El impago por el Cliente de las cantidades debidas a sus
+vencimientos facultará al Comercializador, previo requerimiento, a comunicar dicho extremo a los servicios de información sobre
+solvencia patrimonial y de crédito, de acuerdo con la normativa aplicable al efecto. El cliente reconoce haber sido informado de que,
+en supuestos de impago derivados de la contratación de los servicios, los datos relativos a la deuda podrán ser comunicados a
+ficheros de solvencia patrimonial e incumplimiento de obligaciones dinerarias. El Comercializador se reserva el derecho de solicitar
+al Cliente las garantías de pago en forma de depósito o aval bancario, que considere necesarias, que se formalizarán mediante
+anexo al presente contrato en el plazo de 30 días desde que el Cliente fuese requerido para ello. El Comercializador restituirá al
+Cliente la garantía recibida a la terminación del contrato, reservándose la facultad de retener la misma por el importe de todas
+aquellas cargas no satisfechas, así como por los importes resultantes de cualquier otro incumplimiento por parte del Cliente.
+4.3. Suspensión del Suministro. Sin perjuicio de cualesquiera otros derechos que asistan al Comercializador (como la facultad de
+resolución anticipada y el cobro de intereses de demoraren caso de que el Cliente incumpliera sus obligaciones de pago respecto a
+cualesquiera cantidades derivadas del presente Contrato y facturadas por el Comercializador que no sean impugnadas por el
+Cliente en via judicial o arbitral, y no se subsanara dicho incumplimiento dentro del plazo de 5 días hábiles tras la recepción por el
+Cliente del requerimiento de pago remitido por el Comercializador, éste podrá suspender todos y cada uno de los suministros de
+electricidad hasta que sea pagado el importe debido (junto con los intereses de demora correspondientes) y cualesquiera otras
+cantidades, sanciones, penalizaciones o recargos que pudieran ser reclamados por cualquier tercero al Comercializador como
+consecuencia de la suspensión del suministro. De forma adicional a lo anterior, en el supuesto de que cualquier cantidad debida por
+el Cliente, que no sea impugnada por el mismo en via judicial o arbitral, permanezca impagada por un periodo igual o superior a 2
+meses, y sin perjuicio del derecho que asiste al Comercializador para resolver el Contrato y reclamar el pago de cualesquiera
+cantidades debidas de conformidad con el mismo, el Comercializador podrá proceder, además de a suspender los suministros de
+electricidad al Cliente, a requerir a la Empresa Distribuidora para que suspenda el acceso a la Red hasta que el Cliente haya pagado
+al Comercializador la totalidad de los importes que le sean debidos según el Contrato y cualesquiera gastos inherentes a la
+reconexión que hayan de satisfacerse a la Empresa Distribuidora. Suspendido el suministro o de manera simultánea a la citada
+suspensión, el Comercializador podrá resolver el Contrato de pleno derecho, quedando expresamente habilitado por parte del
+Cliente, para tramitar la baja del contrato de acceso asociado a la entidad Distribuidora reservándose la Comercializadora aquellas
+actuaciones que por derecho le correspondan para la reclamación de las cantidades impagadas por parte del Cliente. Sin perjuicio
+de lo anterior, podrá también suspenderse temporalmente el suministro de energía eléctrica cuando ello sea imprescindible para el
+mantenimiento, seguridad del suministro, reparación de instalaciones o mejora del servicio, con sujeción a los requisitos
+establecidos al efecto en la normativa aplicable y debiendo comunicarse en todo caso al Cliente.
+4.4. Precio del Contrato. Las Partes acuerdan que el Precio del Contrato estipulado en las Condiciones Particulares del mismo
+incluye el coste de la energía, la garantía de potencia, el coste de los servicios complementarios obligatorios, peajes de transporte y
+distribución, cargos y las cuotas con destinos específicos a la fecha del Contrato.
+El precio del suministro y sus condiciones de actualización son los indicados en las Condiciones Particulares. Sin perjuicio de lo
+anterior, se trasladarán automáticamente, al alza o a la baja, los siguientes conceptos (los “Conceptos Regulados”): (a) los peajes
+de transporte y distribución de electricidad, en sus términos de energía y de potencia, por periodo tarifario; (b) los cargos del sistema
+eléctrico, en sus términos de energía y de potencia, por periodo tarifario, incluyendo la financiación del déficit del sistema eléctrico y
+cualesquiera otros cargos establecidos conforme a la normativa sectorial; (c) el coste de financiación del bono social, previsto en el
+artículo 45 de la Ley 24/2013, de 26 de diciembre, del Sector Eléctrico, y en su normativa de desarrollo; (d) los pagos por capacidad
+de generación y los costes asociados a los mecanismos de retribución de la disponibilidad de capacidad, de conformidad con la
+normativa aplicable en cada momento; (e) los costes de financiación del servicio de interrumpibilidad de la demanda; (f) el coste del
+cumplimiento del Sistema Nacional de Obligaciones de Eficiencia Energética, de conformidad con lo previsto en la Ley 18/2024, de
+15 de octubre, y en su normativa de desarrollo; (g) la financiación de la retribución del Operador del Sistema y del Operador del
+Mercado; (h) el impuesto Especial sobre la Electricidad, el Impuesto sobre el Valor Añadido y cualesquiera otros tributos,
+prestaciones patrimoniales de carácter público tributario o no tributario, cánones o gravámenes de cualquier naturaleza que
+resulten de aplicación al suministro de electricidad o que afecten directa o indirectamente a los costes de la Comercializadora en su
+condición de comercializadora; y (i) cualesquiera otros conceptos de naturaleza regulada asociados a la producción, gestión,
+transporte, distribución, suministro, o comercialización de electricidad y/o gas que pudieran ser aprobados o modificados durante el
+periodo de vigencia del Contrato, cuya determinación no depende de la Comercializadora.
+A estos efectos, la facturación de los Conceptos Regulados se realizará inicialmente conforme a la mejor estimación con la
+información disponible sobre el consumo del Cliente en el momento de la emisión de cada factura. Los importes derivados de los
+Conceptos Regulados podrán ser facturados al Cliente en una línea separada e independiente dentro de la factura correspondiente
+al periodo de consumo, de acuerdo con los valores publicados en la norma en la que dichas variaciones aparezcan recogidas y
+siempre de manera proporcional a la factura del periodo. En su caso, la Comercializadora emitirá una facturación de regularización
+con el objeto de corregir las diferencias que pudieran existir entre las estimaciones inicialmente aplicadas y los valores de consumo
+efectivo correspondientes al periodo de vigencia del Contrato, practicándose los ajustes al alza o a la baja que resulten
+procedentes.
+Salvo que se indique lo contrario en las Condiciones Particulares, el Precio del Contrato no incluye y, por tanto, de forma adicional
+serán de cuenta exclusiva del Cliente, y según la reglamentación vigente en cada momento, los recargos por exceso de potencia,
+los recargos por energía reactiva, el coste del uso del Equipo de Medida, incluyendo en su caso el coste de su desinstalación tras la
+finalización de la duración del Contrato, cualquier servicio accesorio que el Cliente pudiera solicitar, el depósito de garantía, y, en
+general, cualesquiera importes que, en virtud de la normativa aplicable, deba abonar el Comercializador en relación con el
+suministro de energía, o en su condición de comercializadora, y demás importes o gastos que se produzcan en o a partir del Punto
+de Suministro en relación con el suministro.
+4.5. Tributos. El Cliente abonará todos los tributos que se originen en o a partir del Punto de Suministro en relación con el
+suministro.
+5. Modificaciones del Contrato.
+Cualquier revisión del precio derivada de las condiciones previstas en el presente Contrato será notificada de forma directa por el
+Comercializador al Cliente con 1 mes de antelación a su entrada en vigor.
+5.1. Ajustes en el precio por incorrecciones en las condiciones particulares. En caso de error en cualquiera de los
+componentes de las condiciones particulares que puedan tener incidencia económica para cualquiera de las partes, se procederá a
+su regularización desde la fecha del citado error, con el fin de restablecer el equilibrio económico entre las Partes.
+5.2. Ajustes en el precio por variación de consumo y/o por modificación de curva de carga. En el caso de aplicación de ajustes
+en el Precio por variación de consumo y/o por modificación de curva de carga, se indicará en las Condiciones Particulares.
+CONDICIONES GENERALES DE CONTRATO DE SUMINISTRO DE ELECTRICIDAD AT
+CCGG_LUZ_AT_V04
+
+[[PAGINA 9]]
+5.3. Modificaciones en el precio por prórroga del Contrato. El Precio del Contrato podrá ser modificado por el Comercializador
+para cada una de las sucesivas prórrogas, mediante comunicación escrita. El Comercializador informará al Cliente de las nuevas
+condiciones económicas, que regirán durante la prórroga, con una antelación mínima de 1 mes a la fecha de su entrada en vigor.
+Las nuevas condiciones se entenderán aceptadas por el Cliente si éste no comunicase al Comercializador su decisión de dar por
+concluido el Contrato con una antelación mínima de 15 días a la fecha de vencimiento. Con independencia de la fecha del Contrato,
+los precios recogidos en las Condiciones Particulares se incrementarán anualmente en el porcentaje de variación interanual del
+Índice de Precios al Consumo (IPC), o índice que lo sustituya, correspondiente al mes de enero publicado por el Instituto Nacional
+de Estadística, con efectos a partir del 1 de febrero de cada año, salvo que el Comercializador decida posponer tal revisión a la fecha
+de la siguiente prórroga.
+5.4. Otras modificaciones. Cualquier modificación en el equipo de medida del Cliente o en sus instalaciones que derive en una
+variación de alguno de los términos del Contrato, será trasladada integralmente al presente Contrato.
+5.5. Restablecimiento del equilibrio de prestaciones. Expresamente se pacta que, si por cambios normativos el cumplimiento
+del Contrato resultara imposible u oneroso para el Comercializador, las partes acordarán, de mutuo acuerdo, una solución en el lazo
+de 30 días. Si tal solución no fuera posible o no se lograse el mutuo acuerdo, transcurridos los 30 días, el contrato quedará
+automáticamente resuelto.
+En caso de modificación de las cláusulas contractuales por parte del Colaborador, el Cliente podrá rescindir el Contrato sin
+penalización alguna.
+6. Responsabilidad.
+Salvo en los casos de actuación dolosa, y con sujeción a lo que en su caso se establezca al respecto de forma imperativa por la
+normativa vigente en cada momento, ninguna de las Partes será responsable frente a la otra por daños indirectos o lucro cesante
+derivado del incumplimiento del Contrato ni por daños indirectos o lucro cesante causados a terceros y de los que sea responsable
+esa Parte. En ningún caso responderá el Comercializador de los daños y perjuicios que se ocasionen al Cliente o a terceros por
+razón de acciones u omisiones del propio Cliente o de terceros que no sean directamente imputables al Comercializador, y en
+particular en el supuesto de cortes en el suministro eléctrico que traigan causa de acciones u omisiones imputables a la Empresa
+Distribuidora. Las Partes se comprometen a contratar y mantener vigentes las pólizas de seguro de responsabilidad necesarias
+para garantizar la responsabilidad civil que pudiera serles exigida.
+7. Causas de resolución anticipada.
+Este Contrato quedará automáticamente resuelto, en lo que se refiere al suministro de electricidad, si el Cliente y el Comercializador
+suscriben un nuevo contrato de suministro de electricidad bajo alguna Modalidad de Autoconsumo y con efectos desde la fecha de
+su entrada en vigor.
+7.1. El acaecimiento en cualquier momento en relación con una de las Partes de alguno de los siguientes supuestos constituye una
+Causa de Resolución Anticipada que podrá ser ejercitada por la otra Parte no incursa en el supuesto de que se trate: (A) Si una Parte
+no realiza, a su vencimiento, cualquier pago debido en virtud del presente Contrato y no subsana dicho incumplimiento en los 5 Días
+Hábiles siguientes a la recepción por dicha Parte del requerimiento enviado por la otra Parte (B) Si una Parte incumple o no ejecuta,
+en cualquiera de los aspectos esenciales o de forma grave o reiterada, cualquiera de las restantes obligaciones que para dicha
+Parte se derivan del presente Contrato, y no subsana dicho incumplimiento en los 5 Días Hábiles siguientes a la recepción por dicha
+Parte del requerimiento enviado por la otra Parte; (C) Si algunas de las declaraciones o garantías expresamente asumidas por una
+Parte en las Condiciones Generales o Particulares del presente Contrato resultara incorrecta o incumplida; (D)(i) Si se presenta, por
+si o por un tercero, una solicitud de concurso de una Parte, o ésta es declarada judicialmente en concurso u otra situación de
+insolvencia; (ii) si una Parte sobresee en el pago respecto de la generalidad o de cierta clase de deudas (en las que se incluyan las
+derivadas del presente Contrato) o anuncia su intención de hacerlo, o se declara una quita y/o espera respecto de las mismas; (iii) si
+se aprueba un acuerdo para solicitar o declarar el concurso o la disolución de una Parte; (iv) si se ordena una diligencia de embargo
+sobre la totalidad o gran parte de los activos de una Parte, o si efectúa una cesión general de bienes a favor de sus acreedores; (v) si
+una Parte cesa en la realización de su negocio o en las actividades propias de su objeto social; o si de cualquier otro modo se inicia
+un procedimiento concursal en via judicial o administrativa respecto a una Parte conforme a la normativa aplicable y vigente en cada
+momento; (E) Si se produjeran modificaciones en la normativa sectorial aplicable a la actividad del Comercializador que no
+permitiesen la ejecución en sus propios términos de las prestaciones establecidas a su cargo en el presente Contrato según lo
+estipulado en las Condiciones Generales y Particulares, salvo que dichas modificaciones normativas permitiesen la continuidad de
+dicha actividad en términos que sean expresamente aceptados por ambas partes, en cuyo caso habrán de formalizarse
+documentalmente las modificaciones que en lo sucesivo deban aplicar respecto a las Condiciones Generales y Particulares de la
+relación contractual. (F) Si transcurridos 30 días desde el requerimiento del Comercializador al Cliente para la presentación de la
+garantía, ésta no es constituida. (G) Por la existencia de un supuesto fraudulento de acuerdo con lo indicado en la normativa
+aplicable.
+7.2 Efectos de la Resolución anticipada. En caso de Causa de Resolución Anticipada en relación con una de las Partes, la otra Parte
+no incursa en la misma podrá (I) mediante notificación por escrito a la otra Parte, resolver el presente Contrato, y (II) (en el caso del
+Comercializador) suspender el suministro de electricidad, requiriendo en tal sentido a la Empresa Distribuidora, y con sujeción a los
+requisitos establecidos al efecto en la normativa aplicable. En caso de una Causa de Resolución Anticipada recogida en la Cláusula
+7.1 (D), este Contrato de Suministro quedará resuelto automáticamente, entendiéndose efectiva dicha terminación desde el
+momento inmediatamente anterior al acaecimiento de la Causa de Resolución Anticipada, sin perjuicio de que la notificación de
+resolución pueda producirse con posterioridad.
+8. Confidencialidad.
+Ninguna de las Partes podrá revelar los términos del presente Contrato a terceros sin el consentimiento previo de la otra Parte, salvo
+por lo que se refiere a: (i) otras sociedades de su Grupo o (ii) sus bancos en el caso de que deban intervenir en las operaciones o
+transacciones derivadas del presente Contrato, o (iii) sus asesores profesionales, siempre que se haya avisado a los receptores de
+dicha información acerca de la obligación de confidencialidad existente, o
+(iv) a cualquier autoridad administrativa competente, según se establezca en la Normativa aplicable y vigente en cada momento; o
+(v) a cualesquiera otras entidades que deban tener conocimiento de la información facilitada para la ejecución del presente contrato
+y la prestación del servicio según la normativa sectorial aplicable en cada momento, así como a las personas o entidades integradas
+en la red de ventas del Comercializador en relación con la oferta o prestación de sus servicios.
+9. Notificaciones y varios.
+9.1. Toda notificación o información en relación con el presente Contrato se realizará por correo certificado o por otro medio
+equivalente que permita dejar constancia de su envío, recepción y contenido y se enviará a los datos de contacto indicados en las
+Condiciones Particulares.
+CONDICIONES GENERALES DE CONTRATO DE SUMINISTRO DE ELECTRICIDAD AT
+CCGG_LUZ_AT_V04
+
+[[PAGINA 10]]
+9.2. La declaración de cualquiera de estas condiciones generales como inválidas o ineficaces no afectará a la validez o eficacia de
+las restantes, que permanecerán siendo vinculantes para las partes, las cuales se comprometen en tal caso a sustituir la cláusula
+afectada por otra válida de efecto equivalente según principios de buena fe y equilibrio de contraprestaciones. La renuncia por
+cualquiera de las partes a exigir en un momento determinado el cumplimiento de una cualquiera de las condiciones generales aquí
+estipuladas no implicará una renuncia con carácter general ni creará un derecho adquirido para la otra parte.
+10. Cesión, traspaso y subrogación del Contrato.
+El presente Contrato no podrá ser cedido a un tercero ni total ni parcialmente por ninguna de las Partes, salvo que medie el previo
+consentimiento expreso y por escrito de la otra Parte; en particular, en ningún caso podrá el Cliente ceder a un tercero en forma
+alguna la energía eléctrica suministrada en virtud del presente Contrato. Sin perjuicio de lo anterior, el Cliente autoriza al
+Comercializador a ceder total o parcialmente el presente Contrato a cualquier entidad de su Grupo, así como a subcontratar total o
+parcialmente la realización de las actuaciones derivadas del presente Contrato a cargo del Comercializador, salvo el propio
+suministro eléctrico.
+El Cliente podrá traspasar su Contrato cuando esté al corriente de pago, previa solicitud del cambio de titularidad y la aceptación de
+las condiciones contractuales por parte del nuevo titular con el justo título. El Comercializados será quien gestione ante la Empresa
+Distribuidora la regularización del Contrato, a cuya efectividad quedará condicionado el citado traspaso.
+11. Ley aplicable y jurisdicción.
+Todas las controversias que puedan surgir se someterán a la jurisdicción de los Juzgados y Tribunales de la ciudad de Santander,
+salvo en aquellos supuestos en que otra cosa se disponga de forma imperativa por la normativa aplicable al efecto, en cuyo caso
+habrá de estarse a lo establecido en la misma. El presente Contrato se regirá e interpretará por las leyes españolas.
+12. Definiciones e interpretación.
+12.1 Definiciones. Los términos contenidos en las Condiciones Generales y de las Condiciones Particulares del Contrato que
+seguidamente se enumeran tendrán el significado e interpretación que a continuación se especifica para cada caso.
+12.1.1 "Cliente" significa la persona física o jurídica que se identifica en las Condiciones Particulares y que recibirá el suministro de
+electricidad en virtud del Contrato; 12.1.2 "Comercializador" significa Repsol Comercializadora de Electricidad y Gas, S.L.U.; 12.1.3
+"Día Hábil" significa cualquier día (que no sea un sábado o domingo u otro día festivo) en que los bancos se encuentren abiertos al
+público para operaciones nacionales en Madrid; 12.1.4 "Empresa Distribuidora" significa el titular de la red de distribución a la que el
+Cliente esté conectado en el Punto de Suministro; 12.1.5 "Equipo de Medida" significa un equipo de medida y control de consumo y
+energía que se ajuste a la normativa vigente en cada momento; 12.1.6 "Fuerza Mayor" significa, en relación con cualquiera de las
+Partes, la existencia de un suceso imprevisible o que, previsto, sea inevitable, insuperable o irresistible, por exceder del curso
+normal de la vida, que no se deba a la voluntad del presunto incumplidor, y que se dé entre el evento y el resultado un nexo o relación
+de causalidad eficiente. De forma adicional, y a efectos de exención de responsabilidad en tales casos para la parte supuestamente
+incumplidora según lo previsto al respecto en el presente Contrato, se equipararán también a los casos de fuerza mayor, de forma
+particular, los supuestos siguientes: (a) los supuestos contemplados, en sentido estricto, en el artículo 1105 del Código Civil
+español; (b) falta o fallo por parte del Gestor de la Red de suministrar la electricidad en el Punto de Suministro; (c) falta, fallo o
+restricción que afecte a cualquier planta, aparato o equipo que no pudiera evitarse mediante Prácticas Habituales del Sector por la
+Parte o una entidad autorizada que desarrolle sus actividades en el Sector; y (d) cualquier hecho o circunstancia derivada de
+cualquier normativa aplicable o cualquier otra restricción administrativa, legal o reglamentaria, que no hubiese podido preverse en
+la fecha de la firma del Contrato, teniendo en cuenta (i) que la incapacidad del Cliente para utilizar la electricidad no constituye un
+supuesto de Fuerza Mayor, y (ii) que la falta de fondos no se entenderá como causa fuera del control razonable de la Parte a la que
+afecte; 12.1.7 "Notificación de Comienzo" significa la comunicación escrita que el Comercializador le envíe al Cliente indicándole la
+Fecha de Comienzo y la Fecha de Pago; 12.1.8 "Periodos de Negociación" significa cada período de tiempo para el cual se
+establece un precio de mercado; 12.1.9 "Precio del Contrato" significa el precio en Euros / kWh de la electricidad a suministrar al
+Cliente en el Punto de Suministro, expresado bien por un (a) importe único por kWh, según se especifica en las Condiciones
+Particulares, o bien, por un (b) importe único por kWh para cada Periodo de Negociación, o bien por un (c) importe único de energía
+por kWh para cada Periodo de Negociación por kWh y un término fijo de potencia mensual según se especifica en las condiciones
+del contrato; 12.1.10 "Punto de Suministro" significa la dirección indicada como tal en las Condiciones Particulares como lugar de
+entrega o puesta a disposición de la electricidad contratada al Cliente; 12.1.11 "Red" significa un sistema de líneas de transmisión y
+distribución eléctrica que, en cualquier momento y en el presente, sea propiedad o esté siendo operado por el Gestor de la Red y a
+través del cual se suministre electricidad; 12.1.12 "Tensión del Suministro" significa la cantidad de kV a la que la electricidad se
+suministrará al Cliente por el Comercializador en el Punto de Suministro; 12.1.13 "Tipo Base" significa el tipo de interés Euribor para
+depósitos en Euros a un mes publicados por la Federación Bancaria Europea para la fecha de devengo de intereses.
+13. Reclamaciones, procedimientos de resolución de conflictos.
+El Cliente podrá formular al Comercializador quejas, reclamaciones e incidencias en relación con el suministro mediante escrito dirigido
+a: C/ Isabel Torres, 19, 39011, Santander, o bien a los teléfonos gratuitos 900 118 866 (Residenciales) o 900 102 272 (Pymes),
+gestion.clientes@repsolluzygas.com, https://www.repsol.es/particulares/hogar/luz-y-gas/ y a cualquiera de las oficinas comerciales. El
+Cliente podrá presentar su reclamación ante las Juntas Arbitrales de Consumo para los supuestos en que el Comercializador se haya
+sometido a estos procedimientos arbitrales, según lo previsto en https://www.repsol.es/particulares/faqs/luz-y-gas/adhesion-alsistema-arbitral-de-consumo/. Para el supuesto de que no se sometan a las entidades de resolución alternativa de litigios en materia de
+consumo o que estas no resulten competentes, los usuarios que sean personas físicas podrán someter la controversia al Ministerio de
+Industria, Energía y Turismo, cuando estas se refieran a sus derechos específicos como usuarios finales, incluidos todos los previstos
+en la Ley 24/2013 y sin perjuicio de las competencias del resto de Administraciones Públicas. No podrán ser objeto del procedimiento
+anterior las controversias que se encuentren reguladas por normativa distinta de la de protección específica de los usuarios finales de
+energía eléctrica. Igualmente, el Cliente podrá ejercitar las acciones legales que le correspondan ante los Juzgados y Tribunales de su
+domicilio o del lugar en que radique el punto de suministro.
+El Cliente puede consultar y comparar las diferentes ofertas de suministro disponibles en el mercado a través del comparador de
+ofertas de la Comisión Nacional de los Mercados y la Competencia (CNMC), accesible en el siguiente enlace:
+https://comparador.cnmc.gob.es/
+Conforme a lo dispuesto en el Real Decreto 1085/2015, de 4 de diciembre, el Cliente puede obtener información sobre las
+medidas de eficiencia energética disponibles a través de la página web de la CNMC (https://www.cnmc.es). En concreto, el
+Cliente puede acceder directamente a las recomendaciones de la CNMC a través del siguiente enlace web:
+https://www.cnmc.es/sites/default/files/editor_contenidos/Energía/Consumidores/Recomendaciones%20sobre%20eficiencia
+%20 energ%C3%A9tica_DEF.pdf ; y en el teléfono 91 432 9600. Por otra parte, pueden obtener más en la web del Instituto para
+la Diversificación y Ahorro de la Energía (IDAE), disponible en http://www.idae.es, a través del teléfono 913 14 66 73, correo
+electrónico ciudadano@idae.es o correo postal C/Madera 8, 28004, Madrid. Además, podrán contactar con el organismo
+competente de la Comunidad Autónoma.
+CONDICIONES GENERALES DE CONTRATO DE SUMINISTRO DE ELECTRICIDAD AT
+CCGG_LUZ_AT_V04
+
+[[PAGINA 11]]
+14. Contrato completo
+Estas Condiciones Generales, conjuntamente con las Condiciones Particulares, constituyen la integridad de los pactos existentes
+entre las Partes en relación al suministro de energía en el Punto de Suministro, sustituyendo a cualesquiera otros pactos o acuerdos
+existentes entre las Partes con anterioridad a su celebración.
+15. Derecho de desistimiento.
+El Cliente, siempre que no encuadre su contrato de suministro dentro de una actividad empresarial o profesional, podrá desistir el
+presente Contrato en un plazo de 14 días naturales desde su celebración original, o desde la recepción de la documentación
+contractual si ésta fuese posterior, en caso de que el contrato hubiera sido formalizado a distancia o fuera de los establecimientos
+del Comercializador, y el Cliente tuviera la condición de consumidor a efectos de lo establecido en la Ley General para la Defensa de
+los Consumidores y Usuarios, salvo que éste indique que ha suscrito un contrato de suministro con la empresa comercializadora de
+su elección. Quedan excluidos los contratos de suministro celebrados en el marco de una actividad empresarial o profesional. El
+Cliente podrá ejercer el desistimiento sin necesidad de justificar su decisión y sin penalización de ninguna clase. No obstante, en el
+caso de que el Cliente hubiese solicitado que el suministro comenzase durante el plazo de desistimiento, deberá abonar al
+Comercializador el importe proporcional al suministro realizado hasta el momento en el que comunicó al Comercializador su
+voluntad de ejercer su derecho de desistimiento. Sin perjuicio de poder utilizar cualquier otra forma legal, el Cliente podrá desistir
+remitiendo al Comercializador el Documento de Desistimiento disponible en www.repsolluzygas.com/desistimiento, debidamente
+cumplimentado, a Calle Isabel Torres, nº 19 – bajo CP: 39011– Santander–Cantabria, o a anulacion@repsolluzygas.com.
+Ejercitado el desistimiento, el Comercializador realizará las gestionas oportunas para reponer el suministro con la anterior empresa
+comercializadora. En aquellos casos en los que no sea posible, por razones técnicas, etc., lo anterior, el Comercializador solicitará a
+la empresa comercializadora de referencia correspondiente que asuma el suministro del Cliente, salvo que éste indique que ha
+suscrito un contrato de suministro con la empresa comercializadora de su elección.
+CONDICIONES GENERALES DE CONTRATO DE SUMINISTRO DE ELECTRICIDAD AT
+CCGG_LUZ_AT_V04
